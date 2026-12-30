@@ -1,9 +1,10 @@
 // The screens. The rules live in game.js.
-import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer } from './game.js';
+import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer, offerSteal, settleSteal } from './game.js';
 import { FRIENDS, friend, LOGO } from './friends.js';
 import { parseWords, wordHelp } from './words.js';
 import { startMatch, pairsFor } from './match.js';
 import { startOffline, installed } from '../../../shared/offline.js';
+import { actor, race, burst } from '../../../shared/cast.js';
 import { canSpeak, speak, SPEAKER } from '../../../shared/speak.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
@@ -23,6 +24,7 @@ let words = [];
 let setup = { count: 2, players: [], seasons: [1], target: 10, timer: 0, learn: true, ...store.get('setup', {}) };
 delete setup.level; // saved by the first version, which let you choose one
 let game = store.get('game', null);
+let last = null; // what just happened, for the race: { scores, missed }
 let ticker = null;
 let offlineReady = false;
 
@@ -108,11 +110,12 @@ function showSetup(keepScroll = false) {
   on('[data-learn]', b => change({ learn: b.dataset.learn === '1' }));
   on('[data-timer]', b => change({ timer: +b.dataset.timer }));
   on('[data-step]', b => change({ target: Math.min(50, Math.max(1, setup.target + +b.dataset.step)) }));
-  on('#resume', nextTurn);
+  on('#resume', () => { last = null; nextTurn(); });
   on('#start', () => {
     const { players, seasons, target, timer, learn } = setup;
     game = newGame({ players, seasons, target, timer, learn });
     store.set('game', game);
+    last = null;
     nextTurn();
   });
   if (keepScroll) scrollTo(0, y);
@@ -148,12 +151,15 @@ helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close
 
 /* ---------- Playing ---------- */
 
-function scores() {
-  const now = currentPlayer(game);
+function scores(now = currentPlayer(game)) {
   return `<div class="top"><button id="quit" aria-label="Stop the game">✕</button><ol class="scores">${game.players.map((p, i) => {
     const f = friend(p.friend);
     return `<li class="${i === now ? 'now' : ''} ${game.order.includes(i) ? '' : 'out'}" aria-label="${f.name}: ${p.score} points">${badge(f, 'small')}<b>${p.score}</b></li>`;
   }).join('')}</ol><span class="goal">First to ${game.settings.target}</span></div>`;
+}
+
+function raceTop() {
+  return `<div class="top"><button id="quit" aria-label="Stop the game">✕</button><h1>The race to ${game.settings.target}</h1><span class="goal"></span></div>${race(game, last, currentPlayer(game))}`;
 }
 
 function banner() {
@@ -173,9 +179,14 @@ function bindQuit() {
 
 function nextTurn() {
   if (game.phase === 'over') return showEnd();
+  if (game.steal) { // stopped in the middle of a steal
+    const q = questions.find(x => x.id === game.steal.question);
+    if (q) return play(q, game.steal.options, true);
+    game = settleSteal(game, false);
+  }
   if (game.players.length === 1) return ask();
   const f = friend(game.players[currentPlayer(game)].friend);
-  show(`${scores()}${banner()}
+  show(`${raceTop()}${banner()}
     <div class="pass" style="--c:${f.color}"><p>Pass the device to</p>${badge(f, 'huge')}<h2 tabindex="-1">${f.name}</h2>
     <button id="ready" class="main">I'm ready</button></div>`, 'play');
   bindQuit();
@@ -185,23 +196,30 @@ function nextTurn() {
 function ask() {
   const picked = pickQuestion(pool(questions, game.settings), store.get('used', []), game.asked);
   const q = picked.question;
+  store.set('used', picked.used);
   game = { ...game, asked: [...game.asked, q.id] };
   store.set('game', game);
 
-  const f = friend(game.players[currentPlayer(game)].friend);
-  const options = shuffle(q.answers);
+  play(q, shuffle(q.answers));
+}
+
+/** Show a question to the player who has the turn, or to the one who steals it. */
+function play(q, options, stealing = false) {
+  const { by, tried } = stealing ? game.steal : { by: currentPlayer(game) };
+  const f = friend(game.players[by].friend);
+  const solo = game.players.length === 1;
   const right = q.answers[0];
   let done = false;
   const cut = learning() ? wordHelp(words, q) : text => [text];
   const card = { question: cut(q.question, false), options: options.map(o => cut(o, true)) };
   const hint = !game.words?.length && [card.question, ...card.options].flat().some(p => p.entry);
-  show(`${scores()}${banner()}
+  show(`${solo ? raceTop() : scores(by)}${banner()}
     <article class="card">
-      <p class="who">${badge(f, 'small')}<b>${f.name}</b><span>Season ${q.season} · ${cap(q.level)}</span></p>
+      <p class="who">${badge(f, 'small')}<b>${f.name}</b><span>${stealing ? 'Steal for 1 point' : `Season ${q.season} · ${cap(q.level)}`}</span></p>
       ${game.settings.timer ? '<div class="time"><i></i></div>' : ''}
       <h2 tabindex="-1">${helpText(card.question)}</h2>
       ${hint ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
-      <div class="answers">${card.options.map((o, i) => `<div class="answer"><button data-a="${i}" aria-label="${'ABCD'[i]}: ${options[i]}"></button><i>${'ABCD'[i]}</i><span>${helpText(o)}</span></div>`).join('')}</div>
+      <div class="answers">${card.options.map((o, i) => `<div class="answer ${stealing && options[i] === tried ? 'tried' : ''}"><button data-a="${i}" ${stealing && options[i] === tried ? 'disabled' : ''} aria-label="${'ABCD'[i]}: ${options[i]}"></button><i>${'ABCD'[i]}</i><span>${helpText(o)}</span></div>`).join('')}</div>
       <div class="result" role="status"></div>
     </article>`, 'play');
   bindQuit();
@@ -211,25 +229,42 @@ function ask() {
     done = true;
     clearInterval(ticker);
     const correct = chosen === right;
-    store.set('used', correct || !MISSED_COME_BACK ? [...picked.used, q.id] : picked.used);
-    game = answer(game, correct);
+    if (correct || !MISSED_COME_BACK) store.set('used', [...new Set([...store.get('used', []), q.id])]);
+    const scoresBefore = game.players.map(p => p.score);
+    const missed = stealing || !correct ? currentPlayer(game) : null;
+    const offer = stealing || correct ? null : offerSteal(game, q.id, chosen, options);
+    game = offer ?? (stealing ? settleSteal(game, correct) : answer(game, correct));
     store.set('game', game);
+    last = { scores: scoresBefore, missed };
     root.querySelectorAll('[data-a]').forEach(b => {
       const o = options[+b.dataset.a];
       const row = b.parentElement;
+      if (row.classList.contains('tried')) return;
       b.disabled = true;
       // After a miss, the right answer stays secret: only the chosen button changes.
       if (correct && o === right) { row.classList.add('right'); row.querySelector('i').textContent = '✓'; }
       else if (o === chosen) { row.classList.add('wrong'); row.querySelector('i').textContent = '✕'; }
       else row.classList.add('dim');
     });
-    const say = correct ? 'Correct!' : chosen === null ? "Time's up." : 'Not this time.';
-    root.querySelector('.result').innerHTML = `<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span></p><button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`;
+    const say = correct ? (stealing ? 'Stolen! One point for you.' : 'Correct!') : chosen === null ? "Time's up." : stealing ? 'No steal this time.' : 'Not this time.';
+    const thief = offer && friend(game.players[offer.steal.by].friend);
+    root.querySelector('.result').innerHTML = `<div class="react">${actor(f.id, correct ? 'cheer' : 'slump')}<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span></p></div>
+      ${offer ? `<div class="steal" style="--c:${thief.color}">${actor(thief.id, 'wait')}<p><b>${thief.name}, can you steal it?</b></p></div>
+        <button id="next" class="main">Steal the question</button><button id="skip" class="second">No, thanks</button>`
+      : `<button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`}`;
     root.querySelector('.card').classList.add(correct ? 'yes' : 'no');
-    on('#next', nextTurn);
+    if (correct) {
+      const box = root.querySelector('.react');
+      box.style.position = 'relative';
+      burst(box, FRIENDS.map(x => x.color));
+    }
+    on('#next', offer ? () => play(q, options, true) : nextTurn);
+    on('#skip', () => { game = settleSteal(game, false); store.set('game', game); nextTurn(); });
+    // In a game alone there is no screen between the turns, so the race moves here.
+    if (solo) root.querySelector('.race').outerHTML = race(game, last, 0);
     const next = root.querySelector('#next');
     next.focus({ preventScroll: true });
-    next.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    (root.querySelector('#skip') ?? next).scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
   on('[data-a]', b => finish(options[+b.dataset.a]));
   on('[data-word]', b => explain(b.dataset.word));
@@ -237,12 +272,12 @@ function ask() {
   if (game.settings.timer) {
     const total = game.settings.timer * 1000;
     let left = total;
-    let last = Date.now();
+    let seen = Date.now();
     const barEl = root.querySelector('.time i');
     ticker = setInterval(() => {
       const now = Date.now();
-      if (!helpBox.open) left -= now - last; // the clock waits while you read
-      last = now;
+      if (!helpBox.open) left -= now - seen; // the clock waits while you read
+      seen = now;
       barEl.style.width = Math.max(0, left / total * 100) + '%';
       barEl.classList.toggle('low', left < 5000);
       if (left <= 0) finish(null);
@@ -267,7 +302,7 @@ function showEnd() {
       <p>${record ? 'Your best result so far!' : `Your best is ${best[key]}. Try to beat it!`}</p>`;
   } else {
     const rank = game.players.map((p, i) => ({ ...p, i })).sort((a, b) => (b.i === game.winner) - (a.i === game.winner) || b.score - a.score);
-    text = `<ol class="final">${rank.map(p => { const x = friend(p.friend); return `<li>${badge(x, 'small')}<b>${x.name}</b><span>${p.score}</span></li>`; }).join('')}</ol>`;
+    text = `<ol class="final">${rank.map(p => { const x = friend(p.friend); return `<li>${badge(x, 'small')}<b>${x.name}</b>${p.steals ? `<small>${p.steals} ${p.steals === 1 ? 'steal' : 'steals'}</small>` : ''}<span>${p.score}</span></li>`; }).join('')}</ol>`;
   }
   const bits = Array.from({ length: 28 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${FRIENDS[i % 6].color};animation-delay:${(i % 9) * .22}s"></i>`).join('');
   const again = game.settings;
@@ -280,7 +315,7 @@ function showEnd() {
       ${pairsFor(learned).length > 1 ? '<button id="practice" class="second">Practice: find the pairs</button>' : ''}</section><section id="match" class="learned"></section>` : ''}</div>`, 'over');
   game = null;
   store.set('game', null);
-  on('#again', () => { game = newGame(again); store.set('game', game); nextTurn(); });
+  on('#again', () => { last = null; game = newGame(again); store.set('game', game); nextTurn(); });
   on('#change', () => showSetup());
   on('#practice', () => {
     const box = root.querySelector('#match');

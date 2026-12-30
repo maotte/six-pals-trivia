@@ -1,6 +1,6 @@
 // Small people for the player screens, all built from the same simple body.
 // What tells them apart is the color, the pose and the item, not the face.
-// Parts with class "mv" move; the movement itself is in css/style.css.
+// Parts with class "mv" move; the movement itself is in shared/cast.css.
 
 const INK = '#3b2063', SKIN = '#e8b48f', SUN = '#ffd257';
 
@@ -8,7 +8,8 @@ const limb = (d, color, w = 7) => `<path d="${d}" fill="none" stroke="${color}" 
 const hand = (x, y) => `<circle cx="${x}" cy="${y}" r="4" fill="${SKIN}"/>`;
 const head = `<rect x="44" y="34" width="8" height="9" fill="${SKIN}"/><circle cx="48" cy="26" r="12" fill="${SKIN}"/>
   <circle cx="44" cy="27" r="1.5" fill="${INK}"/><circle cx="52" cy="27" r="1.5" fill="${INK}"/>
-  <path d="M43.5 31.500q4.5 4 9 0" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>`;
+  <path class="smile" d="M43.5 31.500q4.5 4 9 0" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>
+  <path class="frown" display="none" d="M44 34q4-4 8 0" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>`;
 const cap = color => `<path d="M35.5 24a12.5 12.5 0 0 1 25 0z" fill="${color}"/>`;
 const legs = color => limb('M43 66V87', color, 8) + limb('M53 66V87', color, 8)
   + limb('M40 90h4M52 90h4', INK, 6);
