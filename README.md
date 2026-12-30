@@ -21,7 +21,7 @@ These are original, fan-made games. They are not connected to the makers of the 
 
 The player figures race to the finish between the turns.
 
-With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. You can also listen to it. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
+With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. In an answer, tap the **?** instead. You can also listen to a word. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
 
 Playing alone is a race to the target with as few mistakes as possible.
 
@@ -29,7 +29,7 @@ Playing alone is a race to the target with as few mistakes as possible.
 
 1. Choose how far you have watched. Puzzles never give away a later season.
 2. Tap four words that belong together, then Check. Some words seem to fit in two groups, but only one way to sort all 16 works.
-3. Stuck? A hint gives the name of a group, and a second hint solves that group. Fewer misses and hints give more stars. You cannot lose.
+3. Stuck? A hint gives the name of a group, and a second hint solves that group, after you say you are sure. Fewer misses and hints give more stars. You cannot lose.
 4. Each group you find gives hearts: one for the first, two for the next in a row, and so on. A miss, or a hint that solves a group, starts the count again. Ten hearts is the most for one puzzle.
 5. At the end you see how each group fits the series.
 
@@ -49,7 +49,7 @@ Two moments from the same episode can go in either order. **Learn English** work
 
 1. Choose the number of players, a friend for each, how far you have watched and how long the race is.
 2. Tap or swipe the dado. It says its number in English, and with **Learn English** on also in Spanish. Your figure walks that many squares.
-3. Do what the square says. A right answer, or a word that the others guess, brings you 2 squares ahead. A miss costs nothing, and the right answer stays secret. The subway takes you 3 squares ahead, and a surprise can be good or bad.
+3. The card of the square opens by itself. Do what it says. A right answer, or a word that the others guess, brings you 2 squares ahead. A miss costs nothing, and the right answer stays secret. The subway takes you 3 squares ahead, and a surprise can be good or bad.
 4. The first one home wins at once. You do not need the exact number.
 
 Playing alone is a race home in as few turns as possible, without the acting and describing squares.

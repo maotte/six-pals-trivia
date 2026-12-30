@@ -1,6 +1,9 @@
 // Learn English: finds the harder words in a question and explains them.
 // No screen code in here, so it can be tested on its own.
 
+/** The words with help in a piece of text, each one once. */
+export const helped = pieces => [...new Set(pieces.filter(p => p.entry).map(p => p.entry.word))];
+
 export function parseWords(text) {
   return text.split('\n').filter(l => l.trim() && !l.startsWith('#')).map(line => {
     const [forms, meaning, spanish, notIn = ''] = line.split(' | ').map(p => p.trim());

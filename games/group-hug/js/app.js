@@ -35,9 +35,16 @@ const HUG = 1500; // how long a hug takes
 const COLORS = ['#ffd257', '#7fd6c2', '#a9c4ff', '#ff9d8a']; // as in the style sheet
 const heart = '♥\uFE0E'; // the text sign, not the emoji
 const starRow = n => `<span class="stars" role="img" aria-label="${n} of 3 stars">${'★'.repeat(n)}<i>${'★'.repeat(3 - n)}</i></span>`;
-// The width of the longest part of a word, in letters. M and W are wide, and I, L, T, F, J and R are narrow.
-const width = part => [...part].reduce((n, c) => n + (/[mw]/i.test(c) ? 1.6 : /[iltfjr]/.test(c) ? .65 : 1.08), 0);
-const longest = word => Math.max(6, ...word.split(/[ -]/).map(width)).toFixed(1);
+// How wide the longest part of each word is, in letter heights, measured in the font of this device.
+function widths(list) {
+  const ruler = document.createElement('span');
+  ruler.className = 'ruler';
+  root.querySelector('#board').append(ruler);
+  const wide = part => { ruler.textContent = part; return ruler.getBoundingClientRect().width / 100; };
+  const found = new Map(list.map(w => [w, Math.max(...w.split(/ |(?<=-)/).map(wide)).toFixed(3)]));
+  ruler.remove();
+  return found;
+}
 
 function show(html, screen) {
   root.className = screen;
@@ -102,7 +109,12 @@ function play(p, resume = false) {
   on('#quit', () => showStart());
   on('#mix', () => { game = { ...game, order: shuffle(game.order) }; store.set('game', game); drawBoard(); });
   on('#clear', () => { picked = []; update(); });
-  on('#hint', () => { const r = hint(game, puzzle); picked = []; apply(r); });
+  on('#hint', () => {
+    if (!named()) return useHint();
+    const d = document.getElementById('solve'); // Solve it is where Hint was, so a double tap must not give a group away
+    d.returnValue = '';
+    d.showModal();
+  });
   on('#check', () => apply(guess(game, puzzle, picked)));
   team();
   drawFound();
@@ -110,6 +122,8 @@ function play(p, resume = false) {
   say(named() ?? 'Find four words that belong together.');
   explain(null);
 }
+
+function useHint() { const r = hint(game, puzzle); picked = []; apply(r); }
 
 /** Learn English: show the meaning of the word that was tapped. */
 function explain(word) {
@@ -194,7 +208,8 @@ function drawFound() {
 }
 
 function drawBoard() {
-  root.querySelector('#board').innerHTML = game.order.map(w => `<button data-word="${w}" style="--n:${longest(w)}"><span>${w}</span></button>`).join('');
+  const wide = widths(game.order);
+  root.querySelector('#board').innerHTML = game.order.map(w => `<button data-word="${w}" style="--n:${wide.get(w)}"><span>${w}</span></button>`).join('');
   on('[data-word]', b => {
     const w = b.dataset.word;
     root.querySelectorAll('.near,.miss').forEach(x => x.classList.remove('near', 'miss'));
@@ -249,6 +264,8 @@ function showEnd() {
 }
 
 /* ---------- Start and offline ---------- */
+
+document.getElementById('solve').addEventListener('close', e => { if (e.target.returnValue === 'solve') useHint(); });
 
 try {
   const r = await fetch('data/puzzles.txt');

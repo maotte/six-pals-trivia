@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parseSeason } from '../games/six-pals/js/game.js';
-import { parseWords, wordHelp } from '../games/six-pals/js/words.js';
+import { parseWords, wordHelp, helped } from '../games/six-pals/js/words.js';
 import { pairsFor } from '../games/six-pals/js/match.js';
 
 const read = f => readFileSync(new URL(`../games/six-pals/data/${f}`, import.meta.url), 'utf8');
@@ -45,4 +45,11 @@ test('every word can be seen in at least one question', () => {
     for (const p of [...cut(q.question, false), ...q.answers.flatMap(a => cut(a, true))]) if (p.entry) seen.add(p.entry.word);
   }
   assert.deepEqual(words.filter(w => !seen.has(w.word)).map(w => w.word), []);
+});
+
+test('the help button of an answer names each word with help once', () => {
+  const list = parseWords('cup | a thing to drink from | taza\nbee | an insect | abeja');
+  const cut = wordHelp(list, { question: 'What does Joey see?', answers: ['A cup, a bee and a cup'] });
+  assert.deepEqual(helped(cut('A cup, a bee and a cup', true)), ['cup', 'bee']);
+  assert.deepEqual(helped(cut('A dog', true)), []);
 });

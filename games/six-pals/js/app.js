@@ -1,7 +1,7 @@
 // The screens. The rules live in game.js.
 import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer, offerSteal, settleSteal } from './game.js';
 import { FRIENDS, friend, LOGO } from './friends.js';
-import { parseWords, wordHelp } from './words.js';
+import { parseWords, wordHelp, helped } from './words.js';
 import { startMatch, pairsFor } from './match.js';
 import { startOffline, installed } from '../../../shared/offline.js';
 import { actor, race, burst } from '../../../shared/cast.js';
@@ -136,7 +136,16 @@ function helpText(pieces) {
   return pieces.map(p => typeof p === 'string' ? p : `<button class="word" data-word="${p.entry.word}">${p.text}</button>`).join('');
 }
 
-function explain(word) {
+// The text of an answer. Its help has a button of its own, so that a tap on the answer always chooses it.
+function answerText(pieces) {
+  const list = helped(pieces);
+  return `<span>${pieces.map(p => p.text ?? p).join('')}</span>${list.length ? `<button class="ask" data-words="${list.join('|')}" aria-label="Help with ${list.join(' and ')}">?</button>` : ''}`;
+}
+const tipFor = (question, answers) => question.some(p => p.entry) ? 'Tap an underlined word for help.' : answers.flat().some(p => p.entry) ? 'Tap ? for help with a word.' : '';
+
+function explain(word, more = []) {
+  nextWords = more;
+  document.getElementById('help-next').textContent = more.length ? 'Next word' : 'Got it';
   const entry = words.find(e => e.word === word);
   if (!(game.words ?? []).includes(word)) {
     game = { ...game, words: [...(game.words ?? []), word] };
@@ -145,9 +154,14 @@ function explain(word) {
   document.getElementById('help-word').textContent = entry.word;
   document.getElementById('help-meaning').textContent = `${cap(entry.meaning)}.`;
   document.getElementById('help-spanish').textContent = entry.spanish;
+  helpBox.returnValue = '';
   helpBox.showModal();
 }
-helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close(); });
+helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close('stop'); });
+// An answer can have more than one word with help. They come one after the other.
+let nextWords = [];
+helpBox.addEventListener('cancel', () => { nextWords = []; });
+helpBox.addEventListener('close', () => { if (helpBox.returnValue !== 'stop' && nextWords.length) explain(nextWords[0], nextWords.slice(1)); });
 
 /* ---------- Playing ---------- */
 
@@ -212,16 +226,16 @@ function play(q, options, stealing = false) {
   let done = false;
   const cut = learning() ? wordHelp(words, q) : text => [text];
   const card = { question: cut(q.question, false), options: options.map(o => cut(o, true)) };
-  const hint = !game.words?.length && [card.question, ...card.options].flat().some(p => p.entry);
+  const hint = game.words?.length ? '' : tipFor(card.question, card.options);
   show(`${solo ? raceTop() : scores(by)}${banner()}
     <article class="card">
       <p class="who">${badge(f, 'small')}<b>${f.name}</b><span>${stealing ? 'Steal for 1 point' : `Season ${q.season} · ${cap(q.level)}`}</span></p>
       ${game.settings.timer ? '<div class="time"><i></i></div>' : ''}
       <h2 tabindex="-1">${helpText(card.question)}</h2>
-      ${hint ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
-      <div class="answers">${card.options.map((o, i) => `<div class="answer ${stealing && options[i] === tried ? 'tried' : ''}"><button data-a="${i}" ${stealing && options[i] === tried ? 'disabled' : ''} aria-label="${'ABCD'[i]}: ${options[i]}"></button><i>${'ABCD'[i]}</i><span>${helpText(o)}</span></div>`).join('')}</div>
-      <div class="result" role="status"></div>
-    </article>`, 'play');
+      ${hint ? `<p class="tip">${hint}</p>` : ''}
+      <div class="answers">${card.options.map((o, i) => `<div class="answer ${stealing && options[i] === tried ? 'tried' : ''}"><button data-a="${i}" ${stealing && options[i] === tried ? 'disabled' : ''} aria-label="${'ABCD'[i]}: ${options[i]}"></button><i>${'ABCD'[i]}</i>${answerText(o)}</div>`).join('')}</div>
+    </article>
+    <footer class="bar result" role="status"></footer>`, 'play');
   bindQuit();
 
   const finish = chosen => {
@@ -248,9 +262,8 @@ function play(q, options, stealing = false) {
     });
     const say = correct ? (stealing ? 'Stolen! One point for you.' : 'Correct!') : chosen === null ? "Time's up." : stealing ? 'No steal this time.' : 'Not this time.';
     const thief = offer && friend(game.players[offer.steal.by].friend);
-    root.querySelector('.result').innerHTML = `<div class="react">${actor(f.id, correct ? 'cheer' : 'slump')}<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span></p></div>
-      ${offer ? `<div class="steal" style="--c:${thief.color}">${actor(thief.id, 'wait')}<p><b>${thief.name}, can you steal it?</b></p></div>
-        <button id="next" class="main">Steal the question</button><button id="skip" class="second">No, thanks</button>`
+    root.querySelector('.result').innerHTML = `<div class="react">${actor(f.id, correct ? 'cheer' : 'slump')}<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span>${offer ? `<b class="thief">${thief.name}, can you steal it?</b>` : ''}</p>${offer ? actor(thief.id, 'wait') : ''}</div>
+      ${offer ? `<div class="choice"><button id="skip" class="second">No, thanks</button><button id="next" class="main">Steal it</button></div>`
       : `<button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`}`;
     root.querySelector('.card').classList.add(correct ? 'yes' : 'no');
     if (correct) {
@@ -262,12 +275,12 @@ function play(q, options, stealing = false) {
     on('#skip', () => { game = settleSteal(game, false); store.set('game', game); nextTurn(); });
     // In a game alone there is no screen between the turns, so the race moves here.
     if (solo) root.querySelector('.race').outerHTML = race(game, last, 0);
-    const next = root.querySelector('#next');
-    next.focus({ preventScroll: true });
-    (root.querySelector('#skip') ?? next).scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    root.querySelector('#next').focus({ preventScroll: true });
+    scrollTo({ top: 0, behavior: 'smooth' }); // the question stays in view, above the bar
   };
   on('[data-a]', b => finish(options[+b.dataset.a]));
   on('[data-word]', b => explain(b.dataset.word));
+  on('[data-words]', b => { const [first, ...more] = b.dataset.words.split('|'); explain(first, more); });
 
   if (game.settings.timer) {
     const total = game.settings.timer * 1000;

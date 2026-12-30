@@ -4,7 +4,7 @@ import { SQUARES, DADO, ART } from './art.js';
 import { NUMBERS, wakeVoice, sayNumber } from './say.js';
 import { MAX_PLAYERS, parseSeason, shuffle } from '../../six-pals/js/game.js';
 import { FRIENDS, friend } from '../../six-pals/js/friends.js';
-import { parseWords, wordHelp } from '../../six-pals/js/words.js';
+import { parseWords, wordHelp, helped } from '../../six-pals/js/words.js';
 import { startMatch, pairsFor } from '../../six-pals/js/match.js';
 import { parseMoments } from '../../what-happened-first/js/game.js';
 import { actor, burst } from '../../../shared/cast.js';
@@ -13,6 +13,7 @@ import { canSpeak, speak, SPEAKER } from '../../../shared/speak.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const LENGTHS = { short: 'Short', normal: 'Normal', long: 'Long' };
+const LOOK = 1200; // how long you see the square before its card opens
 const CLOCK = 60; // seconds to act or describe
 const root = document.getElementById('app');
 const cap = s => s[0].toUpperCase() + s.slice(1);
@@ -129,7 +130,11 @@ const listen = document.getElementById('help-listen');
 listen.innerHTML = `${SPEAKER} Listen`;
 listen.hidden = !canSpeak();
 listen.addEventListener('click', () => speak(document.getElementById('help-word').textContent));
-helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close(); });
+helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close('stop'); });
+// An answer can have more than one word with help. They come one after the other.
+let nextWords = [];
+helpBox.addEventListener('cancel', () => { nextWords = []; });
+helpBox.addEventListener('close', () => { if (helpBox.returnValue !== 'stop' && nextWords.length) explain(nextWords[0], nextWords.slice(1)); });
 
 const lookUp = word => words.find(e => e.word === word) ?? cards.find(c => c.word === word && c.spanish);
 function learned(word) {
@@ -139,12 +144,22 @@ function learned(word) {
 const helpText = pieces => pieces.map(p => typeof p === 'string' ? p : `<button class="word" data-word="${p.entry.word}">${p.text}</button>`).join('');
 const cutter = card => game.settings.learn ? wordHelp(words, card) : text => [text];
 
-function explain(word) {
+// The text of an answer. Its help has a button of its own, so that a tap on the answer always chooses it.
+function answerText(pieces) {
+  const list = helped(pieces);
+  return `<span>${pieces.map(p => p.text ?? p).join('')}</span>${list.length ? `<button class="ask" data-words="${list.join('|')}" aria-label="Help with ${list.join(' and ')}">?</button>` : ''}`;
+}
+const tipFor = (question, answers) => question.some(p => p.entry) ? 'Tap an underlined word for help.' : answers.flat().some(p => p.entry) ? 'Tap ? for help with a word.' : '';
+
+function explain(word, more = []) {
+  nextWords = more;
+  document.getElementById('help-next').textContent = more.length ? 'Next word' : 'Got it';
   const entry = lookUp(word);
   learned(word);
   document.getElementById('help-word').textContent = entry.word;
   document.getElementById('help-meaning').textContent = `${cap(entry.meaning)}.`;
   document.getElementById('help-spanish').textContent = entry.spanish;
+  helpBox.returnValue = '';
   helpBox.showModal();
 }
 
@@ -178,7 +193,13 @@ function drawBoard(at) {
     const y = (rows - 1 - r) * 100 + 50;
     return r % 2 ? `L550 ${y}L50 ${y}` : `${r ? 'L' : 'M'}50 ${y}L550 ${y}`;
   }).join('');
-  return `<div class="board" style="--rows:${rows}"><svg class="road" viewBox="0 0 600 ${rows * 100}" aria-hidden="true"><path d="${road}"/><path class="dash" d="${road}"/></svg>
+  // An arrow between every two squares, because every second street goes back.
+  const arrows = Array.from({ length: rows * WIDTH - 1 }, (_, i) => {
+    const [a, b] = [spot(i), spot(i + 1)];
+    const x = (a.col + b.col + 1) * 50, y = (rows * 2 - 1 - a.row - b.row) * 50;
+    return `<path class="arrow" d="M-5-9 5 0-5 9" transform="translate(${x} ${y}) rotate(${b.row > a.row ? -90 : b.col > a.col ? 0 : 180})"/>`;
+  }).join('');
+  return `<div class="board" style="--rows:${rows}"><svg class="road" viewBox="0 0 600 ${rows * 100}" aria-hidden="true"><path d="${road}"/>${arrows}</svg>
     ${board(game.settings).map((t, i) => {
       const { row, col } = spot(i);
       return `<span class="tile ${t}" style="--t:${SQUARES[t].color};left:${(col + .5) / WIDTH * 100}%;top:${(rows - row - .5) / rows * 100}%">${SQUARES[t].icon}</span>`;
@@ -269,13 +290,15 @@ async function showBoard(moves = [], skipped = []) {
   dado.addEventListener('click', roll);
 }
 
-function arrive(told) {
+// Shows the square for a moment. Then its card opens by itself.
+async function arrive(told) {
+  const mine = view;
   const s = SQUARES[game.pending.type];
   root.querySelector('.dado').hidden = true;
   root.querySelector('.where').textContent = `You are in ${place(game.players[game.turn].at, game.settings.length)}.`;
-  told.innerHTML = `<p class="landed"><span class="tile" style="--t:${s.color}">${s.icon}</span><span><b>${s.name}</b>${s.text}</span></p><button id="open" class="main">${game.pending.type === 'subway' ? 'Get in' : 'Take a card'}</button>`;
-  on('#open', showCard);
-  root.querySelector('#open').focus({ preventScroll: true });
+  told.innerHTML = `<p class="landed"><span class="tile" style="--t:${s.color}">${s.icon}</span><span><b>${s.name}</b>${s.text}</span></p>`;
+  await new Promise(done => setTimeout(done, LOOK));
+  if (view === mine) showCard();
 }
 
 /* ---------- The cards ---------- */
@@ -313,6 +336,7 @@ function card(inner) {
   show(`${top()}<article class="card" style="--t:${s.color}"><p class="who">${badge(f, 'small')}<b>${f.name}</b><span class="kind">${s.icon}${s.name}</span></p>${inner}</article>`, 'play');
   bindQuit();
   on('[data-word]', b => explain(b.dataset.word));
+  on('[data-words]', b => { const [first, ...more] = b.dataset.words.split('|'); explain(first, more); });
 }
 
 function showCard() {
@@ -335,9 +359,9 @@ function showCard() {
 }
 
 function choose(title, pieces, options, whenRight = () => {}) {
-  const tip = !game.words.length && [pieces, ...options.map(o => o.pieces)].flat().some(p => p.entry);
-  card(`<h2 tabindex="-1">${helpText(pieces)}</h2>${tip ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
-    <div class="answers">${options.map((o, i) => `<div class="answer"><button data-a="${i}"></button><i>${'ABCD'[i]}</i><span>${helpText(o.pieces)}</span></div>`).join('')}</div>
+  const tip = game.words.length ? '' : tipFor(pieces, options.map(o => o.pieces));
+  card(`<h2 tabindex="-1">${helpText(pieces)}</h2>${tip ? `<p class="tip">${tip}</p>` : ''}
+    <div class="answers">${options.map((o, i) => `<div class="answer"><button data-a="${i}"></button><i>${'ABCD'[i]}</i>${answerText(o.pieces)}</div>`).join('')}</div>
     <div class="result" role="status"></div>`);
   root.querySelectorAll('[data-a]').forEach((b, i) => b.setAttribute('aria-label', `${'ABCD'[i]}: ${options[i].text}`));
   on('[data-a]', b => {
