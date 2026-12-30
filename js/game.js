@@ -1,6 +1,5 @@
 // The rules of the game. No screen code in here, so it can be tested on its own.
 
-export const LEVELS = ['starter', 'easy', 'medium', 'hard', 'mixed'];
 export const MAX_PLAYERS = 4;
 
 /** Turn one season file into question objects. The first answer is the right one. */
@@ -11,8 +10,11 @@ export function parseSeason(text, season) {
   });
 }
 
-/** The questions that fit the chosen seasons and level. */
-export function pool(questions, { seasons, level }) {
+/**
+ * The questions from the chosen seasons, all levels together.
+ * A game saved by the first version can still hold a level; it keeps that level.
+ */
+export function pool(questions, { seasons, level = 'mixed' }) {
   return questions.filter(q => seasons.includes(q.season) && (level === 'mixed' || q.level === level));
 }
 
@@ -47,7 +49,7 @@ export function pickQuestion(candidates, used, askedThisGame = [], random = Math
   return { question, used: [...nextUsed, question.id] };
 }
 
-/** settings: { players: [friendId], seasons: [n], level, target, timer } */
+/** settings: { players: [friendId], seasons: [n], target, timer } */
 export function newGame(settings) {
   return {
     settings,

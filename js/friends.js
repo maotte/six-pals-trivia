@@ -1,5 +1,7 @@
-// The six players to choose from: a name, a color and a small icon of our own.
-// Parts with class "mv" move; the movement itself is in css/style.css.
+import { FIGURES } from './figures.js';
+
+// The six players to choose from: a name, a color a small icon and a figure
+// (figures.js), all drawn for this game. The icon is for places too small for a figure.
 
 const svg = (id, inner) => `<svg class="ic ic-${id}" viewBox="0 0 64 64" aria-hidden="true">${inner}</svg>`;
 
@@ -27,7 +29,7 @@ export const FRIENDS = [
     <g class="mv"><path d="M37 27L52 9l5 5-16 17z" fill="#3b2063"/>
     <path d="M36 25c-6-5-12-2-13 3-1 4-5 3-9 6-7 5-7 14-1 20s16 6 20-1c3-4 2-8 6-9 6-2 7-9 1-14z" fill="#b5531f"/>
     <circle cx="27" cy="39" r="5.5" fill="#3b2063"/><path d="M19 48L50 14" stroke="#fff" stroke-width="1.4"/></g>`) },
-];
+].map(f => ({ ...f, figure: FIGURES[f.id] }));
 
 export const friend = id => FRIENDS.find(f => f.id === id);
 

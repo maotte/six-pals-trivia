@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { newGame, answer, currentPlayer, pickQuestion, pool } from '../js/game.js';
 
-const start = (n, target = 2) => newGame({ players: ['ross', 'joey', 'monica', 'phoebe'].slice(0, n), seasons: [1], level: 'mixed', target, timer: 0 });
+const start = (n, target = 2) => newGame({ players: ['ross', 'joey', 'monica', 'phoebe'].slice(0, n), seasons: [1], target, timer: 0 });
 const play = (g, s) => [...s].reduce((x, c) => answer(x, c === '1'), g);
 
 test('players take turns and a wrong answer costs no points', () => {
@@ -53,8 +53,8 @@ test('no question repeats until all are used', () => {
   assert.notEqual(r.question.id, [...seen].at(-1));
   assert.deepEqual(r.used, ['other', r.question.id]);
 });
-test('the pool follows the seasons and the level', () => {
+test('the pool mixes all levels, but a game saved with a level keeps it', () => {
   const qs = [{ id: 'a', season: 1, level: 'easy' }, { id: 'b', season: 2, level: 'easy' }, { id: 'c', season: 1, level: 'hard' }];
   assert.deepEqual(pool(qs, { seasons: [1], level: 'easy' }).map(q => q.id), ['a']);
-  assert.deepEqual(pool(qs, { seasons: [1], level: 'mixed' }).map(q => q.id), ['a', 'c']);
+  assert.deepEqual(pool(qs, { seasons: [1] }).map(q => q.id), ['a', 'c']);
 });

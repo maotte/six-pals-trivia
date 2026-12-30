@@ -8,7 +8,7 @@ This is an original, fan-made game. It is not connected to the makers of the ser
 
 1. Choose the number of players, and a friend for each.
 2. Choose the seasons you have seen. Questions never give away a later season than the latest one you choose. They can mention earlier seasons.
-3. Choose the level, the points needed to win and, if you like, a timer.
+3. Choose the points needed to win and, if you like, a timer. Every game mixes easy and hard questions.
 4. Take turns. A wrong answer costs nothing. When someone reaches the target, the others finish the round. A tie goes to sudden death.
 
 Playing alone is a race to the target with as few mistakes as possible.
@@ -27,6 +27,7 @@ Playing alone is a race to the target with as few mistakes as possible.
 | `js/game.js` | The rules: turns, final round, sudden death, picking questions |
 | `js/app.js` | The screens |
 | `js/friends.js` | The six players: name, color and icon |
+| `js/figures.js` | The drawings of the six players |
 | `css/style.css` | Colors, layout and animations |
 | `sw.js` | Keeps a copy of the game on the device for offline play |
 | `tests/` | Automatic checks of the rules and the questions |

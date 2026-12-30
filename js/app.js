@@ -1,5 +1,5 @@
 // The screens. The rules live in game.js.
-import { LEVELS, MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer } from './game.js';
+import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer } from './game.js';
 import { FRIENDS, friend, LOGO } from './friends.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
@@ -14,7 +14,8 @@ const store = {
 };
 
 let questions = [];
-let setup = { count: 2, players: [], seasons: [1], level: 'easy', target: 10, timer: 0, ...store.get('setup', {}) };
+let setup = { count: 2, players: [], seasons: [1], target: 10, timer: 0, ...store.get('setup', {}) };
+delete setup.level; // saved by the first version, which let you choose one
 let game = store.get('game', null);
 let ticker = null;
 let offlineReady = false;
@@ -27,7 +28,7 @@ function show(html, screen) {
   root.querySelector('h1,h2')?.focus({ preventScroll: true });
 }
 const on = (selector, fn) => root.querySelectorAll(selector).forEach(el => el.addEventListener('click', () => fn(el)));
-const badge = (f, extra = '') => `<span class="badge ${extra}" style="--c:${f.color}">${f.icon}</span>`;
+const badge = (f, size) => `<span class="badge ${size}" style="--c:${f.color}">${size === 'huge' ? f.figure : f.icon}</span>`;
 
 /* ---------- Setup ---------- */
 
@@ -43,7 +44,7 @@ function poolNote() {
   const n = pool(questions, setup).length;
   if (!n) return '';
   const tight = n < setup.count * setup.target * 1.5;
-  return `${n} questions in this game.${tight ? ' Some may come back in a long game. Add seasons or choose Mixed for more.' : ''}`;
+  return `${n} questions in this game.${tight ? ' Some may come back in a long game. Add seasons for more.' : ''}`;
 }
 
 function showSetup(keepScroll = false) {
@@ -60,15 +61,13 @@ function showSetup(keepScroll = false) {
         <p class="hint">Tap in the order you will play.</p>
         <div class="friends">${FRIENDS.map(f => {
           const at = setup.players.indexOf(f.id);
-          return `<button data-friend="${f.id}" style="--c:${f.color}" aria-pressed="${at >= 0}">${f.icon}<b>${f.name}</b>${at >= 0 ? `<i>${at + 1}</i>` : ''}</button>`;
+          return `<button data-friend="${f.id}" style="--c:${f.color}" aria-pressed="${at >= 0}">${f.figure}<b>${f.name}</b>${at >= 0 ? `<i>${at + 1}</i>` : ''}</button>`;
         }).join('')}</div>
       </section>
       <section><h2>Which seasons have you seen?</h2>
         <p class="hint">Questions never give away a later season than the ones you choose.</p>
         <div class="seasons">${SEASONS.map(s => `<button data-season="${s}" aria-label="Season ${s}" aria-pressed="${setup.seasons.includes(s)}">${s}</button>`).join('')}</div>
         <div class="quick"><button data-all="1">All</button><button data-all="0">None</button></div>
-        <h2>Level</h2>
-        <div class="seg levels">${LEVELS.map(l => `<button data-level="${l}" aria-pressed="${l === setup.level}">${cap(l)}</button>`).join('')}</div>
         <div class="pair">
           <div><h2>Points to win</h2><div class="step"><button data-step="-1" aria-label="Fewer points">−</button><output>${setup.target}</output><button data-step="1" aria-label="More points">+</button></div></div>
           <div><h2>Timer</h2><div class="seg">${TIMERS.map(t => `<button data-timer="${t}" aria-pressed="${t === setup.timer}">${t ? t + 's' : 'Off'}</button>`).join('')}</div></div>
@@ -97,13 +96,12 @@ function showSetup(keepScroll = false) {
     change({ seasons: setup.seasons.includes(s) ? setup.seasons.filter(x => x !== s) : [...setup.seasons, s].sort((a, z) => a - z) });
   });
   on('[data-all]', b => change({ seasons: b.dataset.all === '1' ? [...SEASONS] : [] }));
-  on('[data-level]', b => change({ level: b.dataset.level }));
   on('[data-timer]', b => change({ timer: +b.dataset.timer }));
   on('[data-step]', b => change({ target: Math.min(50, Math.max(1, setup.target + +b.dataset.step)) }));
   on('#resume', nextTurn);
   on('#start', () => {
-    const { players, seasons, level, target, timer } = setup;
-    game = newGame({ players, seasons, level, target, timer });
+    const { players, seasons, target, timer } = setup;
+    game = newGame({ players, seasons, target, timer });
     store.set('game', game);
     nextTurn();
   });
@@ -213,12 +211,12 @@ function showEnd() {
   let text;
   if (solo) {
     const s = game.settings;
-    const key = `${s.level}-${s.target}`;
+    const key = `${s.level ?? 'mixed'}-${s.target}`;
     const best = store.get('best', {});
     const record = best[key] === undefined || w.mistakes < best[key];
     if (record) store.set('best', { ...best, [key]: w.mistakes });
     text = `<p class="big">${s.target} points with ${w.mistakes} ${w.mistakes === 1 ? 'mistake' : 'mistakes'}</p>
-      <p>${record ? 'Your best result at this level!' : `Your best is ${best[key]}. Try to beat it!`}</p>`;
+      <p>${record ? 'Your best result so far!' : `Your best is ${best[key]}. Try to beat it!`}</p>`;
   } else {
     const rank = game.players.map((p, i) => ({ ...p, i })).sort((a, b) => (b.i === game.winner) - (a.i === game.winner) || b.score - a.score);
     text = `<ol class="final">${rank.map(p => { const x = friend(p.friend); return `<li>${badge(x, 'small')}<b>${x.name}</b><span>${p.score}</span></li>`; }).join('')}</ol>`;
