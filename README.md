@@ -1,12 +1,12 @@
 # Amigos Games
 
-A home page with family games for one shared iPhone or iPad. After the first visit everything works without internet.
+A home page with fan-made family games about the TV series Friends, for one shared iPhone or iPad. After the first visit everything works without internet.
 
 | Game | What it is |
 | --- | --- |
 | Six Pals | Trivia for 1 to 4 players about the TV series Friends, with 75 questions per season |
 
-Six Pals is an original, fan-made game. It is not connected to the makers of the series, and it uses no pictures, music or script text from it.
+These are original, fan-made games. They are not connected to the makers of the series, and they use no pictures, music or script text from it.
 
 ## How to play Six Pals
 

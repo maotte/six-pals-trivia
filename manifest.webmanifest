@@ -1,7 +1,7 @@
 {
   "name": "Amigos Games",
   "short_name": "Amigos",
-  "description": "Family games for one iPhone or iPad. They work offline.",
+  "description": "Fan-made family games about the TV series Friends. They work offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

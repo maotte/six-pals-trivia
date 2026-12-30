@@ -7,8 +7,8 @@ const art = id => FRIENDS.find(f => f.id === id);
 export const GAMES = [
   {
     name: 'Six Pals',
-    text: 'Trivia about the TV series Friends',
-    facts: '1 to 4 players',
+    text: 'How well do you remember every season?',
+    facts: 'Trivia for 1 to 4 players',
     href: 'games/six-pals/index.html',
     picture: ['monica', 'joey', 'phoebe'].map(id => `<span style="background:${art(id).color}">${art(id).figure}</span>`).join(''),
   },
