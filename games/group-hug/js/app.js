@@ -1,8 +1,11 @@
 // The screens. The rules live in game.js.
 import { shuffle } from '../../six-pals/js/game.js';
 import { parsePuzzles, newGame, guess, hint, stars, isOver } from './game.js';
+import { parseWords } from '../../six-pals/js/words.js';
+import { startMatch, pairsFor } from '../../six-pals/js/match.js';
 import { ART } from './art.js';
 import { startOffline } from '../../../shared/offline.js';
+import { canSpeak, speak, SPEAKER } from '../../../shared/speak.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const root = document.getElementById('app');
@@ -16,6 +19,8 @@ const store = {
 
 let puzzles = [];
 let puzzle = null;
+let words = new Map(); // word help, by word in small letters
+let learn = store.get('learn', true);
 let game = store.get('game', null);
 let picked = [];
 let offlineReady = false;
@@ -35,6 +40,9 @@ function show(html, screen) {
   root.querySelector('h1,h2')?.focus({ preventScroll: true });
 }
 
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const helpFor = word => words.get(word.toLowerCase());
+
 /* ---------- Choosing a puzzle ---------- */
 
 const open = () => puzzles.filter(p => p.season <= season);
@@ -52,6 +60,9 @@ function showStart(keepScroll = false) {
     <h2>How far have you watched?</h2>
     <p class="hint">Puzzles never give away a later season.</p>
     <div class="seasons">${SEASONS.map(s => `<button data-season="${s}" aria-label="Up to season ${s}" aria-pressed="${s === season}">${s}</button>`).join('')}</div>
+    <h2>Learn English</h2>
+    <p class="hint">Tap a word to see what it means, also in Spanish.</p>
+    <div class="seg"><button data-learn="1" aria-pressed="${learn}">On</button><button data-learn="0" aria-pressed="${!learn}">Off</button></div>
     <div class="go">
       ${saved ? `<button id="resume" class="main">Continue puzzle ${saved.number}</button>` : ''}
       ${next && next !== saved ? `<button id="next" class="${saved ? 'second' : 'main'}">Play puzzle ${next.number}</button>` : ''}
@@ -62,6 +73,7 @@ function showStart(keepScroll = false) {
       `<button data-puzzle="${p.id}" aria-label="Puzzle ${p.number}${done[p.id] ? `, solved with ${done[p.id]} of 3 stars` : ''}" class="${done[p.id] ? 'done' : ''}">${p.number}${done[p.id] ? starRow(done[p.id]) : ''}</button>`).join('')}</div>`).join('')}</div>
     <aside>${offlineReady ? '<p><b>Ready to play offline.</b></p>' : ''}<p>A fan-made game. Not connected to the makers of the series.</p></aside>`, 'start');
   on('[data-season]', b => { season = +b.dataset.season; store.set('season', season); showStart(true); });
+  on('[data-learn]', b => { learn = b.dataset.learn === '1'; store.set('learn', learn); showStart(true); });
   on('#resume', () => play(saved, true));
   on('#next', () => play(next));
   on('[data-puzzle]', b => play(puzzles.find(p => p.id === b.dataset.puzzle), game?.id === b.dataset.puzzle));
@@ -77,6 +89,7 @@ function play(p, resume = false) {
   store.set('game', game);
   show(`<div class="top"><button id="quit" aria-label="Back to all puzzles">✕</button><h1 tabindex="-1">Puzzle ${p.number}</h1><span id="count"></span></div>
     <p id="say" role="status"></p><div id="found"></div><div id="board" role="group" aria-label="Words"></div>
+    ${learn ? '<div id="help" role="status"></div>' : ''}
     <div class="tools"><button id="mix" class="second">Mix</button><button id="clear" class="second">Clear</button><button id="hint" class="second"></button><button id="check" class="main"></button></div>`, 'play');
   on('#quit', () => showStart());
   on('#mix', () => { game = { ...game, order: shuffle(game.order) }; store.set('game', game); drawBoard(); });
@@ -86,6 +99,17 @@ function play(p, resume = false) {
   drawFound();
   drawBoard();
   say(named() ?? 'Find four words that belong together.');
+  explain(null);
+}
+
+/** Learn English: show the meaning of the word that was tapped. */
+function explain(word) {
+  const box = root.querySelector('#help');
+  if (!box) return;
+  const entry = word && helpFor(word);
+  box.innerHTML = !word ? '<p>Tap a word to see what it means.</p>'
+    : `<p><b>${word}</b>${entry ? ` <span lang="es">${entry.spanish}</span><br>${cap(entry.meaning)}.` : ''}</p>${canSpeak() ? `<button id="listen" aria-label="Listen to ${word}">${SPEAKER}</button>` : ''}`;
+  on('#listen', () => speak(word));
 }
 
 function named() {
@@ -128,6 +152,7 @@ function drawBoard() {
     if (picked.includes(w)) picked = picked.filter(x => x !== w);
     else if (picked.length < 4) picked = [...picked, w];
     update();
+    explain(w);
   });
   update();
 }
@@ -153,11 +178,21 @@ function showEnd() {
   game = null;
   store.set('game', null);
   const next = nextPuzzle();
+  const learned = learn ? [...new Set(puzzle.groups.flatMap(g => g.words).map(helpFor).filter(Boolean))] : [];
   show(`<div class="won">${starRow(n)}<h1 tabindex="-1">${['', 'You did it!', 'Well done!', 'Brilliant!'][n]}</h1><p>Puzzle ${puzzle.number} solved with ${text}.</p></div>
     <div id="found">${puzzle.groups.map((g, i) => `<div class="group g${i}"><b>${g.name}</b><span>${g.words.join(', ')}</span><p>${g.story}</p></div>`).join('')}</div>
+    ${learned.length > 1 ? `<section class="learned"><details><summary>${learned.length} English words from this puzzle</summary>
+      <ul>${learned.map(e => `<li><b>${cap(e.word)}</b> <span lang="es">${e.spanish}</span><small>${cap(e.meaning)}.</small></li>`).join('')}</ul></details>
+      ${pairsFor(learned).length > 1 ? '<button id="practice" class="second">Practice: find the pairs</button>' : ''}<div id="match"></div></section>` : ''}
     <div class="go">${next ? `<button id="next" class="main">Play puzzle ${next.number}</button>` : ''}<button id="all" class="second">All puzzles</button></div>`, 'over');
   on('#next', () => play(next));
   on('#all', () => showStart());
+  on('#practice', b => {
+    const box = root.querySelector('#match');
+    startMatch(box, learned);
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    b.textContent = 'Practice again';
+  });
 }
 
 /* ---------- Start and offline ---------- */
@@ -166,6 +201,9 @@ try {
   const r = await fetch('data/puzzles.txt');
   if (!r.ok) throw new Error('The puzzles did not load');
   puzzles = parsePuzzles(await r.text());
+  const w = await fetch('data/words.txt');
+  if (!w.ok) throw new Error('The words did not load');
+  words = new Map(parseWords(await w.text()).flatMap(e => e.forms.map(f => [f.toLowerCase(), e])));
   showStart();
 } catch {
   root.innerHTML = '<p class="fail">The puzzles did not load. Check your connection and open the game again.</p>';
