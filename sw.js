@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = 'a588805bf4';
+const VERSION = '8766073539';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',
@@ -12,6 +12,8 @@ const FILES = [
   'home/logo.js',
   'shared/offline.js',
   'shared/speak.js',
+  'shared/cast.js',
+  'shared/cast.css',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -52,6 +54,7 @@ const FILES = [
   'games/what-happened-first/js/app.js',
   'games/what-happened-first/js/game.js',
   'games/what-happened-first/js/art.js',
+  'games/what-happened-first/js/pictures.js',
   'games/what-happened-first/data/moments.txt',
   'games/what-happened-first/data/words.txt',
 ];

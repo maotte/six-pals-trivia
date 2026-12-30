@@ -1,11 +1,13 @@
 // The screens. The rules live in game.js, and the players come from Six Pals.
-import { parseMoments, open, when, newGame, deal, put, currentPlayer } from './game.js';
+import { parseMoments, open, when, newGame, deal, put, canBet, currentPlayer } from './game.js';
 import { ART } from './art.js';
+import { picture } from './pictures.js';
 import { MAX_PLAYERS } from '../../six-pals/js/game.js';
 import { FRIENDS, friend } from '../../six-pals/js/friends.js';
 import { parseWords, wordHelp } from '../../six-pals/js/words.js';
 import { startMatch, pairsFor } from '../../six-pals/js/match.js';
 import { startOffline } from '../../../shared/offline.js';
+import { actor, race, burst } from '../../../shared/cast.js';
 import { canSpeak, speak, SPEAKER } from '../../../shared/speak.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
@@ -29,13 +31,14 @@ let setup = {
   season: read('grouphug.season', null) ?? Math.max(1, ...(six.seasons ?? [])), ...store.get('setup', {}),
 };
 let game = store.get('game', null);
+let last = null; // what just happened, for the race: { scores, missed }
 let offlineReady = false;
 
 const save = () => store.set('game', game);
 const find = id => moments.find(m => m.id === id);
 const on = (selector, fn) => root.querySelectorAll(selector).forEach(el => el.addEventListener('click', () => fn(el)));
 const badge = (f, size) => `<span class="badge ${size}" style="--c:${f.color}">${size === 'huge' ? f.figure : f.icon}</span>`;
-const placed = (m, extra = '') => `<li class="placed ${extra}"><span>${m.text}</span><small>${when(m)}</small></li>`;
+const placed = (m, extra = '') => `<li class="placed ${extra}" data-id="${m.id}"><div class="print">${picture(m.picture)}<p><span>${m.text}</span><small>${when(m)}</small></p></div></li>`;
 
 function show(html, screen) {
   root.className = screen;
@@ -92,7 +95,7 @@ function showSetup(keepScroll = false) {
   on('[data-season]', b => change({ season: +b.dataset.season }));
   on('[data-target]', b => change({ target: +b.dataset.target }));
   on('[data-learn]', b => change({ learn: b.dataset.learn === '1' }));
-  on('#resume', nextTurn);
+  on('#resume', () => { last = null; nextTurn(); });
   on('#start', () => {
     const { players, season, target, learn } = setup;
     start({ players, season, target, learn });
@@ -101,6 +104,7 @@ function showSetup(keepScroll = false) {
 }
 
 function start(settings) {
+  last = null;
   game = newGame(settings, moments);
   save();
   nextTurn();
@@ -135,15 +139,15 @@ function explain(word) {
 
 /* ---------- Playing ---------- */
 
-function top() {
+function top(racing = false) {
   const now = currentPlayer(game);
   const text = game.players.length === 1 ? ''
     : game.phase === 'final' ? 'Final round! Everyone finishes their turn.'
     : game.phase === 'sudden' ? 'It is a tie! Sudden death: a wrong place can put you out.' : '';
-  return `<div class="top"><button id="quit" aria-label="Stop the game">✕</button><ol class="scores">${game.players.map((p, i) => {
+  return `<div class="top"><button id="quit" aria-label="Stop the game">✕</button>${racing ? `<h1>The race to ${game.settings.target}</h1>` : `<ol class="scores">${game.players.map((p, i) => {
     const f = friend(p.friend);
     return `<li class="${i === now ? 'now' : ''} ${game.order.includes(i) ? '' : 'out'}" aria-label="${f.name}: ${p.score} points">${badge(f, 'small')}<b>${p.score}</b></li>`;
-  }).join('')}</ol><span class="goal">First to ${game.settings.target}</span></div>${text ? `<p class="banner">${text}</p>` : ''}`;
+  }).join('')}</ol>`}<span class="goal">${racing ? '' : `First to ${game.settings.target}`}</span></div>${racing ? race(game, last, now) : ''}${text ? `<p class="banner">${text}</p>` : ''}`;
 }
 
 const bindQuit = () => on('#quit', () => {
@@ -156,7 +160,7 @@ function nextTurn() {
   if (game.phase === 'over') return showEnd();
   if (game.players.length === 1) return ask();
   const f = friend(game.players[currentPlayer(game)].friend);
-  show(`${top()}
+  show(`${top(true)}
     <div class="pass" style="--c:${f.color}"><p>Pass the device to</p>${badge(f, 'huge')}<h2 tabindex="-1">${f.name}</h2>
     <button id="ready" class="main">I'm ready</button></div>`, 'play');
   bindQuit();
@@ -179,16 +183,18 @@ function ask() {
   const label = i => i === 0 ? `Before: ${line[0].text}` : i === line.length ? `After: ${line.at(-1).text}` : `Between: ${line[i - 1].text} And: ${line[i].text}`;
   const gap = i => `<li><button class="gap" data-gap="${i}" aria-pressed="false" aria-label="${label(i)}">${name(i)}</button></li>`;
   const text = helpText(m);
-  show(`${top()}
+  const bets = canBet(game);
+  show(`${top(game.players.length === 1)}
     <article class="moment">
       <p class="who">${badge(f, 'small')}<b>When did this happen?</b>${learn && canSpeak() ? `<button class="say" aria-label="Listen">${SPEAKER}</button>` : ''}</p>
-      <h2 tabindex="-1">${text}</h2>
+      <div class="print">${picture(m.picture)}<h2 tabindex="-1">${text}</h2></div>
       ${text !== m.text && !game.words?.length ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
     </article>
     <p class="ends"><span>↑ Earlier</span></p>
     <ol class="line">${gap(0)}${line.map((x, i) => placed(x) + gap(i + 1)).join('')}</ol>
     <p class="ends"><span>↓ Later</span></p>
-    <footer class="bar"><p class="result" role="status"></p><button id="check" class="main" disabled>Choose a place</button></footer>`, 'play');
+    <footer class="bar"><div class="react">${actor(f.id, 'wait')}<p class="result" role="status">${bets ? 'Are you sure? Bet a moment!' : 'Where does it go?'}</p></div>
+      <div class="checks"><button id="check" class="main" disabled>Choose a place</button>${bets ? '<button id="bet" class="main" hidden>I\'m sure!<small>Right: +2 · Wrong: −1</small></button>' : ''}</div></footer>`, 'play');
   bindQuit();
   on('.say', () => speak(m.text));
   on('[data-word]', b => explain(b.dataset.word));
@@ -203,33 +209,54 @@ function ask() {
       x.textContent = chosen ? 'Here!' : name(+x.dataset.gap);
     });
     check.disabled = false;
-    check.textContent = 'Check';
+    check.innerHTML = bets ? 'Check<small>Right: +1</small>' : 'Check';
+    if (bets) root.querySelector('#bet').hidden = false;
   });
-  check.addEventListener('click', () => {
-    const { correct, game: after } = put(game, moments, place);
+  const settle = bet => {
+    const scores = game.players.map(p => p.score);
+    const { correct, bonus, lost, game: after } = put(game, moments, place, { bet, used: store.get('used', []) });
+    last = { scores, missed: correct ? null : who };
     game = after;
     save();
     const chosen = root.querySelector(`[data-gap="${place}"]`);
     root.querySelectorAll('[data-gap]').forEach(x => { x.disabled = true; if (x !== chosen) x.parentElement.classList.add('shut'); });
     if (correct) {
-      store.set('used', [...new Set([...store.get('used', []), m.id])]);
+      store.set('used', [...new Set([...store.get('used', []), m.id, ...(bonus ? [bonus] : [])])]);
       chosen.parentElement.outerHTML = placed(m, 'new');
+      if (bonus) { // the extra moment hangs itself in its own place
+        const mine = after.lines[who];
+        const html = placed(find(bonus), 'new extra');
+        const before = root.querySelector(`.placed[data-id="${mine[mine.indexOf(bonus) + 1]}"]`);
+        if (before) before.insertAdjacentHTML('beforebegin', html);
+        else root.querySelector('.line').insertAdjacentHTML('beforeend', html);
+      }
     } else {
       // The right place stays secret, because this moment can come back later.
       chosen.classList.add('wrong');
       chosen.textContent = 'Not here';
+      if (lost) root.querySelector(`.placed[data-id="${lost}"]`).classList.add('lost');
     }
     root.querySelector('.moment').classList.add('gone');
-    root.querySelector('.result').innerHTML = correct ? '<b>Yes! It stays in your line.</b>' : '<b>Not this time.</b> The right place stays secret.';
+    root.querySelector('.result').innerHTML = bonus ? '<b>Yes! You win the bet.</b> Here is an extra moment.'
+      : correct ? '<b>Yes! It stays in your line.</b>'
+      : lost ? '<b>Oh no, you lose the bet.</b> One moment falls off your line. The right place stays secret.'
+      : '<b>Not this time.</b> The right place stays secret.';
+    const react = root.querySelector('.react');
+    react.querySelector('.actor').outerHTML = actor(f.id, correct ? 'cheer' : 'slump');
+    if (correct) burst(react, FRIENDS.map(x => x.color));
+    // In a game alone there is no screen between the turns, so the race moves here.
+    if (game.players.length === 1) root.querySelector('.race').outerHTML = race(game, last, 0);
     const next = document.createElement('button');
     next.id = 'next';
     next.className = 'main';
     next.textContent = game.phase === 'over' ? 'See the result' : 'Next';
     next.addEventListener('click', nextTurn);
-    check.replaceWith(next);
+    root.querySelector('.checks').replaceChildren(next);
     next.focus({ preventScroll: true });
     root.querySelector('.new,.wrong').scrollIntoView({ block: 'center', behavior: 'smooth' });
-  }, { once: true });
+  };
+  check.addEventListener('click', () => settle(false));
+  on('#bet', () => settle(true));
 }
 
 /* ---------- The end ---------- */
@@ -245,7 +272,7 @@ function showEnd() {
     const key = `${again.season}-${again.target}`;
     const record = best[key] === undefined || w.mistakes < best[key];
     if (record) store.set('best', { ...best, [key]: w.mistakes });
-    text = `<p class="big">${again.target} moments with ${w.mistakes} ${w.mistakes === 1 ? 'mistake' : 'mistakes'}</p>
+    text = `<p class="big">${w.score} moments with ${w.mistakes} ${w.mistakes === 1 ? 'mistake' : 'mistakes'}</p>
       <p>${record ? 'Your best result so far!' : `Your best is ${best[key]}. Try to beat it!`}</p>`;
   } else {
     const rank = game.players.map((p, i) => ({ ...p, i })).sort((a, b) => (b.i === game.winner) - (a.i === game.winner) || b.score - a.score);

@@ -75,17 +75,13 @@ aside{color:var(--soft);font-size:15px;margin-top:14px;display:grid;gap:6px;text
 dialog{border:0;border-radius:22px;background:#fff8e6;color:var(--ink);max-width:340px;padding:20px}dialog::backdrop{background:#1b0b38b8}dialog form{display:grid;gap:12px}
 #update{position:fixed;left:16px;right:16px;top:max(12px,env(safe-area-inset-top));z-index:5;margin:auto;max-width:460px;background:#fff8e6;color:var(--ink);border-radius:16px;padding:10px 10px 10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}#update button{background:var(--sun)}
 
-/* Each figure moves its own item, but only when it is chosen, has the turn or wins. */
-.mv{transform-box:fill-box;transform-origin:50% 100%}
-[aria-pressed=true] .mv,.huge .mv{animation:sway 1.4s ease-in-out infinite}
-[aria-pressed=true] .fig-monica .mv,.huge .fig-monica .mv{animation:toss 1.1s ease-in-out infinite}
-[aria-pressed=true] .fig-ross .mv,.huge .fig-ross .mv,[aria-pressed=true] .fig-phoebe .mv,.huge .fig-phoebe .mv{animation-name:hop}
-[aria-pressed=true] .fig-rachel .mv,.huge .fig-rachel .mv{transform-origin:50% 0}
-[aria-pressed=true] .fig-chandler .mv,.huge .fig-chandler .mv{animation:juggle .9s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
-@keyframes toss{0%,100%{transform:translateY(60%)}50%{transform:translateY(-120%)}}
-@keyframes hop{0%,100%{transform:none}50%{transform:translateY(-12%)}}
-@keyframes juggle{0%,100%{transform:none}50%{transform:translateY(-30%)}}
+/* Steals */
+.react{display:flex;align-items:center;gap:12px}.react p{flex:1}.react .actor{width:76px;height:76px}
+.steal{display:flex;align-items:center;gap:10px;background:var(--c);border-radius:18px;padding:8px 14px 8px 8px}.steal p{flex:1;font-size:19px;line-height:1.25}.steal .actor{width:76px;height:76px}
+.card .second{color:var(--ink);border-color:#cbbd97}
+.answer.tried{background:#ad9cba;text-decoration:line-through}.answer.tried [data-a]{cursor:default}
+.pass .badge.huge{width:min(38vw,180px);height:min(38vw,180px)}
+.top h1{flex:1;text-align:center;font-size:19px}.final small{font-size:15px;color:var(--soft)}
 @keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
 

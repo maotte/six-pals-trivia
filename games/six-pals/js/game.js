@@ -66,19 +66,42 @@ export function newGame(settings) {
 
 export const currentPlayer = game => game.order[game.turn];
 
-/** Record an answer and move on to the next turn. Returns a new game. */
-export function answer(game, correct) {
+/**
+ * After a miss, the next player may try the same question. Returns the game with the
+ * steal in it, or null when there is none: alone, and in sudden death.
+ * The turn moves on only after settleSteal, so a stopped game can continue here.
+ */
+export function offerSteal(game, question, tried, options) {
+  if (game.players.length < 2 || !['play', 'final'].includes(game.phase)) return null;
+  return { ...game, steal: { by: (currentPlayer(game) + 1) % game.players.length, question, tried, options } };
+}
+
+/** The end of a steal, also when the player did not try. A failed steal costs nothing. */
+export function settleSteal(game, correct) {
+  const { steal, ...rest } = game;
+  return answer(rest, false, { thief: correct ? steal.by : null });
+}
+
+/**
+ * Record an answer and move on to the next turn. Returns a new game.
+ * `points` is what the answer is worth, and `thief` the player who stole the question.
+ */
+export function answer(game, correct, { points = correct ? 1 : 0, thief = null } = {}) {
   if (game.phase === 'over') return game;
   const g = structuredClone(game);
   const who = currentPlayer(g);
   const p = g.players[who];
   if (correct) {
     g.hits.push(who);
-    if (g.phase !== 'sudden') p.score++;
   } else {
     p.mistakes++;
   }
-  if (g.phase === 'play' && p.score >= g.settings.target) g.phase = 'final';
+  if (g.phase !== 'sudden') p.score = Math.max(0, p.score + points);
+  if (thief !== null) {
+    g.players[thief].score++;
+    g.players[thief].steals = (g.players[thief].steals ?? 0) + 1;
+  }
+  if (g.phase === 'play' && g.players.some(x => x.score >= g.settings.target)) g.phase = 'final';
 
   g.turn++;
   if (g.turn < g.order.length) return g;
@@ -86,7 +109,9 @@ export function answer(game, correct) {
   // The round is over.
   let leaders = null;
   if (g.phase === 'final') {
-    leaders = g.order.filter(i => g.players[i].score >= g.settings.target);
+    // Steals and bets can bring a player past the target, so the most points win.
+    const best = Math.max(...g.players.map(x => x.score));
+    leaders = g.order.filter(i => g.players[i].score === best);
   } else if (g.phase === 'sudden') {
     leaders = g.hits.length ? g.hits : g.order;
   }

@@ -91,3 +91,22 @@ test('the help for a word does not give away the name of its group', () => {
     if (e) assert.ok(!stems(e.meaning).some(s => stems(g.name).includes(s)), `${p.id} ${g.name}: ${w}: ${e.meaning}`);
   }
 });
+test('groups in a row give more hearts, and a miss or a solved group ends the streak', () => {
+  const p = puzzles[0];
+  const [a, b, c, d] = p.groups.map(g => g.words);
+  const all = [a, b, c, d].reduce((g, w) => guess(g, p, w).game, newGame(p));
+  assert.equal(all.hearts, 10);
+  let g = guess(guess(newGame(p), p, a).game, p, b).game;
+  assert.equal(g.hearts, 3);
+  g = guess(g, p, [c[0], c[1], c[2], d[0]]).game;
+  assert.equal(g.streak, 0);
+  g = guess(g, p, c).game;
+  assert.equal(g.hearts, 4);
+  g = hint(hint(g, p).game, p).game;
+  assert.deepEqual([g.hearts, g.streak], [4, 0]);
+});
+test('a puzzle saved before there were hearts still works', () => {
+  const p = puzzles[0];
+  const { streak, hearts, ...old } = newGame(p);
+  assert.equal(guess(old, p, p.groups[0].words).game.hearts, 1);
+});

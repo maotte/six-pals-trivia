@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseMoments, open, when, newGame, deal, fits, put, currentPlayer } from '../games/what-happened-first/js/game.js';
+import { parseMoments, open, when, newGame, deal, fits, put, canBet, currentPlayer } from '../games/what-happened-first/js/game.js';
+import { PICTURES } from '../games/what-happened-first/js/pictures.js';
 import { parseWords, wordHelp } from '../games/six-pals/js/words.js';
 
 const read = f => readFileSync(new URL(`../games/${f}`, import.meta.url), 'utf8');
@@ -97,4 +98,36 @@ test('every word help is complete, appears once and is used in a moment', () => 
     assert.ok(e.meaning && e.spanish, e.word);
     assert.ok(seen.has(e), `${e.word} is not used`);
   }
+});
+test('every moment has a picture, and every picture is used', () => {
+  for (const m of moments) assert.ok(PICTURES.includes(m.picture), `${m.id}: ${m.picture}`);
+  assert.deepEqual(PICTURES.filter(p => !moments.some(m => m.picture === p)), []);
+});
+const betting = score => {
+  const game = { ...newGame({ ...settings, target: 5 }, moments), lines: [['1-08', '1-10'], ['1-09']], card: '1-20' };
+  game.players[0].score = score;
+  return game;
+};
+test('a bet needs a moment to lose, and there are none in sudden death', () => {
+  assert.equal(canBet(betting(0)), false);
+  assert.equal(canBet(betting(1)), true);
+  assert.equal(canBet({ ...betting(1), phase: 'sudden' }), false);
+  assert.equal(put(betting(0), moments, 2, { bet: true }).bonus, null);
+});
+test('a won bet brings an extra moment in the right place', () => {
+  for (let n = 0; n < 50; n++) {
+    const { bonus, game } = put(betting(1), moments, 2, { bet: true });
+    assert.equal(game.players[0].score, 3);
+    assert.equal(game.lines[0].length, 4);
+    assert.ok(game.lines[0].includes(bonus) && find(bonus).season === 1);
+    assert.ok(game.asked.includes(bonus));
+    game.lines[0].map(find).forEach((m, i, all) => { if (i) assert.ok(m.at >= all[i - 1].at); });
+  }
+});
+test('a lost bet takes one moment away', () => {
+  const { lost, game } = put(betting(1), moments, 0, { bet: true });
+  assert.ok(['1-08', '1-10'].includes(lost));
+  assert.equal(game.players[0].score, 0);
+  assert.equal(game.lines[0].length, 1);
+  assert.ok(!game.lines[0].includes('1-20'));
 });

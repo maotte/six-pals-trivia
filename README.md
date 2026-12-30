@@ -15,7 +15,10 @@ These are original, fan-made games. They are not connected to the makers of the 
 1. Choose the number of players, and a friend for each.
 2. Choose the seasons you have seen. Questions never give away a later season than the latest one you choose. They can mention earlier seasons.
 3. Choose the points needed to win and, if you like, a timer. Every game mixes easy and hard questions.
-4. Take turns. A wrong answer costs nothing, and the right answer stays secret. A missed question can come back in a later game. When someone reaches the target, the others finish the round. A tie goes to sudden death.
+4. Take turns. A wrong answer costs nothing, and the right answer stays secret. A missed question can come back in a later game. When someone reaches the target, the others finish the round. The most points win, and a tie goes to sudden death.
+5. **Steals:** after a miss, the next player can try the same question for a bonus point, and still gets their own turn. A failed steal costs nothing. There are no steals in sudden death.
+
+The player figures race to the finish between the turns.
 
 With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. You can also listen to it. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
 
@@ -26,7 +29,8 @@ Playing alone is a race to the target with as few mistakes as possible.
 1. Choose how far you have watched. Puzzles never give away a later season.
 2. Tap four words that belong together, then Check. Some words seem to fit in two groups, but only one way to sort all 16 works.
 3. Stuck? A hint gives the name of a group, and a second hint solves that group. Fewer misses and hints give more stars. You cannot lose.
-4. At the end you see how each group fits the series.
+4. Each group you find gives hearts: one for the first, two for the next in a row, and so on. A miss, or a hint that solves a group, starts the count again. Ten hearts is the most for one puzzle.
+5. At the end you see how each group fits the series.
 
 With **Learn English** on, tapping a word also shows a simple meaning and the Spanish word. Tap the speaker to hear it in English. At the end you can practice the words of the puzzle.
 
@@ -35,7 +39,8 @@ With **Learn English** on, tapping a word also shows a simple meaning and the Sp
 1. Choose the number of players, a friend for each, and how far you have watched. To play as one team, choose 1 player.
 2. Everyone starts with one moment in their own line. In your turn you get a new moment. Tap the place where it belongs, then Check.
 3. In the right place, the moment stays in your line and you get a point. In the wrong place it goes away, and the right place stays secret. As your line grows, it gets harder.
-4. When someone reaches the target, the others finish the round. A tie goes to sudden death.
+4. Are you sure? Once you have a moment to lose, you can bet on your place. If you are right, you get an extra moment in your line. If you are wrong, you lose one.
+5. When someone reaches the target, the others finish the round. The most moments win, and a tie goes to sudden death.
 
 Two moments from the same episode can go in either order. **Learn English** works as in Six Pals, and the speaker reads the whole moment aloud.
 
@@ -51,6 +56,7 @@ Two moments from the same episode can go in either order. **Learn English** work
 | --- | --- |
 | `index.html`, `home/` | The home page. `home/games.js` is the list of games |
 | `shared/offline.js` | Offline play and updates, for the home page and all games |
+| `shared/cast.js`, `cast.css` | The player figures in every game: they race, cheer and slump |
 | `sw.js` | Keeps a copy of everything on the device |
 | `games/six-pals/data/` | The questions, one per line, one file per season |
 | `games/six-pals/data/words.txt` | Word help: the word, a simple meaning and the Spanish |
@@ -64,6 +70,7 @@ Two moments from the same episode can go in either order. **Learn English** work
 | `shared/speak.js` | Reads a word aloud with a voice on the device |
 | `games/group-hug/js/game.js`, `app.js` | The rules and the screens of Group Hug |
 | `games/what-happened-first/data/moments.txt` | The moments, with their season and episode, in the order of the series |
+| `games/what-happened-first/js/pictures.js` | The drawings on the photo cards. The last part of each line in `moments.txt` names one |
 | `games/what-happened-first/data/words.txt` | Word help for the moments, on top of the words of Six Pals |
 | `games/what-happened-first/js/game.js`, `app.js` | The rules and the screens. Turns, players and most styles come from Six Pals |
 | `tests/` | Automatic checks of the rules, the questions and the offline file list |
