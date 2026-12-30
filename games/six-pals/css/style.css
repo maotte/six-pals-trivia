@@ -51,16 +51,27 @@ aside{color:var(--soft);font-size:15px;margin-top:14px;display:grid;gap:6px;text
 .time{height:10px;border-radius:5px;background:#e6dcc3;overflow:hidden}.time i{display:block;height:100%;width:100%;background:var(--wall)}.time .low{background:#c8362b}
 .card h2{font-size:clamp(23px,5.6vw,34px);line-height:1.22;font-weight:800;margin:6px 0;text-wrap:balance}
 .answers{display:grid;gap:10px;margin-top:auto}
-.answers button{display:flex;align-items:center;gap:12px;text-align:left;font-size:19px;line-height:1.2;min-height:60px;background:var(--wall);color:#fff}
-.answers i{font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center}
-.answers .right{background:#1f7a4d}.answers .wrong{background:#b32d23}.answers .dim{opacity:.45}
+.answer{position:relative;display:flex;align-items:center;gap:12px;padding:8px 14px;font-weight:700;font-size:19px;line-height:1.35;min-height:60px;border-radius:14px;background:var(--wall);color:#fff}
+.answer:has([data-a]:active){transform:scale(.97)}
+/* The answer button covers the row. Only words with help lie on top of it. */
+.answer [data-a]{position:absolute;inset:0;width:100%;min-height:0;padding:0;background:none}.answer [data-a]:active{transform:none}
+.answer i,.answer span{position:relative;pointer-events:none}
+.answer i{font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center}
+.answer.right{background:#1f7a4d}.answer.wrong{background:#b32d23}.answer.dim{background:#ad9cba}
+.word{pointer-events:auto;display:inline;font:inherit;color:inherit;background:none;border-radius:6px;min-height:0;padding:8px 2px;margin:-8px -2px;text-decoration:underline dotted 3px;text-underline-offset:5px;text-decoration-color:#a07a00}
+.answer .word{text-decoration-color:var(--sun);padding:14px 4px;margin:-14px -4px}
+.tip{font-size:15px;color:#6a558c}
+#help h2{font-size:28px;line-height:1.1}#help p{font-size:19px}#help .es{background:#f1e6c8;border-radius:14px;padding:10px 14px;display:grid}#help .es span{font-size:15px;color:#6a558c}#help .es b{font-size:22px}
+.learned .big:empty{display:none}.learned{width:100%;text-align:left;display:grid;gap:10px}.learned:empty{display:none}.learned h2{font-size:22px;margin-top:14px}
+.learned ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.learned li{background:var(--panel);border-radius:16px;padding:10px 16px;display:grid;grid-template-columns:1fr 1fr;gap:0 12px;align-items:baseline}.learned li span{color:var(--sun);font-weight:700}.learned small{grid-column:1/-1;font-size:15px;color:var(--soft)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}.match>div{display:grid;gap:10px;align-content:start;grid-auto-rows:1fr}.match button{width:100%;min-height:58px;line-height:1.2}.match .found{background:#1f7a4d}.match .miss{animation:shake .35s}
 .result:empty{display:none}.result{display:grid;gap:10px}.result p{font-size:18px}.result span{color:#6a558c;font-size:15px}
-.yes .who .badge{animation:hop .5s 2}.no .answers .wrong{animation:shake .35s}
+.yes .who .badge{animation:hop .5s 2}.no .answer.wrong{animation:shake .35s}
 
 .over{min-height:calc(100dvh - 40px);display:grid;place-items:center}
 .end{display:grid;justify-items:center;gap:14px;text-align:center;width:100%;max-width:420px;position:relative}.end h1{font-size:44px;line-height:1.05;color:var(--sun);font-weight:900}.big{font-size:22px;font-weight:800}
 .final{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:8px}.final li{display:flex;align-items:center;gap:12px;background:var(--panel);border-radius:16px;padding:8px 16px 8px 8px;font-size:20px}.final span:last-child{margin-left:auto;font-weight:800}
-.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none}.confetti i{position:absolute;top:-20px;width:11px;height:17px;border-radius:3px;animation:fall 3.4s linear infinite}
+.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none}.confetti i{position:absolute;top:-20px;width:11px;height:17px;border-radius:3px;animation:fall 3.4s linear 3 both}
 dialog{border:0;border-radius:22px;background:#fff8e6;color:var(--ink);max-width:340px;padding:20px}dialog::backdrop{background:#1b0b38b8}dialog form{display:grid;gap:12px}
 #update{position:fixed;left:16px;right:16px;top:max(12px,env(safe-area-inset-top));z-index:5;margin:auto;max-width:460px;background:#fff8e6;color:var(--ink);border-radius:16px;padding:10px 10px 10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}#update button{background:var(--sun)}
 
@@ -82,7 +93,7 @@ dialog{border:0;border-radius:22px;background:#fff8e6;color:var(--ink);max-width
   body{padding-left:28px;padding-right:28px}
   .cols{grid-template-columns:1fr 1fr;gap:36px}.friends .fig{width:min(100%,132px)}
   .bar{border-radius:22px;margin:22px 0 0;padding:14px 18px}.card{padding:28px;flex:none}
-  .answers{grid-template-columns:1fr 1fr}.answers button{min-height:84px}.goal{width:70px;font-size:16px}
+  .answers{grid-template-columns:1fr 1fr}.answer{min-height:84px}.goal{width:70px;font-size:16px}
   .badge.small{width:44px;height:44px}
 }
 @media(max-height:480px){.pass .badge.huge{width:110px;height:110px}.pass{gap:8px}.bar{position:static}}

@@ -1,6 +1,8 @@
 // The screens. The rules live in game.js.
 import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer } from './game.js';
 import { FRIENDS, friend, LOGO } from './friends.js';
+import { parseWords, wordHelp } from './words.js';
+import { startMatch, pairsFor } from './match.js';
 import { startOffline, installed } from '../../../shared/offline.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
@@ -16,7 +18,8 @@ const store = {
 };
 
 let questions = [];
-let setup = { count: 2, players: [], seasons: [1], target: 10, timer: 0, ...store.get('setup', {}) };
+let words = [];
+let setup = { count: 2, players: [], seasons: [1], target: 10, timer: 0, learn: true, ...store.get('setup', {}) };
 delete setup.level; // saved by the first version, which let you choose one
 let game = store.get('game', null);
 let ticker = null;
@@ -74,6 +77,9 @@ function showSetup(keepScroll = false) {
           <div><h2>Points to win</h2><div class="step"><button data-step="-1" aria-label="Fewer points">−</button><output>${setup.target}</output><button data-step="1" aria-label="More points">+</button></div></div>
           <div><h2>Timer</h2><div class="seg">${TIMERS.map(t => `<button data-timer="${t}" aria-pressed="${t === setup.timer}">${t ? t + 's' : 'Off'}</button>`).join('')}</div></div>
         </div>
+        <h2>Learn English</h2>
+        <p class="hint">Tap an underlined word to see what it means, also in Spanish.</p>
+        <div class="seg"><button data-learn="1" aria-pressed="${setup.learn}">On</button><button data-learn="0" aria-pressed="${!setup.learn}">Off</button></div>
       </section>
     </div>
     <footer class="bar">
@@ -98,17 +104,42 @@ function showSetup(keepScroll = false) {
     change({ seasons: setup.seasons.includes(s) ? setup.seasons.filter(x => x !== s) : [...setup.seasons, s].sort((a, z) => a - z) });
   });
   on('[data-all]', b => change({ seasons: b.dataset.all === '1' ? [...SEASONS] : [] }));
+  on('[data-learn]', b => change({ learn: b.dataset.learn === '1' }));
   on('[data-timer]', b => change({ timer: +b.dataset.timer }));
   on('[data-step]', b => change({ target: Math.min(50, Math.max(1, setup.target + +b.dataset.step)) }));
   on('#resume', nextTurn);
   on('#start', () => {
-    const { players, seasons, target, timer } = setup;
-    game = newGame({ players, seasons, target, timer });
+    const { players, seasons, target, timer, learn } = setup;
+    game = newGame({ players, seasons, target, timer, learn });
     store.set('game', game);
     nextTurn();
   });
   if (keepScroll) scrollTo(0, y);
 }
+
+/* ---------- Learn English ---------- */
+
+const helpBox = document.getElementById('help');
+const learning = () => game.settings.learn ?? setup.learn;
+const tapped = list => (list ?? []).map(w => words.find(e => e.word === w)).filter(Boolean);
+
+// The text of a question or answer, with a button for each word that has help.
+function helpText(pieces) {
+  return pieces.map(p => typeof p === 'string' ? p : `<button class="word" data-word="${p.entry.word}">${p.text}</button>`).join('');
+}
+
+function explain(word) {
+  const entry = words.find(e => e.word === word);
+  if (!(game.words ?? []).includes(word)) {
+    game = { ...game, words: [...(game.words ?? []), word] };
+    store.set('game', game);
+  }
+  document.getElementById('help-word').textContent = entry.word;
+  document.getElementById('help-meaning').textContent = `${cap(entry.meaning)}.`;
+  document.getElementById('help-spanish').textContent = entry.spanish;
+  helpBox.showModal();
+}
+helpBox.addEventListener('click', e => { if (e.target === helpBox) helpBox.close(); });
 
 /* ---------- Playing ---------- */
 
@@ -156,12 +187,16 @@ function ask() {
   const options = shuffle(q.answers);
   const right = q.answers[0];
   let done = false;
+  const cut = learning() ? wordHelp(words, q) : text => [text];
+  const card = { question: cut(q.question, false), options: options.map(o => cut(o, true)) };
+  const hint = !game.words?.length && [card.question, ...card.options].flat().some(p => p.entry);
   show(`${scores()}${banner()}
     <article class="card">
       <p class="who">${badge(f, 'small')}<b>${f.name}</b><span>Season ${q.season} · ${cap(q.level)}</span></p>
       ${game.settings.timer ? '<div class="time"><i></i></div>' : ''}
-      <h2 tabindex="-1">${q.question}</h2>
-      <div class="answers">${options.map((o, i) => `<button data-a="${i}"><i>${'ABCD'[i]}</i><span>${o}</span></button>`).join('')}</div>
+      <h2 tabindex="-1">${helpText(card.question)}</h2>
+      ${hint ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
+      <div class="answers">${card.options.map((o, i) => `<div class="answer"><button data-a="${i}" aria-label="${'ABCD'[i]}: ${options[i]}"></button><i>${'ABCD'[i]}</i><span>${helpText(o)}</span></div>`).join('')}</div>
       <div class="result" role="status"></div>
     </article>`, 'play');
   bindQuit();
@@ -176,11 +211,12 @@ function ask() {
     store.set('game', game);
     root.querySelectorAll('[data-a]').forEach(b => {
       const o = options[+b.dataset.a];
+      const row = b.parentElement;
       b.disabled = true;
       // After a miss, the right answer stays secret: only the chosen button changes.
-      if (correct && o === right) { b.classList.add('right'); b.querySelector('i').textContent = '✓'; }
-      else if (o === chosen) { b.classList.add('wrong'); b.querySelector('i').textContent = '✕'; }
-      else b.classList.add('dim');
+      if (correct && o === right) { row.classList.add('right'); row.querySelector('i').textContent = '✓'; }
+      else if (o === chosen) { row.classList.add('wrong'); row.querySelector('i').textContent = '✕'; }
+      else row.classList.add('dim');
     });
     const say = correct ? 'Correct!' : chosen === null ? "Time's up." : 'Not this time.';
     root.querySelector('.result').innerHTML = `<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span></p><button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`;
@@ -191,13 +227,17 @@ function ask() {
     next.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
   on('[data-a]', b => finish(options[+b.dataset.a]));
+  on('[data-word]', b => explain(b.dataset.word));
 
   if (game.settings.timer) {
     const total = game.settings.timer * 1000;
-    const end = Date.now() + total;
+    let left = total;
+    let last = Date.now();
     const barEl = root.querySelector('.time i');
     ticker = setInterval(() => {
-      const left = end - Date.now();
+      const now = Date.now();
+      if (!helpBox.open) left -= now - last; // the clock waits while you read
+      last = now;
       barEl.style.width = Math.max(0, left / total * 100) + '%';
       barEl.classList.toggle('low', left < 5000);
       if (left <= 0) finish(null);
@@ -226,13 +266,23 @@ function showEnd() {
   }
   const bits = Array.from({ length: 28 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${FRIENDS[i % 6].color};animation-delay:${(i % 9) * .22}s"></i>`).join('');
   const again = game.settings;
+  const learned = learning() ? tapped(game.words) : [];
   show(`<div class="confetti" aria-hidden="true">${bits}</div>
     <div class="end" style="--c:${f.color}">${badge(f, 'huge')}<h1 tabindex="-1">${solo ? 'You did it!' : `${f.name} wins!`}</h1>${text}
-    <button id="again" class="main">Play again</button><button id="change" class="second">Change the setup</button></div>`, 'over');
+    <button id="again" class="main">Play again</button><button id="change" class="second">Change the setup</button>
+    ${learned.length ? `<section class="learned"><h2>Your words from this game</h2>
+      <ul>${learned.map(e => `<li><b>${e.word}</b> <span lang="es">${e.spanish}</span><small>${cap(e.meaning)}.</small></li>`).join('')}</ul>
+      ${pairsFor(learned).length > 1 ? '<button id="practice" class="second">Practice: find the pairs</button>' : ''}</section><section id="match" class="learned"></section>` : ''}</div>`, 'over');
   game = null;
   store.set('game', null);
   on('#again', () => { game = newGame(again); store.set('game', game); nextTurn(); });
   on('#change', () => showSetup());
+  on('#practice', () => {
+    const box = root.querySelector('#match');
+    startMatch(box, learned);
+    box.scrollIntoView({ behavior: 'smooth' });
+    root.querySelector('#practice').textContent = 'Practice again';
+  });
 }
 
 /* ---------- Start and offline ---------- */
@@ -245,6 +295,9 @@ try {
     if (!r.ok) throw new Error(`Season ${s} did not load`);
     return parseSeason(await r.text(), s);
   }))).flat();
+  const w = await fetch('data/words.txt');
+  if (!w.ok) throw new Error('The words did not load');
+  words = parseWords(await w.text());
   showSetup();
 } catch {
   root.innerHTML = '<p class="fail">The questions did not load. Check your connection and open the game again.</p>';

@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = 'b41fa8856a';
+const VERSION = '7cd85ef9e3';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',
@@ -22,6 +22,9 @@ const FILES = [
   'games/six-pals/js/game.js',
   'games/six-pals/js/friends.js',
   'games/six-pals/js/figures.js',
+  'games/six-pals/js/words.js',
+  'games/six-pals/js/match.js',
+  'games/six-pals/data/words.txt',
   'games/six-pals/data/season-01.txt',
   'games/six-pals/data/season-02.txt',
   'games/six-pals/data/season-03.txt',
