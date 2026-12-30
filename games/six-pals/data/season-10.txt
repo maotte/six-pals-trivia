@@ -18,7 +18,7 @@ s10-15 | 6 | easy | What does Phoebe make for Monica and Rachel that they find u
 s10-16 | 7 | easy | What is Rachel afraid of? | Swings | Dogs | Elevators | Boats
 s10-17 | 7 | easy | What is Ross afraid of? | Spiders | Birds | Mice | The dark
 s10-18 | 8 | easy | What kind of contest do Rachel and Phoebe take Emma to? | A beauty contest | A singing contest | A running race | A drawing contest
-s10-19 | 12 | easy | Who walks with Phoebe at her wedding, in place of her father? | Joey | Ross | Chandler | Gunther
+s10-19 | 12 | easy | Who walks with Phoebe at her wedding, in place of her father? | Chandler | Joey | Ross | Gunther
 s10-20 | 13 | easy | Rachel visits her father in the hospital. What happened to him? | He had a heart attack | He broke his leg | He fell off a boat | He had a car crash
 s10-21 | 14 | easy | Phoebe can choose any new name. How does it start? | Princess | Queen | Doctor | Captain
 s10-22 | 15 | easy | Which old girlfriend of Chandler almost becomes his new neighbor? | Janice | Kathy | Joanna | Aurora
