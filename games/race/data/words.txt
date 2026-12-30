@@ -1,0 +1,20 @@
+# Learn English: word help for the surprise cards, on top of games/six-pals/data/words.txt
+# word or phrase, other forms | simple meaning | Spanish that fits how the cards use it
+traffic light | a lamp with red, yellow and green for cars | semáforo
+fresh bread | bread that was made today | pan recién hecho
+pushes | makes something move away | empuja
+squirrel | a small animal with a big tail that eats nuts | ardilla
+street musician | a person who plays music outside for money | músico callejero
+upside down | with the top at the bottom | al revés
+fall asleep | start to sleep | quedarse dormido
+pigeon | a gray bird that lives in cities | paloma
+steals | takes something that is not his | roba
+coin | a small, round piece of metal money | moneda
+sidewalk | the part of the street for people who walk | acera
+line | people who wait one behind the other | cola, fila
+elevator | a machine that takes you up and down in a building | ascensor
+pour | rain very hard | llover a cántaros
+parade | a big party that walks through the streets | desfile
+shortcut | a way that is quicker | atajo
+borrow | use something that belongs to another person | tomar prestado
+roller skates | shoes with wheels | patines de ruedas

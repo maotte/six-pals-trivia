@@ -1,0 +1,60 @@
+# Race Around New York: cards to act out or to describe
+# act or describe | the word | an idea for the player | Spanish (leave out for names)
+# Everyone may see these from season 1 on, so nothing here gives away a story.
+
+act | brush your teeth | clean your teeth in the morning | cepillarse los dientes
+act | play the guitar | make music with your fingers | tocar la guitarra
+act | make a sandwich | put food between two pieces of bread | hacer un sándwich
+act | carry a heavy box | walk slowly, it is not light | cargar una caja pesada
+act | wait for the bus | stand, look at the time, look at the street | esperar el autobús
+act | eat hot pizza | it burns your mouth | comer pizza caliente
+act | cook dinner | cut, mix and taste | preparar la cena
+act | take a photo | tell people to smile | sacar una foto
+act | sing in the shower | wash your hair and sing | cantar en la ducha
+act | look for your keys | look in every pocket | buscar las llaves
+act | walk a big dog | the dog is stronger than you | pasear a un perro grande
+act | drink cold lemonade | it is a very hot day | beber limonada fría
+act | try on shoes | they are too small | probarse zapatos
+act | ride a bicycle | go up a hill | montar en bicicleta
+act | wake up late | look at the clock and jump out of bed | despertarse tarde
+act | stop a taxi | hold your arm up high | parar un taxi
+act | wash the dishes | there are so many plates | lavar los platos
+act | fall asleep | your eyes close slowly | quedarse dormido
+act | wrap a present | use paper and tape | envolver un regalo
+act | feed the birds | throw small pieces of bread | dar de comer a los pájaros
+act | skate on ice | try not to fall | patinar sobre hielo
+act | read a sad book | you need a tissue | leer un libro triste
+act | dance at a wedding | nobody is watching you | bailar en una boda
+act | open an umbrella | the wind is too strong | abrir un paraguas
+act | climb the stairs | the elevator is broken | subir las escaleras
+act | pour coffee | be careful, the cup is full | servir café
+
+describe | dinosaur | a very big animal from long ago | dinosaurio
+describe | wedding dress | long, often white, for one special day | vestido de novia
+describe | roommate | a person who lives with you and shares the rent | compañero de piso
+describe | coffee | a hot, brown drink | café
+describe | waitress | a woman who brings your food | camarera
+describe | actor | a person who works in films or plays | actor
+describe | neighbor | a person who lives next door | vecino
+describe | bridge | you use it to cross a river | puente
+describe | subway | a train under the city | metro
+describe | skyscraper | a very, very tall building | rascacielos
+describe | taxi | a car that you pay to ride in | taxi
+describe | elevator | it takes you up and down in a building | ascensor
+describe | museum | a place with old and beautiful things | museo
+describe | umbrella | you need it when it rains | paraguas
+describe | couch | a soft seat for three people | sofá
+describe | balcony | a small place outside, high on a building | balcón
+describe | twins | two children born on the same day | gemelos
+describe | chef | a person who cooks in a restaurant | jefe de cocina
+describe | airplane | it flies | avión
+describe | suitcase | you put your clothes in it for a trip | maleta
+describe | snowman | you make it in winter | muñeco de nieve
+describe | haircut | you get one when your hair is too long | corte de pelo
+describe | secret | something you must not tell | secreto
+describe | Monica | she cooks and likes a clean home
+describe | Ross | he works with very old bones
+describe | Rachel | she loves clothes and learns to make coffee
+describe | Chandler | he makes jokes about everything
+describe | Joey | he wants to be a famous actor
+describe | Phoebe | she sings her own songs

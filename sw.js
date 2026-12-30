@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = '8766073539';
+const VERSION = 'fde9f20e81';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',
@@ -57,6 +57,17 @@ const FILES = [
   'games/what-happened-first/js/pictures.js',
   'games/what-happened-first/data/moments.txt',
   'games/what-happened-first/data/words.txt',
+
+  // Race Around New York
+  'games/race/index.html',
+  'games/race/css/style.css',
+  'games/race/js/app.js',
+  'games/race/js/game.js',
+  'games/race/js/art.js',
+  'games/race/js/say.js',
+  'games/race/data/cards.txt',
+  'games/race/data/surprises.txt',
+  'games/race/data/words.txt',
 ];
 
 // All files or nothing: a half-saved game never becomes the active one.
