@@ -1,13 +1,37 @@
-// Keeps a copy of the whole game on the device, so it opens without internet.
+// Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = '16dfd9b69d';
+const VERSION = 'b41fa8856a';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
-  './', 'index.html', 'manifest.webmanifest', 'css/style.css',
-  'js/app.js', 'js/game.js', 'js/friends.js', 'js/figures.js',
-  'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
-  'data/season-01.txt', 'data/season-02.txt', 'data/season-03.txt', 'data/season-04.txt', 'data/season-05.txt',
-  'data/season-06.txt', 'data/season-07.txt', 'data/season-08.txt', 'data/season-09.txt', 'data/season-10.txt',
+  './',
+  'index.html',
+  'manifest.webmanifest',
+  'home/home.css',
+  'home/home.js',
+  'home/games.js',
+  'home/logo.js',
+  'shared/offline.js',
+  'icons/icon-180.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+
+  // Six Pals
+  'games/six-pals/index.html',
+  'games/six-pals/css/style.css',
+  'games/six-pals/js/app.js',
+  'games/six-pals/js/game.js',
+  'games/six-pals/js/friends.js',
+  'games/six-pals/js/figures.js',
+  'games/six-pals/data/season-01.txt',
+  'games/six-pals/data/season-02.txt',
+  'games/six-pals/data/season-03.txt',
+  'games/six-pals/data/season-04.txt',
+  'games/six-pals/data/season-05.txt',
+  'games/six-pals/data/season-06.txt',
+  'games/six-pals/data/season-07.txt',
+  'games/six-pals/data/season-08.txt',
+  'games/six-pals/data/season-09.txt',
+  'games/six-pals/data/season-10.txt',
 ];
 
 // All files or nothing: a half-saved game never becomes the active one.
@@ -25,8 +49,12 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    const hit = await cache.match(e.request, { ignoreSearch: true })
-      || (e.request.mode === 'navigate' && await cache.match('index.html'));
-    return hit || fetch(e.request);
+    const hit = await cache.match(e.request, { ignoreSearch: true });
+    if (hit) return hit;
+    try { return await fetch(e.request); } catch (error) {
+      // Offline and unknown: go to the home page.
+      if (e.request.mode === 'navigate') return Response.redirect(self.registration.scope);
+      throw error;
+    }
   })());
 });

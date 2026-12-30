@@ -28,13 +28,14 @@ export function shuffle(list, random = Math.random) {
 }
 
 /**
- * Pick a question nobody has had yet. When the pool is used up, its questions
- * come back, starting with the ones not asked in this game.
- * Returns the question and the new list of used ids.
+ * Pick a question that is not used up and was not asked in this game.
+ * When there is none left, all questions come back, first the ones not asked in this game.
+ * Returns the question and the list of used ids. The caller adds the question
+ * to that list once it is used up.
  */
 export function pickQuestion(candidates, used, askedThisGame = [], random = Math.random) {
   if (!candidates.length) throw new Error('No questions for these settings');
-  let free = candidates.filter(q => !used.includes(q.id));
+  let free = candidates.filter(q => !used.includes(q.id) && !askedThisGame.includes(q.id));
   let nextUsed = used;
   if (!free.length) {
     const ids = new Set(candidates.map(q => q.id));
@@ -46,7 +47,7 @@ export function pickQuestion(candidates, used, askedThisGame = [], random = Math
     }
   }
   const question = free[Math.floor(random() * free.length)];
-  return { question, used: [...nextUsed, question.id] };
+  return { question, used: nextUsed };
 }
 
 /** settings: { players: [friendId], seasons: [n], target, timer } */

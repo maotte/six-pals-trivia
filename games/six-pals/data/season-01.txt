@@ -50,3 +50,28 @@ s01-47 | 17 | hard | What is Rachel doing when she hurts her ankle? | Taking dow
 s01-48 | 21 | hard | What kind of class does Monica take with the "fake Monica"? | Tap dance | Painting | Cooking | Karate
 s01-49 | 23 | hard | Where does the name for Ross's son come from? | A name on a uniform | A name in a book | A street sign | A film star
 s01-50 | 24 | hard | Joey dates Melanie. What does her company sell? | Fruit baskets | Flowers | Birthday cakes | Candles
+s01-51 | 1 | starter | Where do the friends like to sit in the coffee house? | On the couch | At the bar | By the piano | Outside
+s01-52 | 1 | starter | Who was Ross married to before the first episode? | Carol | Mindy | Janice | Angela
+s01-53 | 1 | starter | Rachel runs away from something in the first episode. What is it? | Her wedding | Her school | Her job | A big dog
+s01-54 | 2 | starter | What big news does Carol have for Ross? | She is going to have a baby | She is moving to Paris | She has a new job | She has a new cat
+s01-55 | 10 | starter | Which party do the friends plan together in episode 10? | A New Year's Eve party | A Halloween party | A pool party | A school party
+s01-56 | 23 | starter | Who is the mother of Ross's son? | Carol | Rachel | Susan | Mindy
+s01-57 | 24 | starter | Whose birthday is it in the last episode of the season? | Rachel's | Phoebe's | Joey's | Monica's
+s01-58 | 3 | easy | Which bad habit does Chandler start again? | Smoking | Biting his nails | Eating at night | Coming late
+s01-59 | 11 | easy | Who is Nora Bing? | Chandler's mother | Joey's sister | Monica's boss | Ross's teacher
+s01-60 | 12 | easy | Rachel tells Ross something about his baby by mistake. What? | It is a boy | It is a girl | It is twins | It is late
+s01-61 | 14 | easy | What do Monica, Rachel and Phoebe burn on Valentine's Day? | Things from old boyfriends | Old school books | A Christmas tree | Bad photos of themselves
+s01-62 | 16 | easy | Which friend dates Phoebe's twin sister? | Joey | Ross | Chandler | None of them
+s01-63 | 20 | easy | What does Mindy ask Rachel to be at her wedding? | Maid of honor | Singer | Cook | Photographer
+s01-64 | 6 | medium | Rachel cleans the apartment. What does she do that upsets Monica? | She moves the furniture | She breaks a plate | She paints a wall | She throws out food
+s01-65 | 8 | medium | What do the men secretly watch after the funeral? | A football game | A cartoon | A cooking show | The news
+s01-66 | 9 | medium | Joey's face is on posters all over the city. What are they about? | A health problem | A new film | A pizza shop | A lost dog
+s01-67 | 11 | medium | What does Rachel try to write? | A book | A song | A cookbook | A play
+s01-68 | 17 | medium | Why does Rachel use Monica's name at the hospital? | Monica has insurance | Rachel is famous | It is a joke | She forgot her own name
+s01-69 | 23 | medium | Where are Ross, Susan and Phoebe locked in at the hospital? | In a small closet | In an elevator | In the kitchen | In an ambulance
+s01-70 | 1 | hard | What do the friends make Rachel cut up at the end of the first episode? | Her credit cards | Her wedding dress | Her photos | Her letters
+s01-71 | 5 | hard | Where does Ross's washing powder come from? | East Germany | Switzerland | Poland | Finland
+s01-72 | 7 | hard | What does the model offer Chandler at the bank? | Chewing gum | A sandwich | Her coat | A coffee
+s01-73 | 17 | hard | Which two actors play the doctors that Monica and Rachel meet? | George Clooney and Noah Wyle | Brad Pitt and Matt Damon | Tom Hanks and Tim Allen | Hugh Grant and Colin Firth
+s01-74 | 18 | hard | Which big store asks Rachel to come for a job interview? | Saks Fifth Avenue | Macy's | Tiffany's | Barneys
+s01-75 | 22 | hard | Whose secretary does Phoebe become for a short time? | Chandler's | Ross's | Richard's | Barry's

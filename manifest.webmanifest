@@ -1,7 +1,7 @@
 {
-  "name": "Six Pals",
-  "short_name": "Six Pals",
-  "description": "A fan-made family trivia game for 1 to 4 players. Works offline.",
+  "name": "Amigos Games",
+  "short_name": "Amigos",
+  "description": "Fan-made family games about the TV series Friends. They work offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

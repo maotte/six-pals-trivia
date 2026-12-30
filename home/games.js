@@ -1,0 +1,15 @@
+// The list of games on the home page. To add a game, put it in its own folder
+// under games/, add it here, and add its files to FILES in sw.js.
+import { FRIENDS } from '../games/six-pals/js/friends.js';
+
+const art = id => FRIENDS.find(f => f.id === id);
+
+export const GAMES = [
+  {
+    name: 'Six Pals',
+    text: 'How well do you remember every season?',
+    facts: 'Trivia for 1 to 4 players',
+    href: 'games/six-pals/index.html',
+    picture: ['monica', 'joey', 'phoebe'].map(id => `<span style="background:${art(id).color}">${art(id).figure}</span>`).join(''),
+  },
+];

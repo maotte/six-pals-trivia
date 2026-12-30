@@ -2,23 +2,32 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Six Pals</title>
+<title>Amigos Games</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="A fan-made family trivia game for 1 to 4 players. Works offline.">
+<meta name="description" content="Fan-made family games about the TV series Friends. They work offline.">
 <meta name="theme-color" content="#4a2a7f">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Six Pals">
+<meta name="apple-mobile-web-app-title" content="Amigos">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="home/home.css">
 </head>
 <body>
-<main id="app"><p class="fail">Loading…</p></main>
-<dialog id="leave"><form method="dialog"><h2>Stop this game?</h2><p>You can continue it later from the first screen.</p>
-<button class="second" value="stop">Stop</button><button class="main" value="stay" autofocus>Keep playing</button></form></dialog>
-<div id="update" role="status" hidden>A new version is ready. <button>Update now</button></div>
-<script type="module" src="js/app.js"></script>
+<header><div id="logo"></div><div><h1>Amigos Games</h1><p>Fan-made games for families who love the TV series Friends</p></div></header>
+<main id="games">
+  <div class="soon">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="44" height="44" rx="11" fill="#5c3a96" transform="rotate(-10 32 32)"/><g fill="#ffd257"><circle cx="22" cy="25" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="42" cy="39" r="4"/></g></svg>
+    <b>More Friends games coming soon</b>
+    <span>New ways to play with the series you know</span>
+  </div>
+</main>
+<footer>
+  <p>Made by fans. Not connected to the makers of the series.</p>
+  <p id="ready" hidden><b>Ready to play offline.</b></p>
+  <p id="install" hidden>On iPhone or iPad: open this page in Safari, tap Share, then Add to Home Screen. Open it there once while you are online.</p>
+</footer>
+<script type="module" src="home/home.js"></script>
 </body>
 </html>

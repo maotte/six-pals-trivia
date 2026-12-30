@@ -50,3 +50,28 @@ s03-47 | 19 | hard | Joey likes an actress who is in a play with him. What is he
 s03-48 | 21 | hard | What does Ross miss so that he can take Rachel to the hospital? | A chance to be on TV | A flight to China | Ben's birthday | A football game
 s03-49 | 22 | hard | Which actor plays Tommy, the man who shouts at people? | Ben Stiller | Adam Sandler | Jim Carrey | Owen Wilson
 s03-50 | 24 | hard | Robin Williams sits on the coffee house couch with another famous comedian. Who? | Billy Crystal | Steve Martin | Eddie Murphy | Jim Carrey
+s03-51 | 2 | starter | Joey and Chandler fight about where to sit. What do they both want? | The same chair | The window seat | The floor | The bed
+s03-52 | 6 | starter | In the story from the past, who lived with Monica before Rachel did? | Phoebe | Janice | Carol | Ursula
+s03-53 | 9 | starter | Who are the leaders of the two football teams? | Monica and Ross | Joey and Chandler | Rachel and Phoebe | Joey and Ross
+s03-54 | 15 | starter | Who says that she and Ross need a break? | Rachel | Bonnie | Carol | Julie
+s03-55 | 17 | starter | What do the friends want to do on their winter trip? | Ski | Swim | Climb | Fish
+s03-56 | 22 | starter | What does Rachel's boyfriend Tommy do when he is angry? | He shouts | He cries | He sings | He runs away
+s03-57 | 24 | starter | Which friend starts to date Bonnie? | Ross | Joey | Chandler | Gunther
+s03-58 | 8 | easy | What does Phoebe think happens each time she goes to the dentist? | Someone dies | It rains | She loses money | A cat runs away
+s03-59 | 8 | easy | Who is looking after Ben when he bumps his head? | Monica and Rachel | Ross and Joey | Phoebe and Chandler | Carol and Susan
+s03-60 | 10 | easy | Phoebe is sad when she sees something after Christmas. What? | Old Christmas trees | Broken toys | Melting snow | Empty shops
+s03-61 | 11 | easy | How many sisters does Joey have? | Seven | Two | Four | Ten
+s03-62 | 20 | easy | What happens to the dollhouse that Phoebe makes? | It burns | A dog eats it | It gets wet | Ross sits on it
+s03-63 | 23 | easy | What does Monica think Pete is going to do? | Ask her to marry him | Leave the city | Buy a restaurant | Sell his house
+s03-64 | 1 | medium | Joey spends a day with someone so that he will like her. Who? | Janice | Bonnie | Julie | Ginger
+s03-65 | 4 | medium | Phoebe pretends to have a job, to help Joey get acting work. Which job? | His agent | His driver | His doctor | His teacher
+s03-66 | 5 | medium | Where does Chandler lock Joey in? | In the TV cabinet | In the bathroom | In a car | In a suitcase
+s03-67 | 7 | medium | What does Ross do secretly at dinner with Rachel's father? | He leaves more money for the waiter | He hides the food | He calls Monica | He changes the seats
+s03-68 | 12 | medium | What does Ross send to Rachel's office that makes her feel silly? | A group of singers | A live dog | A huge cake | A clown
+s03-69 | 18 | medium | Chandler's tape has a strange effect. Who was it made for? | Women | Children | Soldiers | Old people
+s03-70 | 3 | hard | Which actor plays Malcolm, the man who follows Phoebe? | David Arquette | Luke Perry | Matt Dillon | Christian Slater
+s03-71 | 7 | hard | What does Joey teach in his class? | Acting for TV soaps | Pizza making | Boxing | Italian
+s03-72 | 10 | hard | What is the name of the girls' group that sells cookies? | Brown Birds | Red Foxes | Little Bees | Blue Stars
+s03-73 | 13 | hard | Where do Monica and Richard meet again? | In a video store | On a train | At the dentist | At a wedding
+s03-74 | 23 | hard | What finally takes away the strange bump on Ross's skin? | A watch | A cream | A knife | A hot bath
+s03-75 | 25 | hard | In which place is the beach house? | Montauk | Malibu | Miami | Cape Cod
