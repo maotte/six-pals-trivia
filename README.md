@@ -5,6 +5,7 @@ A home page with fan-made family games about the TV series Friends, for one shar
 | Game | What it is |
 | --- | --- |
 | Six Pals | Trivia for 1 to 4 players about the TV series Friends, with 75 questions per season |
+| Group Hug | Word puzzles to solve together: sort 16 words into four hidden groups. 40 puzzles, four per season |
 
 These are original, fan-made games. They are not connected to the makers of the series, and they use no pictures, music or script text from it.
 
@@ -18,6 +19,13 @@ These are original, fan-made games. They are not connected to the makers of the 
 With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
 
 Playing alone is a race to the target with as few mistakes as possible.
+
+## How to play Group Hug
+
+1. Choose how far you have watched. Puzzles never give away a later season.
+2. Tap four words that belong together, then Check. Some words seem to fit in two groups, but only one way to sort all 16 works.
+3. Stuck? A hint gives the name of a group, and a second hint solves that group. Fewer misses and hints give more stars. You cannot lose.
+4. At the end you see how each group fits the series.
 
 ## Install on iPhone or iPad
 
@@ -39,6 +47,8 @@ Playing alone is a race to the target with as few mistakes as possible.
 | `games/six-pals/js/app.js` | The screens |
 | `games/six-pals/js/friends.js`, `figures.js` | The six players: name, color, icon and drawing |
 | `games/six-pals/css/style.css` | Colors, layout and animations |
+| `games/group-hug/data/puzzles.txt` | The puzzles: four groups each, with their words and story |
+| `games/group-hug/js/game.js`, `app.js` | The rules and the screens of Group Hug |
 | `tests/` | Automatic checks of the rules, the questions and the offline file list |
 
 There is no build step. What is in this repository is exactly what the browser runs.
