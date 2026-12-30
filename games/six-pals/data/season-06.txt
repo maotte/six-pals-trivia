@@ -50,3 +50,28 @@ s06-47 | 20 | hard | What is the name of the detective that Joey plays in his ro
 s06-48 | 21 | hard | What is the name of the man who controls C.H.E.E.S.E.? | Wayne | Gavin | Stan | Kyle
 s06-49 | 22 | hard | Monica books a place for a wedding before she is engaged. Where? | At a museum | On a boat | At a zoo | On a beach
 s06-50 | 25 | hard | Which song do Monica and Chandler dance to after they get engaged? | Wonderful Tonight | My Way | Yesterday | Imagine
+s06-51 | 5 | starter | Phoebe looks after three babies. Whose children are they? | Her brother's | Ross's | Joey's sister's | Gunther's
+s06-52 | 6 | starter | Who has to move out so that Chandler can live with Monica? | Rachel | Phoebe | Joey | Ross
+s06-53 | 6 | starter | What does Chandler want to give Joey before he moves out? | Money | A dog | His bed | A car
+s06-54 | 11 | starter | Which friend starts to date Janine? | Joey | Ross | Chandler | Gunther
+s06-55 | 15 | starter | In the "what if" story, who is still married? | Ross and Carol | Monica and Richard | Phoebe and Duncan | Joey and Janice
+s06-56 | 17 | starter | For which special day do Monica and Chandler promise to make gifts? | Valentine's Day | Christmas | New Year | Thanksgiving
+s06-57 | 22 | starter | Elizabeth's father likes one of the friends. Which one? | Rachel | Monica | Phoebe | Janine
+s06-58 | 1 | easy | Who rides home from Las Vegas with Joey? | Phoebe | Ross | Monica | Gunther
+s06-59 | 3 | easy | What does Chandler want to make from the empty bedroom? | A game room | A kitchen | An office | A gym
+s06-60 | 4 | easy | What new work does Ross do at a university? | He teaches | He cooks | He cleans | He drives a bus
+s06-61 | 17 | easy | What do Rachel and Phoebe learn in a class? | How to protect themselves | How to cook | How to paint | How to drive
+s06-62 | 18 | easy | Who does Rachel stay with after the fire? | Joey | Ross | Gunther | Her sister
+s06-63 | 24 | easy | Which old boyfriend tells Monica that he still wants to marry her? | Richard | Pete | Paul | Chip
+s06-64 | 7 | medium | What does Rachel do in the end about Phoebe's funny running? | She runs the same way | She stops running | She buys her new shoes | She moves away
+s06-65 | 12 | medium | What do Ross and Chandler fight about? | Who made up a joke | Who is taller | Who pays for lunch | Who won a game
+s06-66 | 13 | medium | Why is Gunther angry with Joey? | Joey gives away free food | Joey sleeps at work | Joey breaks cups | Joey sings too loudly
+s06-67 | 14 | medium | Which sad cartoon film does not make Chandler cry? | Bambi | Dumbo | Pinocchio | The Lion King
+s06-68 | 15 | medium | In the "what if" story, who is Rachel's husband? | Barry | Ross | Joey | Paolo
+s06-69 | 24 | medium | What does Chandler tell Monica, so that she will not guess his plan? | He does not believe in marriage | He is moving away | He lost his job | He is ill
+s06-70 | 5 | hard | Ross and Rachel cannot simply cancel their marriage. What must they get? | A divorce | A new passport | A second wedding | A letter from a priest
+s06-71 | 8 | hard | Where does Phoebe say she kissed a man from Rachel's company? | In the copy room | In the elevator | On the roof | In the car park
+s06-72 | 9 | hard | Two recipes get mixed up in Rachel's dessert. What is the other dish? | Shepherd's pie | Onion soup | Beef tacos | Meat lasagna
+s06-73 | 11 | hard | Where does Rachel tell Phoebe that she bought the table? | At a flea market | At a museum | In a castle | From a neighbor
+s06-74 | 15 | hard | In the "what if" story, what does Joey still do? | Star in his TV show | Work as a waiter | Drive a taxi | Live with his parents
+s06-75 | 16 | hard | In the "what if" story, Monica dates a doctor. What is his name? | Roger | Alan | Steve | Tim

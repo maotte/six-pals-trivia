@@ -50,3 +50,28 @@ s08-47 | 19 | hard | Which magazine talks to Joey about his work? | Soap Opera D
 s08-48 | 22 | hard | How many days is Rachel's baby late when the friends start to bet? | 8 | 2 | 5 | 21
 s08-49 | 23 | hard | How long is Rachel in labor before her baby is born? | 21 hours | 3 hours | 10 hours | 47 hours
 s08-50 | 23 | hard | Who first chose the baby's name for a child of her own? | Monica | Phoebe | Carol | Janice
+s08-51 | 1 | starter | What big secret does Rachel have at the wedding? | She is going to have a baby | She has a new job | She is moving away | She has a boyfriend
+s08-52 | 3 | starter | What trip do Monica and Chandler go on after their wedding? | A honeymoon | A ski trip | A school trip | A work trip
+s08-53 | 8 | starter | What is the job of Rachel's father? | Doctor | Teacher | Police officer | Pilot
+s08-54 | 15 | starter | Rachel moves in with someone before the baby comes. Who? | Ross | Phoebe | Gunther | Mona
+s08-55 | 18 | starter | Who gives a speech for her parents that goes wrong? | Monica | Rachel | Phoebe | Mona
+s08-56 | 21 | starter | What do Ross and Rachel shop for together? | Baby things | A boat | A wedding cake | A dog
+s08-57 | 22 | starter | What does Joey have an important part in? | A film | A football game | A circus | A cooking show
+s08-58 | 5 | easy | Phoebe's new boyfriend works for one of the friends. Which one? | Monica | Ross | Rachel | Chandler
+s08-59 | 14 | easy | What does Ross miss, to his great sadness? | The baby's first kick | A dinosaur show | Joey's birthday | A flight
+s08-60 | 15 | easy | Phoebe lends Rachel a video that scares her. What does it show? | A baby being born | A ghost | A plane crash | A big snake
+s08-61 | 20 | easy | Who wants to stay with Ross and Rachel for eight weeks? | Rachel's mother | Ross's father | Joey's sister | Mona
+s08-62 | 21 | easy | Why does Monica go to a class for beginners? | Someone wrote that her food is bad | She wants to dance | She is bored | She lost a bet
+s08-63 | 23 | easy | What do Monica and Chandler decide at the hospital? | They want a baby too | They want to move | They want new jobs | They want a dog
+s08-64 | 3 | medium | Who breaks down the door of Monica's apartment? | Firefighters | Thieves | The police | Joey's sisters
+s08-65 | 4 | medium | Monica and Chandler make new friends on their trip. What is wrong with their phone number? | It is false | It is too long | It is in Spanish | It is Joey's number
+s08-66 | 9 | medium | What does Joey wear so that he can eat more? | Rachel's pregnancy pants | A bathrobe | Ross's old jeans | A football shirt
+s08-67 | 16 | medium | Phoebe meets Don. Who does she think is his perfect partner? | Monica | Rachel | Mona | Ursula
+s08-68 | 17 | medium | Where does Phoebe meet a man after she reads about him in her cup? | At the dry cleaner's | At the zoo | On a bus | At the bank
+s08-69 | 23 | medium | Which old girlfriend of Chandler is also having a baby at the hospital? | Janice | Kathy | Joanna | Aurora
+s08-70 | 1 | hard | Which actor plays the father of Ross and Monica? | Elliott Gould | Tom Selleck | Alan Alda | Gene Hackman
+s08-71 | 4 | hard | Joey has a story that always works on women. Where does it happen? | In Europe | In Africa | In Alaska | In Japan
+s08-72 | 5 | hard | What is the name of Phoebe's boyfriend who works in a kitchen? | Tim | Don | Kash | Larry
+s08-73 | 6 | hard | How do Ross and Chandler test who is stronger? | Arm wrestling | Boxing | Running | Lifting Joey
+s08-74 | 10 | hard | Phoebe wants to meet a famous singer. Who does she meet at his home? | His wife, Trudie Styler | His mother | His drummer | His cook
+s08-75 | 23 | hard | Who first owned the ring that Ross's mother gives him? | His grandmother | His aunt | Carol | A neighbor

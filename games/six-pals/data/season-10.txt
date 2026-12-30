@@ -50,3 +50,28 @@ s10-47 | 14 | hard | Which fashion company offers Rachel a job in another countr
 s10-48 | 14 | hard | Which young actress plays the girl in Monica and Chandler's new house? | Dakota Fanning | Emma Watson | Lindsay Lohan | Miley Cyrus
 s10-49 | 17 | hard | Phoebe says a plane has a problem with a strange part. What does she call it? | The phalange | The banana | The doodad | The flapper
 s10-50 | 18 | hard | Who finally breaks the game table to free the birds? | Monica | Joey | Chandler | Ross
+s10-51 | 1 | starter | Who is Rachel together with when the season starts? | Joey | Ross | Gavin | Mark
+s10-52 | 10 | starter | Where do Monica and Chandler want to live? | Outside the city | In London | On a boat | Above the coffee house
+s10-53 | 12 | starter | Where does Phoebe's wedding take place? | In the street | On a beach | In a church | In a museum
+s10-54 | 13 | starter | Who tries to teach Joey French? | Phoebe | Rachel | Ross | Mike
+s10-55 | 16 | starter | What kind of party is there for Rachel? | A goodbye party | A birthday party | A baby shower | A wedding party
+s10-56 | 17 | starter | Where does Ross go to stop Rachel from leaving? | To the airport | To the train station | To the harbor | To the bus stop
+s10-57 | 18 | starter | Who gives birth to the babies that Monica and Chandler adopt? | Erica | Amy | Charlie | Janice
+s10-58 | 1 | easy | On which island are the friends when the season starts? | Barbados | Jamaica | Hawaii | Cuba
+s10-59 | 2 | easy | Phoebe looks after three children. Who is their father? | Her brother Frank | Mike | Ross | Gunther
+s10-60 | 8 | easy | Chandler helps with the Thanksgiving dinner. What does he make? | Cranberry sauce | The turkey | Mashed potatoes | Pumpkin pie
+s10-61 | 10 | easy | The friends see Chandler in a car with a woman. What is her job? | She sells houses | She is a doctor | She is a lawyer | She drives a taxi
+s10-62 | 11 | easy | Which event do Ross and Chandler go to together? | A college reunion | A rock concert | A car race | A cooking contest
+s10-63 | 18 | easy | What does Rachel do after she gets on the plane? | She gets off again | She falls asleep | She flies to London | She calls Joey
+s10-64 | 3 | medium | Which side of Ross gets a tan again and again? | His front | His back | His left arm | His feet
+s10-65 | 5 | medium | How does Mike first plan to ask Phoebe to marry him? | On a big screen at a game | In a song | In a letter | On a plane
+s10-66 | 7 | medium | What do Phoebe and Mike first want to do with their wedding money? | Give it to poor children | Buy a car | Travel to Greece | Open a bar
+s10-67 | 8 | medium | Which sport do the men watch, so that they are late for dinner? | Ice hockey | Tennis | Baseball | Boxing
+s10-68 | 12 | medium | What does Monica wear on her head while she plans the wedding? | A headset | A crown | A chef's hat | A helmet
+s10-69 | 15 | medium | Joey calls his agent, but someone else answers with her voice. Who? | Phoebe | Rachel | Janice | Monica
+s10-70 | 5 | hard | Joey writes a letter to help his friends. Who does the agency think wrote it? | A child | A doctor | A famous writer | A robot
+s10-71 | 6 | hard | What is the name of the product in Joey's Japanese ad? | Ichiban | Sakura | Origami | Karate
+s10-72 | 9 | hard | Which actress plays Erica? | Anna Faris | Dakota Fanning | Amy Adams | Kate Hudson
+s10-73 | 14 | hard | At which company does Rachel have an interview that goes very wrong? | Gucci | Prada | Dior | Armani
+s10-74 | 15 | hard | Who gets Rachel her old job back? | Ross | Mark | Gavin | Joey
+s10-75 | 17 | hard | From which airport does Rachel's plane leave? | Newark | JFK | LaGuardia | Boston

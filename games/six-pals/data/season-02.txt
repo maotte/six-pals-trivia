@@ -50,3 +50,28 @@ s02-47 | 14 | hard | How much money does Joey pay back to Chandler? | $812 | $50
 s02-48 | 18 | hard | What is really in Eddie's fish tank? | A cracker shaped like a fish | A plastic shark | A real goldfish | A small turtle
 s02-49 | 21 | hard | What do the two bullies take from Chandler? | His hat | His shoes | His coffee | His bag
 s02-50 | 22 | hard | What does Monica make for Rachel's birthday in place of a cake? | Flan | Cookies | Apple pie | Ice cream
+s02-51 | 1 | starter | Where does Rachel wait for Ross with flowers? | At the airport | At the museum | At the bus station | At his home
+s02-52 | 7 | starter | Where do Ross and Rachel have their first real kiss? | At the coffee house | On a boat | At the zoo | In a taxi
+s02-53 | 9 | starter | For which holiday do Joey and Chandler forget to buy presents? | Christmas | Easter | Valentine's Day | Halloween
+s02-54 | 11 | starter | Who marries Susan? | Carol | Phoebe | Julie | Mindy
+s02-55 | 14 | starter | In the old home video, where are Monica and Rachel going? | To a school dance | To a football game | To the beach | To a wedding
+s02-56 | 21 | starter | Two rude men take something from Ross and Chandler at the coffee house. What? | Their place on the couch | Their cake | Their guitar | Their newspaper
+s02-57 | 24 | starter | Rachel goes to the wedding of the man she once left. Who is he? | Barry | Paolo | Richard | Russ
+s02-58 | 3 | easy | Chandler is afraid that he will end up like someone. Who? | Mr. Heckles | His boss | Joey's father | Gunther
+s02-59 | 8 | easy | How does Rachel feel when she reads what Ross wrote about her? | Very angry | Very proud | Very bored | Very sleepy
+s02-60 | 14 | easy | What was bigger on Rachel when she was young? | Her nose | Her ears | Her feet | Her hands
+s02-61 | 16 | easy | Which friend is too afraid to finish her tattoo? | Phoebe | Rachel | Monica | Julie
+s02-62 | 22 | easy | Why does Rachel need two birthday parties? | Her parents must not meet | She has too many friends | The room is too small | The cake is late
+s02-63 | 23 | easy | Who gives Phoebe her illness? | Baby Ben | Joey | A cat | A taxi driver
+s02-64 | 1 | medium | Monica wants hair like a famous actress. Which one? | Demi Moore | Meg Ryan | Julia Roberts | Sharon Stone
+s02-65 | 9 | medium | Where do Joey and Chandler buy their late Christmas presents? | At a gas station | At the zoo | At a hospital | At a museum
+s02-66 | 17 | medium | What is wrong with Phoebe's music video? | Another person is singing | There is no sound | The cat is missing | It is in French
+s02-67 | 18 | medium | Why do the writers get rid of Joey's TV character? | Joey says he writes his own lines | Joey is always late | Joey wants more money | Joey hits the director
+s02-68 | 19 | medium | How do Joey and Chandler get rid of Eddie? | They say he never lived there | They give him money | They call the police | They move away
+s02-69 | 21 | medium | What does Phoebe hit with her car when she visits her father's house? | A dog | A tree | A mailbox | A bike
+s02-70 | 1 | hard | Phoebe gives Monica the wrong star's haircut. Whose hair is it? | Dudley Moore's | Roger Moore's | Elton John's | Woody Allen's
+s02-71 | 5 | hard | Which band do some of the friends go to see? | Hootie & the Blowfish | U2 | Oasis | R.E.M.
+s02-72 | 6 | hard | Which rock singer plays the woman who takes Phoebe's place at the coffee house? | Chrissie Hynde | Madonna | Debbie Harry | Patti Smith
+s02-73 | 8 | hard | For which holiday must Monica make up Mockolate recipes? | Thanksgiving | Easter | Halloween | Valentine's Day
+s02-74 | 12 | hard | Which actress plays the fan who thinks Joey is a real doctor? | Brooke Shields | Winona Ryder | Uma Thurman | Demi Moore
+s02-75 | 12 | hard | Marcel has a part in a film. What is its name? | Outbreak 2 | Jaws 5 | Speed 2 | King Kong

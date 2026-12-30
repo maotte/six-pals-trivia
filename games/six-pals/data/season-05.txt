@@ -50,3 +50,28 @@ s05-47 | 18 | hard | Joey and little Ben both want to be in the same TV ad. What
 s05-48 | 19 | hard | Joey's part is cut from a TV crime show. Which show? | Law & Order | Columbo | Miami Vice | NYPD Blue
 s05-49 | 20 | hard | Rachel deletes a phone message for Ross. Who left it? | Emily | Carol | Julie | His boss
 s05-50 | 21 | hard | How much does Rachel pay for her pet? | $1,000 | $50 | $200 | $5,000
+s05-51 | 1 | starter | What does Emily do after Ross says the wrong name? | She runs away | She laughs | She falls asleep | She sings
+s05-52 | 7 | starter | Who does Ross live with for a while? | Joey and Chandler | Monica and Rachel | Phoebe | His parents
+s05-53 | 8 | starter | The friends tell stories about their worst holiday. Which holiday? | Thanksgiving | Christmas | Easter | Halloween
+s05-54 | 14 | starter | Who is the last of the friends to learn that Monica and Chandler are together? | Ross | Joey | Rachel | Phoebe
+s05-55 | 17 | starter | What kind of company does Rachel start to work for? | A fashion company | A food company | A toy company | A film company
+s05-56 | 19 | starter | Monica lends Phoebe something, and Rachel loses one of them. What are they? | Earrings | Gloves | Boots | Tickets
+s05-57 | 20 | starter | What do the men ride in with Phoebe's boyfriend Gary? | A police car | A fire truck | A helicopter | A school bus
+s05-58 | 11 | easy | What does Chandler promise not to do in the new year? | Make jokes | Eat candy | Watch TV | Drink coffee
+s05-59 | 12 | easy | Which old girlfriend of Chandler does Ross date for a short time? | Janice | Kathy | Joanna | Aurora
+s05-60 | 15 | easy | Chandler is afraid of losing Monica. What does he do too quickly? | He asks her to marry him | He buys her a house | He writes her a song | He leaves town
+s05-61 | 21 | easy | What is unusual about Rachel's cat? | It has no hair | It has one eye | It is blue | It can swim
+s05-62 | 22 | easy | Phoebe is angry with Ross but forgets why. What was the reason? | A dream | A bad gift | A broken guitar | A lost book
+s05-63 | 24 | easy | Which game brings Monica a lot of luck in Las Vegas? | Dice | Chess | Darts | Bowling
+s05-64 | 3 | medium | How many boys and girls does Phoebe give birth to? | One boy and two girls | Two boys and one girl | Three boys | Three girls
+s05-65 | 6 | medium | What does Emily want Ross to get rid of? | Things that Rachel has touched | All his books | His dinosaur bones | His old clothes
+s05-66 | 8 | medium | What did Chandler's parents tell him on Thanksgiving when he was a boy? | They were getting divorced | They were moving | He was adopted | They were poor
+s05-67 | 13 | medium | What does Monica do badly, although she thinks she is great at it? | Give massages | Cook fish | Play tennis | Wrap presents
+s05-68 | 19 | medium | Joey is not on TV after all. Who does he not want to make sad? | His grandmother | His father | His sister | His teacher
+s05-69 | 21 | medium | What does Gary do that makes Phoebe leave him? | He shoots a bird | He loses his job | He breaks her guitar | He forgets a date
+s05-70 | 8 | hard | Which dish did Monica make for Chandler when they were young? | Macaroni and cheese | Chicken soup | Fish and chips | Pancakes
+s05-71 | 9 | hard | Which book do Phoebe and Rachel read for their first class? | Wuthering Heights | Moby Dick | Oliver Twist | Dracula
+s05-72 | 12 | hard | What do Monica and Chandler play with his boss? | Tennis | Golf | Cards | Bowling
+s05-73 | 21 | hard | What does Rachel call her cat? | Mrs. Whiskerson | Princess Paws | Lady Fluff | Miss Kitty
+s05-74 | 22 | hard | On which bridge does Joey make Chandler get out of the car? | George Washington Bridge | Brooklyn Bridge | Golden Gate Bridge | Manhattan Bridge
+s05-75 | 23 | hard | At which Las Vegas hotel does Joey work? | Caesars Palace | The Bellagio | The Mirage | Circus Circus

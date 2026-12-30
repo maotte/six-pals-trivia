@@ -1,6 +1,6 @@
-// Draws the app icons from the logo. Needs Playwright: node tools/icons.mjs
+// Draws the app icons from the Amigos Games logo. Needs Playwright: node tools/icons.mjs
 import { chromium } from 'playwright';
-import { LOGO } from '../js/friends.js';
+import { LOGO } from '../home/logo.js';
 const b = await chromium.launch();
 for (const s of [180, 192, 512]) {
   const p = await b.newPage({ viewport: { width: s, height: s } });

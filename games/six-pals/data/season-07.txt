@@ -50,3 +50,28 @@ s07-47 | 20 | hard | Ross finds a suit from a film for the wedding. Which film? 
 s07-48 | 22 | hard | Which actress plays Chandler's father? | Kathleen Turner | Sigourney Weaver | Bette Midler | Cher
 s07-49 | 23 | hard | What is Joey wearing when he marries the couple? | A soldier's uniform | A priest's robe | A tuxedo | A doctor's coat
 s07-50 | 23 | hard | Joey works with an actor who spits when he talks. Who plays him? | Gary Oldman | Sean Penn | Alec Baldwin | Kevin Bacon
+s07-51 | 1 | starter | What are the friends celebrating at the start of the season? | Monica and Chandler will marry | Joey has a new film | Rachel has a baby | Ross has a new car
+s07-52 | 2 | starter | Phoebe cannot live at home for a while. Who does she stay with? | Ross | Gunther | Richard | Janice
+s07-53 | 9 | starter | Phoebe gets a bike. What is the problem? | She cannot ride it | It is too small | It has no wheels | It is stolen
+s07-54 | 14 | starter | Rachel dates a younger man from her work. Who is he? | Tag | Gunther | Joshua | Gary
+s07-55 | 21 | starter | What do Monica and Chandler write before the wedding? | Their promises to each other | A cookbook | A song | A travel plan
+s07-56 | 22 | starter | Who does Chandler visit, to ask him to come to the wedding? | His father | His old boss | His brother | His teacher
+s07-57 | 23 | starter | Who goes to look for Chandler when he runs away? | Ross and Phoebe | Joey and Rachel | Monica and Rachel | The police
+s07-58 | 5 | easy | Why do Monica and Chandler need a good photo? | For the newspaper | For a passport | For a TV show | For a school book
+s07-59 | 7 | easy | Which old girlfriend says she is coming to the wedding? | Janice | Kathy | Joanna | Susie
+s07-60 | 10 | easy | Which noisy gift does Phoebe give Joey? | Drums | A trumpet | A parrot | A radio
+s07-61 | 12 | easy | What do the friends want to see in the night sky? | A comet | Fireworks | A plane | The full moon
+s07-62 | 13 | easy | Joey gives a thing in his home the name Rosita. What is it? | His chair | His fridge | His lamp | His table
+s07-63 | 23 | easy | Why is Joey almost too late for the wedding? | He is making a film | He is asleep | He is on a boat | He forgot the date
+s07-64 | 9 | medium | What goes wrong with Monica's plan to give neighbors something sweet? | They want more and more | They do not like it | A dog eats it | Joey sells it
+s07-65 | 10 | medium | Phoebe gives Joey an animal that Rachel should be afraid of. Which one? | A spider | A snake | A rat | A bat
+s07-66 | 11 | medium | The last stolen cake falls on the floor. What do Rachel and Chandler do? | They eat it from the floor | They clean it up | They blame Joey | They buy a new one
+s07-67 | 12 | medium | Who brings back the smoke alarm that Phoebe throws away? | A firefighter | A neighbor | A mail carrier | Joey
+s07-68 | 14 | medium | What does Joey do each time one of the friends turns thirty? | He cries | He gives a speech | He buys a cake | He hides
+s07-69 | 17 | medium | Another bride wants Monica's wedding dress. What does she try to take away? | The music group | The cake | The flowers | The guests
+s07-70 | 3 | hard | What happened to Phoebe's own copy of the cookie recipe? | It burned in a fire | She lost it on a bus | Ursula stole it | A dog ate it
+s07-71 | 13 | hard | What does Chandler do when he thinks he broke Joey's chair? | He swaps it for his own | He hides it | He fixes it with tape | He tells the truth
+s07-72 | 15 | hard | What is the name of the TV character that gives Joey's character a new brain? | Jessica Lockhart | Amber Moore | Victoria Stone | Olivia Banks
+s07-73 | 17 | hard | What is the name of the band that Chandler wants for the wedding? | The Swing Kings | The Jazz Cats | The Blue Notes | The Night Owls
+s07-74 | 18 | hard | What is the name of the prize that Joey hopes to win? | A Soapie | An Oscar | A Golden Rose | A Daisy
+s07-75 | 20 | hard | Which film hero is said to have worn Chandler's wedding suit? | James Bond | Indiana Jones | Zorro | Superman

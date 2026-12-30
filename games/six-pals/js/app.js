@@ -1,9 +1,11 @@
 // The screens. The rules live in game.js.
 import { MAX_PLAYERS, parseSeason, pool, shuffle, pickQuestion, newGame, currentPlayer, answer } from './game.js';
 import { FRIENDS, friend, LOGO } from './friends.js';
+import { startOffline, installed } from '../../../shared/offline.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const TIMERS = [0, 15, 30, 60];
+const MISSED_COME_BACK = true; // may a missed question return in a later game?
 const root = document.getElementById('app');
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
@@ -50,8 +52,8 @@ function poolNote() {
 function showSetup(keepScroll = false) {
   const y = scrollY;
   const problem = setupProblem();
-  const standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
   show(`
+    <a class="home" href="../../index.html">‹ All games</a>
     <header class="brand">${LOGO}<div><h1 tabindex="-1">Six Pals</h1><p>The family trivia game about the TV series Friends</p></div></header>
     <div class="cols">
       <section><h2>How many players?</h2>
@@ -80,7 +82,7 @@ function showSetup(keepScroll = false) {
       <p class="hint">${poolNote()}</p>
     </footer>
     <aside>${offlineReady ? '<p><b>Ready to play offline.</b></p>' : ''}
-      ${standalone ? '' : '<p>On iPhone or iPad: open this page in Safari, tap Share, then Add to Home Screen. Open it there once while you are online.</p>'}
+      ${installed() ? '' : '<p>On iPhone or iPad: open this page in Safari, tap Share, then Add to Home Screen. Open it there once while you are online.</p>'}
       <p>A fan-made game. Not connected to the makers of the series.</p></aside>`, 'setup');
 
   const change = patch => { setup = { ...setup, ...patch }; store.set('setup', setup); showSetup(true); };
@@ -147,7 +149,6 @@ function nextTurn() {
 function ask() {
   const picked = pickQuestion(pool(questions, game.settings), store.get('used', []), game.asked);
   const q = picked.question;
-  store.set('used', picked.used);
   game = { ...game, asked: [...game.asked, q.id] };
   store.set('game', game);
 
@@ -170,17 +171,19 @@ function ask() {
     done = true;
     clearInterval(ticker);
     const correct = chosen === right;
+    store.set('used', correct || !MISSED_COME_BACK ? [...picked.used, q.id] : picked.used);
     game = answer(game, correct);
     store.set('game', game);
     root.querySelectorAll('[data-a]').forEach(b => {
       const o = options[+b.dataset.a];
       b.disabled = true;
-      if (o === right) { b.classList.add('right'); b.querySelector('i').textContent = '✓'; }
+      // After a miss, the right answer stays secret: only the chosen button changes.
+      if (correct && o === right) { b.classList.add('right'); b.querySelector('i').textContent = '✓'; }
       else if (o === chosen) { b.classList.add('wrong'); b.querySelector('i').textContent = '✕'; }
       else b.classList.add('dim');
     });
     const say = correct ? 'Correct!' : chosen === null ? "Time's up." : 'Not this time.';
-    root.querySelector('.result').innerHTML = `<p><b>${say}</b>${correct ? '' : ` The answer is: ${right}.`} <span>Episode ${q.episode}</span></p><button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`;
+    root.querySelector('.result').innerHTML = `<p><b>${say}</b> <span>Season ${q.season}, episode ${q.episode}</span></p><button id="next" class="main">${game.phase === 'over' ? 'See the result' : 'Next'}</button>`;
     root.querySelector('.card').classList.add(correct ? 'yes' : 'no');
     on('#next', nextTurn);
     const next = root.querySelector('#next');
@@ -236,29 +239,6 @@ function showEnd() {
 
 document.getElementById('leave').addEventListener('close', e => { if (e.target.returnValue === 'stop') showSetup(); });
 
-async function startOffline() {
-  if (!('serviceWorker' in navigator)) return;
-  const offerUpdate = worker => {
-    const t = document.getElementById('update');
-    t.hidden = false;
-    t.querySelector('button').onclick = () => worker.postMessage('activate');
-  };
-  try {
-    const hadWorker = !!navigator.serviceWorker.controller;
-    const reg = await navigator.serviceWorker.register('sw.js');
-    if (reg.waiting && hadWorker) offerUpdate(reg.waiting);
-    reg.addEventListener('updatefound', () => {
-      const w = reg.installing;
-      w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(w); });
-    });
-    if (hadWorker) navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
-    await navigator.serviceWorker.ready;
-    offlineReady = true;
-    navigator.storage?.persist?.();
-    if (root.className === 'setup') showSetup(true);
-  } catch { /* the game still works online */ }
-}
-
 try {
   questions = (await Promise.all(SEASONS.map(async s => {
     const r = await fetch(`data/season-${String(s).padStart(2, '0')}.txt`);
@@ -269,4 +249,7 @@ try {
 } catch {
   root.innerHTML = '<p class="fail">The questions did not load. Check your connection and open the game again.</p>';
 }
-startOffline();
+startOffline(() => {
+  offlineReady = true;
+  if (root.className === 'setup') showSetup(true);
+});

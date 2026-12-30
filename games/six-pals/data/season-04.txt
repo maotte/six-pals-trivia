@@ -50,3 +50,28 @@ s04-47 | 15 | hard | What does the mystery switch in the apartment control? | Th
 s04-48 | 16 | hard | What does Rachel wear to make Joshua like her at a party? | A cheerleader uniform | A cowboy costume | A ski suit | A nurse costume
 s04-49 | 18 | hard | Joey and Chandler want a baby to have their name. Who does Phoebe choose? | Chandler | Joey | Both of them | Neither of them
 s04-50 | 23 | hard | Which famous British businessman sells Joey his hat? | Richard Branson | Alan Sugar | James Dyson | Philip Green
+s04-51 | 7 | starter | Chandler kisses Kathy. Who is very angry with him? | Joey | Ross | Monica | Gunther
+s04-52 | 9 | starter | What job does Monica get at a restaurant? | Head chef | Waitress | Owner | Dishwasher
+s04-53 | 12 | starter | Who wins the big quiz game? | Joey and Chandler | Monica and Rachel | Ross and Phoebe | Nobody
+s04-54 | 18 | starter | What does Phoebe let Joey and Chandler help with? | A baby's name | Her wedding | A new song | Her shopping
+s04-55 | 19 | starter | Which two people decide to get married after a very short time? | Ross and Emily | Rachel and Joshua | Chandler and Kathy | Joey and Phoebe
+s04-56 | 22 | starter | What kind of party do the women give Phoebe? | A baby shower | A dance party | A goodbye party | A costume party
+s04-57 | 23 | starter | Who flies to London at the last moment? | Rachel | Phoebe | Gunther | Joshua
+s04-58 | 2 | easy | Where is Joey while a thief empties the apartment? | Locked in a cabinet | In the shower | On the roof | At the coffee house
+s04-59 | 5 | easy | Ross thinks he has a date with Amanda. What does she really want from him? | To look after her child | To fix her car | To paint her house | To sell her books
+s04-60 | 11 | easy | Where does Ross help Joey to get a job? | At the museum | At the zoo | At a school | At a bank
+s04-61 | 14 | easy | Why does Joey smell so bad one day? | He went fishing | He fell in a river | He cooked fish | He slept at a farm
+s04-62 | 16 | easy | What does Joey stop eating to help Phoebe? | Meat | Pizza | Cheese | Cake
+s04-63 | 20 | easy | Rachel asks a man to marry her, much too soon. Who is he? | Joshua | Mark | Ross | Gunther
+s04-64 | 1 | medium | Rachel writes Ross a very long letter. How many pages is it? | 18 | 5 | 10 | 40
+s04-65 | 7 | medium | Who is the only friend that loves Ross's strange music? | Phoebe | Joey | Rachel | Monica
+s04-66 | 8 | medium | Monica likes a young eye doctor called Timothy. Who is his father? | Richard | Mr. Treeger | Pete | Mr. Heckles
+s04-67 | 13 | medium | What does Rachel have to do at the store after she loses her old job there? | Help customers shop | Clean the floors | Make coffee | Drive a van
+s04-68 | 17 | medium | What do people get in Phoebe's new kind of taxi? | A massage | A hot meal | A haircut | A song
+s04-69 | 23 | medium | Joey meets a real member of the British royal family. Who? | Sarah Ferguson | Princess Diana | Prince Charles | Princess Anne
+s04-70 | 1 | hard | Which TV channel taught Joey what to do about Monica's sting? | Discovery Channel | MTV | CNN | Cartoon Network
+s04-71 | 2 | hard | Monica goes out with Chip Matthews. How does Rachel know him? | He was her school dance date | He was her boss | He is her cousin | He was her neighbor
+s04-72 | 12 | hard | In the quiz, what is Joey's favorite food? | Sandwiches | Pizza | Ice cream | Lasagna
+s04-73 | 12 | hard | What is Rachel's true favorite film? | Weekend at Bernie's | Dangerous Liaisons | Titanic | Dirty Dancing
+s04-74 | 14 | hard | Where was Rachel going with Emily, before Ross took her place? | To the opera | To the circus | To a rock concert | To a fashion show
+s04-75 | 23 | hard | Which American TV show makes Joey miss home in London? | Cheers | Baywatch | Seinfeld | The Simpsons

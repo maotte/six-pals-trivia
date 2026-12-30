@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newGame, answer, currentPlayer, pickQuestion, pool } from '../js/game.js';
+import { newGame, answer, currentPlayer, pickQuestion, pool } from '../games/six-pals/js/game.js';
 
 const start = (n, target = 2) => newGame({ players: ['ross', 'joey', 'monica', 'phoebe'].slice(0, n), seasons: [1], target, timer: 0 });
 const play = (g, s) => [...s].reduce((x, c) => answer(x, c === '1'), g);
@@ -47,14 +47,19 @@ test('no question repeats until all are used', () => {
   const qs = Array.from({ length: 12 }, (_, i) => ({ id: 'q' + i }));
   let used = ['other'];
   const seen = new Set();
-  for (let i = 0; i < 12; i++) { const r = pickQuestion(qs, used); used = r.used; seen.add(r.question.id); }
+  for (let i = 0; i < 12; i++) { const r = pickQuestion(qs, used); used = [...r.used, r.question.id]; seen.add(r.question.id); }
   assert.equal(seen.size, 12);
   const r = pickQuestion(qs, used, [...seen]);
   assert.notEqual(r.question.id, [...seen].at(-1));
-  assert.deepEqual(r.used, ['other', r.question.id]);
+  assert.deepEqual(r.used, ['other']);
 });
 test('the pool mixes all levels, but a game saved with a level keeps it', () => {
   const qs = [{ id: 'a', season: 1, level: 'easy' }, { id: 'b', season: 2, level: 'easy' }, { id: 'c', season: 1, level: 'hard' }];
   assert.deepEqual(pool(qs, { seasons: [1], level: 'easy' }).map(q => q.id), ['a']);
   assert.deepEqual(pool(qs, { seasons: [1] }).map(q => q.id), ['a', 'c']);
+});
+test('a missed question stays away in this game and can return in the next', () => {
+  const qs = [{ id: 'missed' }, { id: 'new' }];
+  for (let i = 0; i < 20; i++) assert.equal(pickQuestion(qs, [], ['missed']).question.id, 'new');
+  assert.equal(pickQuestion(qs, ['new'], []).question.id, 'missed');
 });

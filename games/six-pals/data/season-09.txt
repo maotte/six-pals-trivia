@@ -50,3 +50,28 @@ s09-47 | 21 | hard | Phoebe gives a false Swedish name at work. Which name? | Ik
 s09-48 | 22 | hard | Which TV star plays Zack, a man that Chandler brings home for dinner? | John Stamos | Rob Lowe | Matt LeBlanc | Charlie Sheen
 s09-49 | 23 | hard | What does Chandler's use of Ross's computer cause? | His speech is lost | His plane ticket is lost | His photos go online | The hotel lights go out
 s09-50 | 24 | hard | Who wins the last point in the long game of table tennis? | Chandler | Monica | Mike | Phoebe
+s09-51 | 1 | starter | What do Monica and Chandler hope to have? | A baby | A boat | A restaurant | A farm
+s09-52 | 3 | starter | What kind of doctor does Rachel call again and again? | A children's doctor | An animal doctor | A dentist | An eye doctor
+s09-53 | 5 | starter | Whose birthday do the friends celebrate with a late dinner? | Phoebe's | Joey's | Mike's | Ben's
+s09-54 | 11 | starter | Which friend goes back to her job after having a baby? | Rachel | Phoebe | Monica | Amy
+s09-55 | 11 | starter | What does Chandler need after he leaves his job? | A new job | A new car | A new phone | A new name
+s09-56 | 17 | starter | Joey and baby Emma both want the same thing. What is it? | A toy penguin | A blue ball | A drum | A red hat
+s09-57 | 19 | starter | Rachel has a dream about kissing someone. Who? | Joey | Mike | Gunther | Chandler
+s09-58 | 2 | easy | Why does Chandler say yes to working in another city? | He was asleep in a meeting | He wants more money | Monica asked him | He lost a bet
+s09-59 | 3 | easy | Why does Emma's doctor not want to see Rachel again? | She calls too often | She does not pay | She shouts at him | She is always late
+s09-60 | 5 | easy | Which two friends are locked out with the baby still inside? | Ross and Rachel | Monica and Chandler | Phoebe and Joey | Joey and Rachel
+s09-61 | 7 | easy | What does Phoebe change to please Mike's parents? | The way she talks | Her hair | Her job | Her first name
+s09-62 | 10 | easy | What does Chandler do so that he can be home with Monica? | He leaves his job | He buys a plane | He moves his office | He says he is ill
+s09-63 | 23 | easy | Why do the friends travel to an island? | Ross is giving a talk | Joey is in a film | Phoebe is singing | Monica won a prize
+s09-64 | 6 | medium | What does Ross not like about the man who looks after Emma? | He is very sensitive | He is lazy | He eats too much | He is late
+s09-65 | 15 | medium | Joey acts very well in a test. What is his secret? | He needs the toilet | He is in love | He is hungry | He has a cold
+s09-66 | 18 | medium | What good news does Chandler get on the night of the big prize? | He gets the job he wants | He wins a car | He has a brother | He can go to Paris
+s09-67 | 19 | medium | Where does Phoebe sing, to Monica's surprise? | In front of Monica's restaurant | On a plane | In a church | At the museum
+s09-68 | 23 | medium | What is the weather like on the island? | It rains all the time | It snows | It is very cold | It is sunny every day
+s09-69 | 24 | medium | Which old boyfriend comes to the island for Phoebe? | David | Gary | Parker | Duncan
+s09-70 | 3 | hard | Which actor plays Mike? | Paul Rudd | Owen Wilson | Ben Stiller | Hank Azaria
+s09-71 | 6 | hard | Chandler is jealous of Jeffrey. Who is Jeffrey? | A funny man at Monica's work | Monica's old boyfriend | Joey's new friend | A TV star
+s09-72 | 7 | hard | What is the name of the song that makes Emma laugh? | Baby Got Back | Ice Ice Baby | Macarena | Jump Around
+s09-73 | 8 | hard | Which actress plays Rachel's sister Amy? | Christina Applegate | Reese Witherspoon | Cameron Diaz | Selma Blair
+s09-74 | 15 | hard | What is the name of the comic book that Ross made as a boy? | Science Boy | Dino Man | Captain Ross | Robot Kid
+s09-75 | 20 | hard | Which actress plays Charlie? | Aisha Tyler | Halle Berry | Gabrielle Union | Vanessa Williams
