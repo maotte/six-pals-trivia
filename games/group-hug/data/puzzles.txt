@@ -1,0 +1,243 @@
+# Each puzzle starts with [season-number], then four groups from easy to hard:
+# name of the group | four words | how it fits the series
+# A puzzle may only use stories up to its own season. No other way to sort the words may work.
+
+[1-1]
+In the coffee house | Couch, Mug, Coffee, Muffin | Central Perk is where the six friends spend most of their free time.
+First jobs of the friends | Chef, Waitress, Actor, Masseuse | Monica cooks, Rachel serves coffee, Joey acts and Phoebe gives massages.
+Ross's family | Jack, Judy, Monica, Ben | Jack and Judy are his parents, Monica is his sister and Ben is his son.
+People the friends date | Paolo, Janice, David, Paul | Paolo dates Rachel, Janice dates Chandler, David dates Phoebe and Paul dates Monica.
+
+[1-2]
+Games to play at home | Poker, Scrabble, Monopoly, Pictionary | The women learn poker to beat the men, and Marcel swallows Scrabble pieces.
+At a wedding | Dress, Veil, Ring, Cake | Rachel runs away from her own wedding in the first episode.
+On a Thanksgiving table | Turkey, Potatoes, Stuffing, Pumpkin Pie | The friends burn their dinner and eat grilled cheese sandwiches.
+Places in the stories | China, Minsk, Vail, San Diego | Ross flies to China, David moves to Minsk, Rachel wants to ski in Vail and Marcel goes to the San Diego Zoo.
+
+[1-3]
+Colors | Pink, White, Yellow, Purple | Rachel's white clothes turn pink the first time she washes them.
+In Ross's museum | Fossil, Bones, Dinosaur, Skeleton | Ross knows all about dinosaurs because of his job.
+When the power is out | Candle, Flashlight, Matches, Batteries | All of New York goes dark in season 1, and Chandler gets stuck at the bank.
+Last names of the friends | Green, Bing, Buffay, Tribbiani | Rachel Green, Chandler Bing, Phoebe Buffay and Joey Tribbiani. Green looks like a color!
+
+[1-4]
+At the zoo | Monkey, Lion, Tiger, Zebra | Ross's monkey Marcel gets a new home at a zoo.
+Doing the laundry | Washer, Dryer, Basket, Soap | Ross shows Rachel how to wash her clothes.
+Body parts in the stories | Thumb, Ankle, Teeth, Face | Phoebe finds a thumb in a can, Rachel hurts her ankle, Barry fixes teeth and a puck hits Ross in the face.
+Women we meet in season 1 | Carol, Susan, Ursula, Mindy | Ross's ex-wife, her partner, Phoebe's twin sister and the woman Barry wants to marry.
+
+[2-1]
+Fruit | Kiwi, Lime, Mango, Banana | Kiwi makes Ross sick, and he finds out too late.
+Making music | Guitar, Song, Band, Singer | Phoebe makes a music video for Smelly Cat.
+At Joey and Chandler's place | Big Chairs, Huge TV, Foosball, White Dog | Joey buys the chairs, the TV and a big white dog statue with his first TV money.
+People the friends date | Julie, Richard, Russ, Janice | Julie dates Ross, Richard dates Monica, Russ dates Rachel and Janice comes back to Chandler.
+
+[2-2]
+At the hospital | Doctor, Nurse, Patient, Surgery | Joey plays a doctor in Days of Our Lives.
+At the hairdresser's | Scissors, Comb, Mirror, Shampoo | Phoebe cuts Monica's hair much too short.
+Chicken ___ | Pox, Soup, Wings, Nuggets | Phoebe gets chicken pox from baby Ben.
+Famous guests | Julia Roberts, Brooke Shields, Van Damme, Charlie Sheen | All four play a part in season 2.
+
+[2-3]
+Things for a baby | Diaper, Bottle, Stroller, Crib | Joey and Chandler take care of baby Ben, and leave him on a bus.
+Ways to travel | Bus, Taxi, Plane, Train | Ross flies home from China at the start of the season.
+Flowers | Lily, Rose, Daisy, Tulip | Phoebe wants a tattoo of a lily, but she is afraid of the needle.
+___ chocolate | Milk, Dark, White, Hot | Monica has to cook with Mockolate, a fake chocolate.
+
+[2-4]
+At school | Teacher, Homework, Locker, Math | An old home video shows Monica and Rachel in their school days.
+Making a film | Director, Camera, Script, Stunt | Ross finds Marcel again, and the monkey is now a film star.
+Ice ___ | Cream, Cube, Skate, Age | Phoebe's husband Duncan dances on ice.
+New men in season 2 | Eddie, Duncan, Frank, Mr. Heckles | A strange roommate, a husband from Canada, a brother and an angry neighbor.
+
+[3-1]
+Good on bread | Jam, Butter, Honey, Cheese | Monica makes a lot of jam after she and Richard break up.
+Toys | Barbie, G.I. Joe, Dollhouse, Troll Doll | Ben loves a Barbie, Phoebe builds a dollhouse and a troll sits on the Geller Cup.
+People the friends date | Pete, Kate, Bonnie, Tommy | Pete dates Monica, Kate dates Joey, Bonnie dates Ross and Tommy dates Rachel.
+Sisters in a book | Meg, Jo, Beth, Amy | They are the four sisters in Little Women. Joey reads it because Rachel loves it.
+
+[3-2]
+Birds | Chick, Duck, Owl, Parrot | Joey and Chandler get a chick and a duck.
+At the beach | Sand, Waves, Towel, Shells | The season ends with a trip to a beach house.
+American football | Touchdown, Tackle, Helmet, Quarterback | Monica and Ross lead the two teams on Thanksgiving.
+Brown ___ | Bear, Rice, Sugar, Paper | Ross sells cookies to help a girl from the Brown Birds.
+
+[3-3]
+In space | Rocket, Planet, Moon, Astronaut | A little girl sells cookies because she wants to go to Space Camp.
+In a big store | Coats, Shoes, Perfume, Handbags | Rachel gets a new job at Bloomingdale's.
+Fighting sports | Boxing, Karate, Judo, Wrestling | Pete wants to be the best fighter in the world.
+Things you can break | Heart, Promise, Record, Rules | Ross and Rachel take a break, and two hearts get broken.
+
+[3-4]
+At Christmas | Tree, Tinsel, Presents, Candy Cane | Phoebe is sad for the old Christmas trees that nobody wants.
+On the telephone | Dial, Hold, Call, Message | Phoebe waits on the phone for days.
+___ bed | Race Car, Bunk, Water, Double | A store brings Monica a bed that looks like a race car.
+Famous guests | Robin Williams, Billy Crystal, Ben Stiller, David Arquette | All four play a part in season 3.
+
+[4-1]
+Animals in the stories | Jellyfish, Rooster, Duck, Cat | One stings Monica, one wakes everybody up, one swallows a ring and one is "Phoebe's mother".
+London | Big Ben, Palace, Tower Bridge, Red Bus | The friends fly to London for Ross's wedding.
+In a quiz | Question, Answer, Points, Round | Monica and Rachel lose their apartment in a quiz.
+At a wedding | Bride, Ring, Vows, Best Man | Ross says the wrong name in his vows.
+
+[4-2]
+Parts of a computer | Mouse, Screen, Printer, Cable | Chandler works with computers, but his friends can never say what his job is.
+Musical instruments | Keyboard, Drums, Guitar, Trumpet | Ross plays his strange music on a keyboard. It is not a computer keyboard!
+Places in the stories | London, Yemen, Vermont, Poughkeepsie | A wedding, a false move, a weekend with Emily and a girlfriend who lives far away.
+They start with the same letter | Volcano, Village, Violin, Vampire | Joey buys only one book from a big set: the one for the letter V.
+
+[4-3]
+In a restaurant kitchen | Oven, Knife, Pan, Apron | Monica becomes head chef in a new restaurant.
+Going to sleep | Snore, Dream, Pillow, Yawn | Joey makes so much noise at night that Chandler takes him to a sleep clinic.
+You put things in it | Box, Bag, Bucket, Drawer | Chandler spends Thanksgiving in a box to say sorry to Joey.
+People the friends date | Kathy, Emily, Joshua, Timothy | Kathy dates Joey and then Chandler, Emily dates Ross, Joshua dates Rachel and Timothy dates Monica.
+
+[4-4]
+Meat | Steak, Ham, Bacon, Sausage | Phoebe never eats meat, but she suddenly wants it when she is pregnant.
+At the gym | Treadmill, Weights, Trainer, Yoga Mat | Chandler wants to leave the gym, but he cannot say no.
+Dances | Tango, Waltz, Salsa, Ballet | Joey helps Mr. Treeger learn to dance.
+___ towel | Beach, Bath, Hand, Paper | Monica sorts her towels into 11 kinds.
+
+[5-1]
+Las Vegas | Casino, Dice, Gladiator, Chapel | Joey works there as a gladiator, and two people come out of a chapel married.
+In a Thanksgiving sandwich | Bread, Turkey, Gravy, Stuffing | Someone at work eats Ross's special sandwich.
+Clothes and extras in the stories | Leather Pants, Fur Coat, Handbag, Earrings | Ross gets stuck in the pants, Phoebe gets the coat, Joey loves the bag and Rachel loses an earring.
+In the family of Phoebe's brother | Alice, Leslie, Chandler, Frank Jr. Jr. | Alice is his wife. The other three are the babies that Phoebe has for them.
+
+[5-2]
+Police | Badge, Handcuffs, Siren, Patrol Car | Phoebe finds a police badge, and then she dates the police officer who lost it.
+___ soup | Tomato, Chicken, Onion, Noodle | Joey and little Ben try to get a part in the same soup ad.
+Moving a couch upstairs | Pivot, Lift, Push, Turn | Ross, Rachel and Chandler try to get a couch up the stairs.
+Mini ___ | Muffin, Skirt, Golf, Van | Ross sends a man mini muffins to get his apartment.
+
+[5-3]
+At the office | Desk, Boss, Meeting, Printer | Rachel gets a new job at Ralph Lauren.
+Going on a trip | Passport, Suitcase, Ticket, Hotel | Rachel flies to Greece alone.
+Animals that sting | Bee, Wasp, Jellyfish, Scorpion | Phoebe lets a bee sting her as a good deed.
+They ring | Bell, Phone, Alarm, Doorbell | Phoebe rings a bell to collect money for poor people.
+
+[5-4]
+Playing the guitar | Strings, Neck, Chord, Pick | Phoebe teaches Joey to play, but he may not touch a guitar.
+Of a cat | Purr, Paw, Tail, Whiskers | Rachel pays a lot of money for a cat without hair.
+On a face | Mustache, Chin, Cheek, Forehead | Ross draws a mustache on Rachel's face.
+___ball | Basket, Foot, Snow, Eye | The friends throw a ball to each other for hours and never drop it.
+
+[6-1]
+Fish | Eel, Tuna, Salmon, Shark | Ross says "unagi" is a feeling of being ready. It really means eel.
+Moves in a fight class | Kick, Punch, Block, Grab | Rachel and Phoebe learn how to protect themselves.
+In a good trifle | Jam, Custard, Cream, Raspberries | This is what belongs in Rachel's Thanksgiving dessert.
+In a shepherd's pie | Beef, Peas, Onions, Potatoes | Two recipes get mixed up, so Rachel puts beef, peas and onions in her dessert.
+
+[6-2]
+Will you marry me? | Candles, Ring, One Knee, Yes! | Monica fills the room with candles for Chandler.
+In Joey's stories | Boat, Porsche, Fridge, Robot | He buys a boat by accident, acts as if a Porsche is his, breaks a fridge and works with a robot.
+New people in season 6 | Janine, Elizabeth, Jill, Paul | Joey's roommate, Ross's student, Rachel's sister and Elizabeth's father.
+Who they are in the "what if" story | Stockbroker, Writer, TV Star, Barry's Wife | That is Phoebe, Chandler, Joey and Rachel.
+
+[6-3]
+Cheese | Cheddar, Brie, Feta, Mozzarella | Joey works with a robot called C.H.E.E.S.E.
+For white teeth | Toothbrush, Dentist, Floss, Smile | Ross makes his teeth so white that they shine in the dark.
+In a furniture store | Table, Lamp, Shelf, Rug | Rachel buys an old-style table and lies to Phoebe about it.
+British words | Lorry, Biscuit, Flat, Queue | A truck, a cookie, an apartment and a line. Ross teaches with a false British accent.
+
+[6-4]
+In the kitchen cupboard | Cup, Plate, Bowl, Glass | Chandler makes up a game called Cups, so that Joey can win money.
+You wear them on your feet | Sock, Boot, Sandal, Slipper | Chandler gives Monica a bunny made from a sock.
+Ways to move | Run, Skip, Jump, Crawl | Phoebe runs in a funny way in the park.
+When there is a fire | Smoke, Siren, Hose, Ladder | A fire makes Phoebe and Rachel leave their home.
+
+[7-1]
+December holidays | Santa, Menorah, Reindeer, Snowman | Ross wants to teach Ben about Hanukkah.
+Superheroes | Superman, Batman, Spider-Man, Hulk | Joey dresses up as Superman, and Ross wants to wear a suit from a Batman film.
+They make noise | Drums, Smoke Alarm, Trumpet, Vacuum | Phoebe gives Joey drums, and a smoke alarm keeps her awake.
+Animals with a hard shell | Armadillo, Turtle, Crab, Snail | Ross dresses up as an armadillo for the holidays.
+
+[7-2]
+To make cookies | Flour, Sugar, Eggs, Chocolate Chips | Monica bakes again and again to find a secret family recipe.
+American states | Delaware, Texas, Ohio, Nevada | Ross tries to name all 50 states, and forgets Delaware.
+On a boat | Sail, Anchor, Captain, Deck | Rachel teaches Joey to sail his boat.
+Seats | Recliner, Stool, Bench, Throne | Joey's favorite chair is called Rosita.
+
+[7-3]
+At a birthday party | Cake, Balloon, Candle, Gift | Joey cries each time one of the friends turns thirty.
+On a dress | Zipper, Button, Sleeve, Lace | Monica fights for a wedding dress in a busy store.
+Inside your body | Brain, Heart, Lung, Liver | Joey's TV doctor gets a new brain.
+Who is who at a wedding | Groom, Maid of Honor, Minister, Flower Girl | Chandler is the groom, Rachel is the maid of honor and Joey leads the wedding.
+
+[7-4]
+On a bike | Pedal, Chain, Wheel, Bell | Ross buys Phoebe her first bike.
+In the night sky | Comet, Star, Moon, Planet | The friends go to the roof to look for a comet.
+Games to play outside | Hopscotch, Leapfrog, Jump Rope, Hide and Seek | You could play Tag outside too, but he belongs in another group!
+New people in season 7 | Tag, Cassie, Erin, Melissa | Rachel's assistant, Monica's cousin, a girlfriend of Joey and an old school friend of Rachel.
+
+[8-1]
+Parts of an arm | Elbow, Wrist, Hand, Muscle | Ross and Chandler arm wrestle to see who is stronger.
+Vegetables | Carrot, Onion, Cabbage, Broccoli | Potato and Pumpkin are missing, because the other groups need them.
+Halloween | Ghost, Witch, Pumpkin, Bat | Monica and Chandler have a Halloween party.
+Costumes at the party | Supergirl, Catwoman, Pink Bunny, Potato | That is Phoebe, Monica, Chandler and Ross. He wants to be a satellite, but he looks like a potato.
+
+[8-2]
+Languages | Dutch, Italian, Spanish, German | Ross learns Dutch to get an apartment from an old woman.
+In the bath | Bubbles, Candles, Soap, Rubber Duck | Chandler learns to love taking a bath.
+Gifts for a baby | Bib, Rattle, Blanket, Teddy Bear | Monica and Phoebe give Rachel a baby shower.
+Names for Rachel's baby | Emma, Ruth, Isabella, Delilah | Ross and Rachel think about all of these. Emma is the one they choose.
+
+[8-3]
+On a game machine | Joystick, High Score, Level, Coin | Phoebe gives Monica and Chandler a Ms. Pac-Man machine.
+To see the future | Tea Leaves, Cards, Palm, Crystal Ball | Phoebe looks at tea leaves to learn about the future.
+A color and a food | Salmon, Peach, Olive, Orange | Ross says his lost shirt is salmon, not pink.
+Famous guests | Brad Pitt, Sean Penn, Alec Baldwin, Trudie Styler | All four play a part in season 8.
+
+[8-4]
+At the airport | Gate, Pilot, Runway, Luggage | Monica and Chandler go on their honeymoon.
+In a cooking class | Mix, Boil, Fry, Bake | Monica goes to a class for beginners, and Joey comes too.
+Photos | Camera, Flash, Album, Frame | Chandler loses the cameras from the wedding.
+On a door | Key, Lock, Handle, Hinge | Monica has a locked closet, and Chandler really wants to open it.
+
+[9-1]
+Bad weather | Rain, Storm, Wind, Fog | It rains all the time when the friends visit Barbados.
+Table tennis | Table, Net, Paddle, Ball | Monica and Mike play a very long game.
+In a lottery | Ticket, Number, Jackpot, Luck | The friends buy a lot of tickets, and Phoebe drops some from the balcony.
+Black and white animals | Penguin, Zebra, Panda, Skunk | Joey's soft toy Hugsy is a penguin.
+
+[9-2]
+In a comic book | Hero, Villain, Cape, Mask | Phoebe once stole a comic book that Ross made as a boy.
+Musical instruments | Piano, Recorder, Flute, Violin | Mike plays the piano, and the nanny plays the recorder for Emma.
+New names in season 9 | Amy, Sandy, Gavin, Vikram | Rachel's sister, a nanny, a man who does Rachel's job and a boyfriend that Ross makes up.
+Pilots say them for letters | Mike, Charlie, Tango, Echo | M, C, T and E. Mike and Charlie are also people in this season!
+
+[9-3]
+American cities | Tulsa, Boston, Chicago, Denver | Chandler has to go to Tulsa for his work.
+Dinosaurs | T. Rex, Stegosaurus, Triceratops, Raptor | Charlie studies dinosaurs, just like Ross.
+Free in a hotel room | Shampoo, Soap, Pen, Shower Cap | Ross and Chandler take too many free things from a hotel.
+To sell things | Poster, Slogan, Logo, Commercial | Chandler starts a new job in advertising.
+
+[9-4]
+Sounds of a baby | Cry, Giggle, Burp, Babble | Emma laughs for the first time when Ross sings to her.
+At a fancy dinner | Napkin, Waiter, Wine, Menu | The friends come late to Phoebe's birthday dinner.
+Kinds of green | Lime, Mint, Forest, Emerald | Green is also the last name of Rachel and her family.
+In Rachel's family | Amy, Jill, Emma, Sandra | Amy and Jill are her sisters, Emma is her daughter and Sandra is her mother.
+
+[10-1]
+Makeup | Lipstick, Mascara, Blush, Eyeliner | Joey wears lipstick in a TV ad for men in Japan.
+In the playground | Slide, Seesaw, Sandbox, Monkey Bars | Swings are missing, because another group needs them.
+Things people are afraid of | Spiders, Swings, Heights, The Dark | Ross is afraid of spiders, and Rachel is afraid of swings.
+Rivers | Mississippi, Amazon, Nile, Thames | Ross counts "one Mississippi, two Mississippi" when he gets his tan.
+
+[10-2]
+In Paris | Eiffel Tower, Louvre, Metro, Notre-Dame | Rachel gets a new job in Paris.
+French words | Bonjour, Merci, Oui, Au Revoir | Phoebe tries to teach Joey to speak French.
+Ways to say goodbye | Farewell, So Long, See You, Take Care | Au Revoir means goodbye too, but the French group needs it.
+At Phoebe's wedding | Snow, Mike, Chappy, Street | She marries Mike in the street, in the snow, with his dog Chappy.
+
+[10-3]
+Moving to a new house | Boxes, Tape, Truck, Keys | The friends leave their keys behind in Monica's apartment.
+Table football | Goal, Player, Ball, Score | Monica breaks the game table to free two little birds.
+Ancient Egypt | Pyramid, Mummy, Pharaoh, Sphinx | Joey plays on a quiz show called Pyramid.
+Babies in the series | Ben, Emma, Jack, Erica | Ross has Ben and Emma. Monica and Chandler have Jack and Erica.
+
+[10-4]
+Pets in the series | Marcel, Chappy, Clunkers, Mrs. Whiskerson | A monkey, Mike's dog, the dog that Phoebe hides and Rachel's cat.
+They married one of the six friends | Carol, Emily, Mike, Duncan | Carol and Emily married Ross. Mike and Duncan married Phoebe.
+They dated Rachel | Paolo, Joshua, Tag, Tommy | A neighbor, a customer, an assistant and a man who shouts.
+They dated Monica | Richard, Pete, Julio, Fun Bobby | An eye doctor, a rich man, a poet and a man who was more fun before he stopped drinking.

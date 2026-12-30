@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = '7cd85ef9e3';
+const VERSION = '5a83d43f3e';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',
@@ -35,6 +35,14 @@ const FILES = [
   'games/six-pals/data/season-08.txt',
   'games/six-pals/data/season-09.txt',
   'games/six-pals/data/season-10.txt',
+
+  // Group Hug
+  'games/group-hug/index.html',
+  'games/group-hug/css/style.css',
+  'games/group-hug/js/app.js',
+  'games/group-hug/js/game.js',
+  'games/group-hug/js/art.js',
+  'games/group-hug/data/puzzles.txt',
 ];
 
 // All files or nothing: a half-saved game never becomes the active one.
