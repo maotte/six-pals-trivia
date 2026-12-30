@@ -1,0 +1,224 @@
+# What Happened First? story moments, in the order of the series
+# id | episode | the moment. A two-part story has both episodes, such as 23-24.
+# A moment never gives away a later season, and never tells which season it is from.
+# Leave out things that happen more than once, and stories about the past.
+
+# Season 1
+1-01 | 1 | Rachel runs away from her own wedding, still in her wedding dress.
+1-02 | 2 | Carol tells Ross that she is going to have a baby.
+1-03 | 3 | Phoebe finds a thumb in a can of soda.
+1-04 | 4 | A hockey puck hits Ross in the face.
+1-05 | 5 | Ross helps Rachel wash her clothes for the first time.
+1-06 | 6 | Joey gets a film job as a body double for Al Pacino.
+1-07 | 7 | The power goes out in New York, and Chandler gets stuck at the bank.
+1-08 | 8 | Ross falls into an open grave at his grandmother's funeral.
+1-09 | 9 | The Thanksgiving dinner burns, so everyone eats grilled cheese sandwiches.
+1-10 | 10 | Ross shows his friends his new pet, a monkey called Marcel.
+1-11 | 11 | Chandler's mother, a famous writer, comes to visit.
+1-12 | 12 | Rachel tells Ross by mistake that his baby is a boy.
+1-13 | 14 | Monica, Rachel and Phoebe burn things from their old boyfriends.
+1-14 | 16 | Joey starts to date Phoebe's twin sister, Ursula.
+1-15 | 17 | Monica and Rachel go out with two doctors and swap names.
+1-16 | 18 | The women learn to play poker, so they can beat the men.
+1-17 | 19 | Marcel the monkey gets lost while Rachel looks after him.
+1-18 | 21 | Ross says goodbye to Marcel, who goes to live in a zoo.
+1-19 | 23 | Ross's son Ben is born.
+1-20 | 24 | Ross flies to China, and Rachel learns that he loves her.
+
+# Season 2
+2-01 | 1 | Ross comes back from China with a new girlfriend, Julie.
+2-02 | 1 | Phoebe cuts Monica's hair much too short.
+2-03 | 3 | Mr. Heckles dies and leaves all his things to Monica and Rachel.
+2-04 | 4 | The friends learn that Phoebe has a husband who dances on ice.
+2-05 | 5 | Monica loses her job because she takes a gift of steaks.
+2-06 | 6 | Joey and Chandler leave baby Ben on a bus.
+2-07 | 7 | Ross and Rachel have their first real kiss, at the coffee house.
+2-08 | 8 | Rachel finds the list that Ross made about her and Julie.
+2-09 | 10 | Joey gets a part as a doctor on the TV show Days of Our Lives.
+2-10 | 11 | Carol and Susan get married.
+2-11 | 12-13 | Ross finds out that Marcel the monkey is now a star.
+2-12 | 14 | The friends watch an old home video from the night of a school dance.
+2-13 | 15 | Monica starts to date Richard, a friend of her parents.
+2-14 | 16 | Rachel comes home with a tattoo.
+2-15 | 17 | Chandler gets a strange new roommate called Eddie.
+2-16 | 18 | Joey's TV doctor falls down an elevator shaft and dies.
+2-17 | 19 | Joey moves back in with Chandler.
+2-18 | 21 | Phoebe meets her brother Frank for the first time.
+2-19 | 23 | Phoebe gets chicken pox from baby Ben.
+2-20 | 24 | Monica and Richard break up after a talk about having children.
+
+# Season 3
+3-01 | 1 | Joey spends a whole day with Janice, so that he will like her.
+3-02 | 2 | Joey puts on all of Chandler's clothes at the same time.
+3-03 | 3 | Monica makes far too much jam, because she misses Richard.
+3-04 | 4 | Ross tries to take a Barbie doll away from Ben.
+3-05 | 5 | Joey builds a TV cabinet that is much too big.
+3-06 | 7 | Monica gets a bed that looks like a race car.
+3-07 | 8 | The friends make a very long stick to reach a neighbor.
+3-08 | 9 | The friends play football for the Geller Cup.
+3-09 | 10 | Rachel stops working as a waitress.
+3-10 | 11 | Rachel gets a job at Bloomingdale's with help from Mark.
+3-11 | 14 | Phoebe's song Smelly Cat is used in a TV ad.
+3-12 | 15 | Rachel tells Ross that they need a break.
+3-13 | 16 | Rachel hears what Ross did on the night of their break.
+3-14 | 17 | Phoebe's taxi stops working on the way to a ski trip.
+3-15 | 18 | Pete leaves Monica a tip of $20,000.
+3-16 | 20 | Monica gets an old dollhouse from her aunt.
+3-17 | 21 | Joey and Chandler get a chick and a duck.
+3-18 | 22 | Phoebe waits on the phone for days.
+3-19 | 24 | Pete gets badly hurt in a fighting contest, and Monica leaves him.
+3-20 | 25 | Phoebe meets her birth mother at the beach.
+
+# Season 4
+4-01 | 1 | A jellyfish stings Monica at the beach.
+4-02 | 2 | A thief takes all of Joey and Chandler's furniture.
+4-03 | 4 | Joey learns to dance with Mr. Treeger.
+4-04 | 5 | Chandler falls in love with Joey's girlfriend, Kathy.
+4-05 | 7 | Ross plays his strange keyboard music for his friends.
+4-06 | 8 | Chandler spends Thanksgiving in a box, so that Joey will forgive him.
+4-07 | 10 | Monica gives Joey a job at her restaurant, so that she can fire him.
+4-08 | 11 | Phoebe says yes to having a baby for her brother and his wife.
+4-09 | 12 | Monica and Rachel lose their apartment in a quiz game.
+4-10 | 13 | Rachel meets Joshua, a customer at the store.
+4-11 | 14 | Ross meets Emily, and they go away for the weekend.
+4-12 | 15 | Chandler says he is moving to Yemen, to get away from Janice.
+4-13 | 17 | Phoebe learns that she is going to have three babies.
+4-14 | 19 | Ross asks Emily to marry him.
+4-15 | 19 | Monica and Rachel get their old apartment back.
+4-16 | 20 | Monica, Phoebe and Rachel sit at home in wedding dresses.
+4-17 | 21 | Ross sends Rachel an invitation to his wedding.
+4-18 | 22 | A duck swallows a wedding ring.
+4-19 | 23-24 | Ross says the wrong name at his wedding in London.
+4-20 | 23-24 | Monica and Chandler spend their first night together.
+
+# Season 5
+5-01 | 1 | Rachel flies to Greece alone.
+5-02 | 2 | Chandler kisses Monica, Rachel and Phoebe, to hide a secret.
+5-03 | 3 | Phoebe gives birth to three babies.
+5-04 | 4 | Emily says that Ross must never see Rachel again.
+5-05 | 5 | Joey learns that Monica and Chandler are together.
+5-06 | 6 | Monica and Rachel think that their new neighbor is a monster.
+5-07 | 7 | Ross moves in with Joey and Chandler.
+5-08 | 8 | The friends tell stories about their worst Thanksgivings.
+5-09 | 9 | Someone at work eats Ross's sandwich, and he gets very angry.
+5-10 | 11 | Ross wears leather pants on a date and gets much too hot.
+5-11 | 12 | Ross goes out with Janice, Chandler's old girlfriend.
+5-12 | 13 | Phoebe meets her father at her grandmother's funeral.
+5-13 | 14 | Ross gets an apartment across the street from Monica.
+5-14 | 14 | Ross is the last to learn that Monica and Chandler are together.
+5-15 | 16 | Ross, Rachel and Chandler get stuck on the stairs with a couch.
+5-16 | 17 | Rachel kisses a man by mistake at her Ralph Lauren interview.
+5-17 | 18 | Rachel starts to smoke, so she can be with her boss at breaks.
+5-18 | 21 | Rachel buys a cat with no hair.
+5-19 | 22 | Joey drives Phoebe's taxi to Las Vegas to make a film.
+5-20 | 23-24 | Ross and Rachel come out of a wedding chapel as husband and wife.
+
+# Season 6
+6-01 | 1 | Ross and Rachel wake up and learn that they are married.
+6-02 | 4 | Ross teaches his first class with a fake British accent.
+6-03 | 5 | Joey pretends that he owns a Porsche.
+6-04 | 6 | Chandler makes up a game called Cups to give Joey money.
+6-05 | 7 | Phoebe runs through the park in a very funny way.
+6-06 | 7 | Janine, a dancer, becomes Joey's new roommate.
+6-07 | 8 | Ross makes his teeth much too white.
+6-08 | 9 | Rachel puts beef in a sweet dessert by mistake.
+6-09 | 10 | Monica and Ross do their old dance for a New Year's TV show.
+6-10 | 11 | Rachel lies to Phoebe about where she bought a table.
+6-11 | 12 | Joey takes a job as a waiter at the coffee house.
+6-12 | 13 | Rachel's sister Jill comes to stay, because she has no money.
+6-13 | 15-16 | The friends imagine how different their lives could be.
+6-14 | 17 | Ross tries to teach Rachel and Phoebe about unagi.
+6-15 | 18 | There is a fire in Phoebe and Rachel's apartment.
+6-16 | 20 | Joey gets a part in a TV show with a robot.
+6-17 | 21 | Ross meets the father of Elizabeth, his student girlfriend.
+6-18 | 23 | Phoebe helps Chandler shop for a ring.
+6-19 | 24-25 | Joey buys a boat by accident.
+6-20 | 24-25 | Monica and Chandler get engaged in a room full of candles.
+
+# Season 7
+7-01 | 1 | Monica is angry because Ross and Rachel kiss on her special night.
+7-02 | 2 | Monica learns that her parents spent her wedding money.
+7-03 | 3 | Monica bakes cookies again and again to find a secret recipe.
+7-04 | 4 | Rachel hires a young man called Tag as her assistant.
+7-05 | 5 | Joey takes Chandler's place in the engagement photo.
+7-06 | 6 | Joey and Ross take a nap together on the couch.
+7-07 | 7 | Ross guards the book he wrote in the library.
+7-08 | 8 | Ross tries to name all 50 states before he can eat.
+7-09 | 9 | Ross buys Phoebe her first bike.
+7-10 | 10 | Ross dresses up as an armadillo for the holidays.
+7-11 | 11 | Rachel and Chandler eat a cheesecake from the floor.
+7-12 | 12 | Joey and Ross get stuck on the roof at night.
+7-13 | 13 | Rachel breaks Joey's favorite chair.
+7-14 | 14 | Rachel turns 30 and breaks up with Tag.
+7-15 | 15 | Joey's TV doctor gets a new brain.
+7-16 | 16 | Rachel teaches Ben to play tricks on people.
+7-17 | 17 | Monica fights for a cheap wedding dress in a busy store.
+7-18 | 18 | Joey takes home a prize that is not his.
+7-19 | 22 | Chandler visits his father in Las Vegas.
+7-20 | 23-24 | Joey leads the wedding of Monica and Chandler.
+
+# Season 8
+8-01 | 1 | Phoebe says that she is pregnant, to help Rachel keep a secret.
+8-02 | 2 | Monica opens the wedding gifts without Chandler.
+8-03 | 3 | Rachel tells Ross that he is the father of her baby.
+8-04 | 6 | Chandler wears a pink bunny costume to a party.
+8-05 | 7 | Monica thinks that the cleaning lady steals her clothes.
+8-06 | 8 | Rachel tells her father that she is going to have a baby.
+8-07 | 9 | Joey eats a whole turkey by himself.
+8-08 | 10 | Monica buys beautiful boots that hurt her feet.
+8-09 | 12 | Joey takes Rachel out for a fun night and starts to love her.
+8-10 | 13 | Chandler learns to love taking a bath.
+8-11 | 14 | Chandler finds a big mess in Monica's secret closet.
+8-12 | 15 | Mona leaves Ross, because Rachel lives with him.
+8-13 | 16 | Joey tells Rachel that he loves her.
+8-14 | 17 | Phoebe looks for her future in tea leaves.
+8-15 | 18 | Monica gives a bad speech at her parents' anniversary party.
+8-16 | 20 | Joey practices for a strange game show called Bamboozled.
+8-17 | 21 | Monica and Joey go to a cooking class for beginners.
+8-18 | 22 | Chandler falls asleep while he watches Joey's new film.
+8-19 | 23-24 | Rachel's baby, Emma, is born.
+8-20 | 23-24 | Joey picks up a ring, and Rachel gets the wrong idea.
+
+# Season 9
+9-01 | 2 | Ross tries to hit Joey, but he hits a pole.
+9-02 | 2 | Chandler says yes to a job in Tulsa while he is half asleep.
+9-03 | 3 | Phoebe goes on a date with Mike for the first time.
+9-04 | 4 | Monica thinks that Chandler loves to watch sharks.
+9-05 | 5 | Ross and Rachel get locked out while Emma is inside.
+9-06 | 6 | Ross and Rachel hire Sandy, a very sensitive nanny.
+9-07 | 7 | A song from Ross makes Emma laugh for the first time.
+9-08 | 8 | Monica's best plates break at the Thanksgiving dinner.
+9-09 | 10 | Chandler leaves his job, so he can be home for Christmas.
+9-10 | 11 | Rachel goes back to work and meets Gavin.
+9-11 | 12 | Phoebe looks after a box of baby rats.
+9-12 | 13 | Rachel and Emma move in with Joey.
+9-13 | 14 | Joey and Phoebe find terrible dates for Ross and Rachel.
+9-14 | 15 | Ross learns that Phoebe once stole his comic book.
+9-15 | 16 | Phoebe leaves Mike, because he never wants to marry again.
+9-16 | 17 | Chandler writes on the internet that Ross is dead.
+9-17 | 18 | The friends buy a lot of lottery tickets together.
+9-18 | 20 | Joey has a party for TV stars and tries to hide it.
+9-19 | 22 | Monica and Chandler decide to adopt a child.
+9-20 | 23-24 | Joey and Rachel kiss in a hotel in Barbados.
+
+# Season 10
+10-01 | 1 | Ross finds out that Joey and Rachel are together.
+10-02 | 2 | Chandler tells a boy by mistake that he is adopted.
+10-03 | 3 | Ross gets a tan that is much too dark.
+10-04 | 4 | The friends have a party for Emma's first birthday.
+10-05 | 5 | Mike asks Phoebe to marry him, and she says yes.
+10-06 | 5 | Joey writes a letter to help Monica and Chandler adopt.
+10-07 | 6 | Phoebe makes an ugly piece of art called Gladys.
+10-08 | 7 | Rachel and Ross help each other with their fear of swings and spiders.
+10-09 | 8 | Four friends come late and push their heads through Monica's door.
+10-10 | 9 | Monica and Chandler meet Erica, who is going to have a baby.
+10-11 | 10 | The friends learn that Monica and Chandler want to buy a house.
+10-12 | 11 | Joey plays on the quiz show Pyramid.
+10-13 | 12 | Phoebe gets married in the snow.
+10-14 | 13 | Phoebe tries to teach Joey to speak French.
+10-15 | 14 | Rachel is offered a job in Paris.
+10-16 | 14 | Phoebe changes her name to Princess Consuela.
+10-17 | 15 | Joey's agent, Estelle, dies.
+10-18 | 16 | There is a goodbye party for Rachel.
+10-19 | 17-18 | Monica and Chandler get two babies, not one.
+10-20 | 17-18 | The six friends leave their keys in the empty apartment.

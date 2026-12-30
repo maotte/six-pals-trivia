@@ -2,6 +2,7 @@
 // under games/, add it here, and add its files to FILES in sw.js.
 import { FRIENDS } from '../games/six-pals/js/friends.js';
 import { ART } from '../games/group-hug/js/art.js';
+import { WIDE } from '../games/what-happened-first/js/art.js';
 
 const art = id => FRIENDS.find(f => f.id === id);
 
@@ -19,5 +20,12 @@ export const GAMES = [
     facts: 'Word puzzles to solve together',
     href: 'games/group-hug/index.html',
     picture: `<span class="wide">${ART}</span>`,
+  },
+  {
+    name: 'What Happened First?',
+    text: 'Can you put the story in order?',
+    facts: 'For 1 to 4 players, or one team',
+    href: 'games/what-happened-first/index.html',
+    picture: `<span class="wide mint">${WIDE}</span>`,
   },
 ];

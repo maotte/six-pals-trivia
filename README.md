@@ -6,6 +6,7 @@ A home page with fan-made family games about the TV series Friends, for one shar
 | --- | --- |
 | Six Pals | Trivia for 1 to 4 players about the TV series Friends, with 75 questions per season |
 | Group Hug | Word puzzles to solve together: sort 16 words into four hidden groups. 40 puzzles, four per season |
+| What Happened First? | Put moments from the series in the right order, for 1 to 4 players or one team. 200 moments, 20 per season |
 
 These are original, fan-made games. They are not connected to the makers of the series, and they use no pictures, music or script text from it.
 
@@ -28,6 +29,15 @@ Playing alone is a race to the target with as few mistakes as possible.
 4. At the end you see how each group fits the series.
 
 With **Learn English** on, tapping a word also shows a simple meaning and the Spanish word. Tap the speaker to hear it in English. At the end you can practice the words of the puzzle.
+
+## How to play What Happened First?
+
+1. Choose the number of players, a friend for each, and how far you have watched. To play as one team, choose 1 player.
+2. Everyone starts with one moment in their own line. In your turn you get a new moment. Tap the place where it belongs, then Check.
+3. In the right place, the moment stays in your line and you get a point. In the wrong place it goes away, and the right place stays secret. As your line grows, it gets harder.
+4. When someone reaches the target, the others finish the round. A tie goes to sudden death.
+
+Two moments from the same episode can go in either order. **Learn English** works as in Six Pals, and the speaker reads the whole moment aloud.
 
 ## Install on iPhone or iPad
 
@@ -53,6 +63,9 @@ With **Learn English** on, tapping a word also shows a simple meaning and the Sp
 | `games/group-hug/data/words.txt` | Word help for the puzzles |
 | `shared/speak.js` | Reads a word aloud with a voice on the device |
 | `games/group-hug/js/game.js`, `app.js` | The rules and the screens of Group Hug |
+| `games/what-happened-first/data/moments.txt` | The moments, with their season and episode, in the order of the series |
+| `games/what-happened-first/data/words.txt` | Word help for the moments, on top of the words of Six Pals |
+| `games/what-happened-first/js/game.js`, `app.js` | The rules and the screens. Turns, players and most styles come from Six Pals |
 | `tests/` | Automatic checks of the rules, the questions and the offline file list |
 
 There is no build step. What is in this repository is exactly what the browser runs.
