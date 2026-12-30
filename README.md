@@ -16,7 +16,7 @@ These are original, fan-made games. They are not connected to the makers of the 
 3. Choose the points needed to win and, if you like, a timer. Every game mixes easy and hard questions.
 4. Take turns. A wrong answer costs nothing, and the right answer stays secret. A missed question can come back in a later game. When someone reaches the target, the others finish the round. A tie goes to sudden death.
 
-With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
+With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. You can also listen to it. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
 
 Playing alone is a race to the target with as few mistakes as possible.
 
@@ -26,6 +26,8 @@ Playing alone is a race to the target with as few mistakes as possible.
 2. Tap four words that belong together, then Check. Some words seem to fit in two groups, but only one way to sort all 16 works.
 3. Stuck? A hint gives the name of a group, and a second hint solves that group. Fewer misses and hints give more stars. You cannot lose.
 4. At the end you see how each group fits the series.
+
+With **Learn English** on, tapping a word also shows a simple meaning and the Spanish word. Tap the speaker to hear it in English. At the end you can practice the words of the puzzle.
 
 ## Install on iPhone or iPad
 
@@ -48,6 +50,8 @@ Playing alone is a race to the target with as few mistakes as possible.
 | `games/six-pals/js/friends.js`, `figures.js` | The six players: name, color, icon and drawing |
 | `games/six-pals/css/style.css` | Colors, layout and animations |
 | `games/group-hug/data/puzzles.txt` | The puzzles: four groups each, with their words and story |
+| `games/group-hug/data/words.txt` | Word help for the puzzles |
+| `shared/speak.js` | Reads a word aloud with a voice on the device |
 | `games/group-hug/js/game.js`, `app.js` | The rules and the screens of Group Hug |
 | `tests/` | Automatic checks of the rules, the questions and the offline file list |
 

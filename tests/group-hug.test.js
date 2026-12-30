@@ -2,8 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parsePuzzles, newGame, guess, hint, stars, isOver } from '../games/group-hug/js/game.js';
+import { parseWords } from '../games/six-pals/js/words.js';
 
 const puzzles = parsePuzzles(readFileSync(new URL('../games/group-hug/data/puzzles.txt', import.meta.url), 'utf8'));
+const help = parseWords(readFileSync(new URL('../games/group-hug/data/words.txt', import.meta.url), 'utf8'));
 const words = p => p.groups.flatMap(g => g.words);
 
 // Names that give away a later season. Each may appear only from the season given.
@@ -66,4 +68,26 @@ test('a hint names a group, the next one solves it, so nobody gets stuck', () =>
 test('stars go down with misses and hints, but never to zero', () => {
   assert.deepEqual([0, 1, 2, 4, 5, 30].map(n => stars({ misses: n, hints: 0 })), [3, 3, 2, 2, 1, 1]);
   assert.equal(stars({ misses: 1, hints: 1 }), 2);
+});
+test('every word help is complete, appears once and is used in a puzzle', () => {
+  const forms = help.flatMap(e => e.forms);
+  assert.equal(new Set(forms).size, forms.length);
+  const used = new Set(puzzles.flatMap(words).map(w => w.toLowerCase()));
+  for (const e of help) {
+    assert.ok(e.meaning && e.spanish, e.word);
+    assert.doesNotMatch(e.word + e.meaning + e.spanish, /[<>]/, e.word);
+    assert.ok(e.forms.some(f => used.has(f)), `${e.word} is not used`);
+  }
+});
+test('every puzzle has enough words to practice', () => {
+  const forms = new Set(help.flatMap(e => e.forms));
+  for (const p of puzzles.filter(x => x.id !== '10-4')) assert.ok(words(p).filter(w => forms.has(w.toLowerCase())).length >= 3, p.id);
+});
+test('the help for a word does not give away the name of its group', () => {
+  const small = new Set('with your they them from that this them people person things thing same start'.split(' '));
+  const stems = s => (s.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter(w => !small.has(w)).map(w => w.slice(0, 5));
+  for (const p of puzzles) for (const g of p.groups) for (const w of g.words) {
+    const e = help.find(x => x.forms.includes(w.toLowerCase()));
+    if (e) assert.ok(!stems(e.meaning).some(s => stems(g.name).includes(s)), `${p.id} ${g.name}: ${w}: ${e.meaning}`);
+  }
 });

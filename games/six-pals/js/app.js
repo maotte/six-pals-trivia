@@ -4,6 +4,7 @@ import { FRIENDS, friend, LOGO } from './friends.js';
 import { parseWords, wordHelp } from './words.js';
 import { startMatch, pairsFor } from './match.js';
 import { startOffline, installed } from '../../../shared/offline.js';
+import { canSpeak, speak, SPEAKER } from '../../../shared/speak.js';
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const TIMERS = [0, 15, 30, 60];
@@ -120,6 +121,10 @@ function showSetup(keepScroll = false) {
 /* ---------- Learn English ---------- */
 
 const helpBox = document.getElementById('help');
+const listen = document.getElementById('help-listen');
+listen.innerHTML = `${SPEAKER} Listen`;
+listen.hidden = !canSpeak();
+listen.addEventListener('click', () => speak(document.getElementById('help-word').textContent));
 const learning = () => game.settings.learn ?? setup.learn;
 const tapped = list => (list ?? []).map(w => words.find(e => e.word === w)).filter(Boolean);
 

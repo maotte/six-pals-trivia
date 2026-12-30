@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = '5a83d43f3e';
+const VERSION = '403659dc3d';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',
@@ -11,6 +11,7 @@ const FILES = [
   'home/games.js',
   'home/logo.js',
   'shared/offline.js',
+  'shared/speak.js',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -43,6 +44,7 @@ const FILES = [
   'games/group-hug/js/game.js',
   'games/group-hug/js/art.js',
   'games/group-hug/data/puzzles.txt',
+  'games/group-hug/data/words.txt',
 ];
 
 // All files or nothing: a half-saved game never becomes the active one.

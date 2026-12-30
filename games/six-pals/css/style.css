@@ -61,7 +61,7 @@ aside{color:var(--soft);font-size:15px;margin-top:14px;display:grid;gap:6px;text
 .word{pointer-events:auto;display:inline;font:inherit;color:inherit;background:none;border-radius:6px;min-height:0;padding:8px 2px;margin:-8px -2px;text-decoration:underline dotted 3px;text-underline-offset:5px;text-decoration-color:#a07a00}
 .answer .word{text-decoration-color:var(--sun);padding:14px 4px;margin:-14px -4px}
 .tip{font-size:15px;color:#6a558c}
-#help h2{font-size:28px;line-height:1.1}#help p{font-size:19px}#help .es{background:#f1e6c8;border-radius:14px;padding:10px 14px;display:grid}#help .es span{font-size:15px;color:#6a558c}#help .es b{font-size:22px}
+#help h2{font-size:28px;line-height:1.1}#help p{font-size:19px}.listen{display:flex;align-items:center;justify-content:center;gap:8px;color:#fff}.listen[hidden]{display:none}#help .es{background:#f1e6c8;border-radius:14px;padding:10px 14px;display:grid}#help .es span{font-size:15px;color:#6a558c}#help .es b{font-size:22px}
 .learned .big:empty{display:none}.learned{width:100%;text-align:left;display:grid;gap:10px}.learned:empty{display:none}.learned h2{font-size:22px;margin-top:14px}
 .learned ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.learned li{background:var(--panel);border-radius:16px;padding:10px 16px;display:grid;grid-template-columns:1fr 1fr;gap:0 12px;align-items:baseline}.learned li span{color:var(--sun);font-weight:700}.learned small{grid-column:1/-1;font-size:15px;color:var(--soft)}
 .match{display:grid;grid-template-columns:1fr 1fr;gap:10px}.match>div{display:grid;gap:10px;align-content:start;grid-auto-rows:1fr}.match button{width:100%;min-height:58px;line-height:1.2}.match .found{background:#1f7a4d}.match .miss{animation:shake .35s}
