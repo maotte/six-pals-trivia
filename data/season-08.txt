@@ -1,0 +1,52 @@
+# Season 8
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s08-01 | 1 | starter | Who says she is pregnant, to help Rachel keep a secret? | Phoebe | Monica | Janice | Carol
+s08-02 | 2 | starter | Who is the father of Rachel's baby? | Ross | Joey | Tag | Paolo
+s08-03 | 2 | starter | The baby's father left something behind. What is it? | A red sweater | A blue hat | A gold watch | A pair of shoes
+s08-04 | 6 | starter | What do the friends wear costumes for? | A Halloween party | A school play | A TV show | A wedding
+s08-05 | 9 | starter | What does Joey eat all by himself on Thanksgiving? | A whole turkey | A whole pizza | A whole cake | A whole ham
+s08-06 | 10 | starter | What does Monica buy that looks nice but hurts? | Boots | A hat | Gloves | Earrings
+s08-07 | 12 | starter | Who starts to fall in love with Rachel? | Joey | Chandler | Gunther | Richard
+s08-08 | 13 | starter | What does Chandler learn to love? | Taking a bath | Cooking | Running | Dancing
+s08-09 | 13 | starter | Is Rachel's baby a boy or a girl? | A girl | A boy | Two boys | A boy and a girl
+s08-10 | 14 | starter | What does Chandler want to open, but Monica keeps it locked? | A closet | A suitcase | A diary | A window
+s08-11 | 21 | starter | What kind of class does Monica take with Joey? | Cooking | Dancing | Painting | Yoga
+s08-12 | 23 | starter | What name does Rachel give her baby? | Emma | Emily | Isabella | Delilah
+s08-13 | 1 | easy | Ross meets a woman at the wedding and starts to date her. What is her name? | Mona | Mindy | Joanna | Kathy
+s08-14 | 2 | easy | What does Chandler lose after the wedding? | The guests' cameras | His ring | His shoes | The plane tickets
+s08-15 | 2 | easy | What does Monica open without waiting for Chandler? | The wedding gifts | The wine | His letters | The oven
+s08-16 | 6 | easy | Who does Phoebe dress up as for the party? | Supergirl | Catwoman | A witch | Cinderella
+s08-17 | 6 | easy | What is Chandler's costume at the party? | A pink bunny | A brown bear | A yellow duck | A green frog
+s08-18 | 6 | easy | What does Ross's costume make him look like? | A potato | A banana | A pumpkin | A carrot
+s08-19 | 9 | easy | Which film star plays Will, an old school friend? | Brad Pitt | Tom Cruise | Matt Damon | George Clooney
+s08-20 | 10 | easy | Which singer does Phoebe want to see? | Sting | Elton John | David Bowie | Bono
+s08-21 | 12 | easy | Which game machine does Phoebe give to Monica and Chandler? | Ms. Pac-Man | Space Invaders | Tetris | Donkey Kong
+s08-22 | 15 | easy | What does Phoebe lend Joey to make him happy? | A dog | A guitar | A bike | A book
+s08-23 | 17 | easy | What does Phoebe look at to learn about the future? | Tea leaves | Cards | Stars | A glass ball
+s08-24 | 18 | easy | What do Ross and Monica's parents celebrate? | Their wedding anniversary | A new house | A new job | A birthday
+s08-25 | 20 | easy | What kind of party do Monica and Phoebe plan for Rachel? | A baby shower | A goodbye party | A birthday party | A pool party
+s08-26 | 1 | medium | At which table does Ross end up at the wedding? | The children's table | The parents' table | The band's table | The cooks' table
+s08-27 | 3 | medium | What do Joey and Phoebe pretend, so that they can get into the apartment? | There is a gas leak | There is a snake | They lost a baby | The oven is on fire
+s08-28 | 5 | medium | A man at work calls Chandler by the wrong name. Which name? | Toby | Timmy | Charlie | Chester
+s08-29 | 7 | medium | Monica thinks the new cleaning lady steals something. What? | Her clothes | Her money | Her towels | Her knives
+s08-30 | 7 | medium | Which language does Ross learn, to get an apartment from an old woman? | Dutch | Danish | Polish | Greek
+s08-31 | 9 | medium | Ross and Will had a club at school. What was it about? | They hated Rachel | They loved dinosaurs | They hated sports | They loved maths
+s08-32 | 11 | medium | What does Mona want to send together with Ross? | A holiday card | A birthday cake | A wedding invitation | A letter to Rachel
+s08-33 | 17 | medium | What color does Ross say his lost shirt is? | Salmon | Lemon | Plum | Olive
+s08-34 | 18 | medium | Phoebe dates a man who is happy about everything. What is his name? | Parker | Tim | Don | Eric
+s08-35 | 20 | medium | What is the name of the strange game show that Joey tries out for? | Bamboozled | Wipeout | Lucky Duck | Puzzled
+s08-36 | 22 | medium | What does Chandler do at the first showing of Joey's film? | He falls asleep | He leaves early | He laughs too loud | He spills his drink
+s08-37 | 22 | medium | What do Monica and Phoebe bet on? | The day the baby comes | The baby's hair color | The baby's name | A football game
+s08-38 | 23 | medium | What does Joey pick up from the floor, so that Rachel gets the wrong idea? | A ring | A letter | A rose | A photo
+s08-39 | 1 | hard | What is Chandler's problem when he dances at his wedding? | His shoes are slippery | His pants are too long | He does not hear the music | He has a bad foot
+s08-40 | 6 | hard | Who does Joey dress up as for the party? | Chandler | Ross | Gunther | Elvis
+s08-41 | 6 | hard | Rachel has no more candy for the children. What does she give them? | Money | Fruit | Toys | Books
+s08-42 | 6 | hard | Which film star plays Eric, the man who wants to marry Ursula? | Sean Penn | Johnny Depp | Gary Oldman | Nicolas Cage
+s08-43 | 10 | hard | Which of Joey's sisters is going to have a baby? | Dina | Gina | Tina | Mary Angela
+s08-44 | 14 | hard | What does Chandler find in the secret closet? | A big mess | Old photos | A present for him | Nothing at all
+s08-45 | 17 | hard | Which film star plays Phoebe's very happy boyfriend? | Alec Baldwin | Jeff Goldblum | Hugh Grant | Michael Douglas
+s08-46 | 18 | hard | In which town is the party of Ross and Monica's parents? | Massapequa | Poughkeepsie | Scarsdale | Princeton
+s08-47 | 19 | hard | Which magazine talks to Joey about his work? | Soap Opera Digest | Time | People | TV Guide
+s08-48 | 22 | hard | How many days is Rachel's baby late when the friends start to bet? | 8 | 2 | 5 | 21
+s08-49 | 23 | hard | How long is Rachel in labor before her baby is born? | 21 hours | 3 hours | 10 hours | 47 hours
+s08-50 | 23 | hard | Who first chose the baby's name for a child of her own? | Monica | Phoebe | Carol | Janice

@@ -1,0 +1,52 @@
+# Season 7
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s07-01 | 3 | starter | What does Monica try to bake again and again for Phoebe? | Cookies | Bread | Pancakes | Muffins
+s07-02 | 4 | starter | Rachel hires a young man as her assistant. What is his name? | Tag | Mark | Steve | Danny
+s07-03 | 8 | starter | Which animals does Chandler not like? | Dogs | Cats | Birds | Horses
+s07-04 | 9 | starter | What does Ross buy for Phoebe because she never had one? | A bike | A doll | A kite | A piano
+s07-05 | 9 | starter | What does Monica hang on her door for the neighbors? | Candy | Flowers | Bells | Balloons
+s07-06 | 10 | starter | What does Ross dress up as for the holidays? | An armadillo | A penguin | A reindeer | A bear
+s07-07 | 11 | starter | What do Rachel and Chandler eat, although it is not theirs? | Cheesecake | Pizza | Ice cream | Chocolate
+s07-08 | 13 | starter | What does Rachel break in Joey's apartment? | His favorite chair | His TV | His window | His fridge
+s07-09 | 14 | starter | Rachel is sad about her birthday. How old is she? | 30 | 25 | 35 | 40
+s07-10 | 23 | starter | Whose wedding is it at the end of the season? | Monica and Chandler's | Ross and Rachel's | Phoebe and Joey's | Rachel and Tag's
+s07-11 | 23 | starter | Who runs away before the wedding? | Chandler | Monica | Joey | Ross
+s07-12 | 23 | starter | Which friend leads the wedding and marries the couple? | Joey | Ross | Phoebe | Rachel
+s07-13 | 2 | easy | What did Monica's parents buy with her wedding money? | A beach house | A boat | A new car | A trip to Paris
+s07-14 | 4 | easy | To which TV show does Joey return? | Days of Our Lives | Law & Order | Baywatch | ER
+s07-15 | 5 | easy | What can Chandler not do in photos? | Smile normally | Keep his eyes open | Stand still | Look at Monica
+s07-16 | 6 | easy | What do Joey and Ross do together and find very nice? | Take a nap | Bake a cake | Go fishing | Play chess
+s07-17 | 6 | easy | Who becomes Monica's maid of honor? | Rachel | Phoebe | Janice | Carol
+s07-18 | 8 | easy | What does Ross try to name before he can eat dinner? | All 50 states | All the planets | All the presidents | All the oceans
+s07-19 | 10 | easy | Which holiday does Ross want to teach Ben about? | Hanukkah | Easter | Halloween | Thanksgiving
+s07-20 | 12 | easy | Where are Joey and Ross stuck at night? | On the roof | In an elevator | In the cellar | In a taxi
+s07-21 | 16 | easy | What does Rachel teach Ben to do? | Play tricks | Ride a bike | Play guitar | Cook eggs
+s07-22 | 17 | easy | What does Monica fight for in a busy store? | A wedding dress | A coat | A handbag | A ring
+s07-23 | 18 | easy | What does Joey do with a prize that is not his? | He takes it home | He drops it | He sells it | He hides it in a tree
+s07-24 | 22 | easy | Chandler's father works in a show. In which city? | Las Vegas | Los Angeles | Miami | Chicago
+s07-25 | 23 | easy | What does Phoebe find in the bathroom on the wedding day? | A pregnancy test | The wedding ring | A love letter | Chandler's shoes
+s07-26 | 3 | medium | Where did the secret family cookie recipe come from? | A bag of chocolate chips | An old French book | A TV show | A famous chef
+s07-27 | 3 | medium | What does Rachel teach Joey to do? | Sail a boat | Drive a car | Ski | Swim
+s07-28 | 5 | medium | Whose photo is next to Monica's in the newspaper, in place of Chandler's? | Joey's | Ross's | Richard's | Gunther's
+s07-29 | 7 | medium | What does Ross want to see in the library? | The book he wrote | A dinosaur egg | A map of London | Ben's school book
+s07-30 | 10 | medium | What is Joey dressed as when he meets Ross in his animal costume? | Superman | Batman | A cowboy | A pirate
+s07-31 | 12 | medium | What keeps Phoebe awake all night? | A smoke alarm | A baby | A dog | Loud music
+s07-32 | 13 | medium | What does Monica get from her father because he feels sorry? | His Porsche | His boat | A gold watch | A new oven
+s07-33 | 13 | medium | What happened to Monica's boxes from when she was a child? | Water damaged them | A fire burned them | Ross sold them | The dog ate them
+s07-34 | 15 | medium | Joey's character on TV gets a new body part. Which one? | A brain | A heart | A hand | An eye
+s07-35 | 16 | medium | How does Joey get permission to marry people? | On the internet | At a church school | From a judge | From his uncle
+s07-36 | 19 | medium | Cassie comes to stay. How is she related to Monica? | She is her cousin | She is her sister | She is her aunt | She is her niece
+s07-37 | 22 | medium | The police stop a car because it goes too fast. Who is driving? | Rachel | Monica | Phoebe | Joey
+s07-38 | 22 | medium | What is the job of Chandler's father? | He sings on stage | He sells houses | He is a pilot | He is a dentist
+s07-39 | 1 | hard | Joey wants a part as a younger man. How old is the character? | 19 | 12 | 25 | 29
+s07-40 | 8 | hard | Which state does Ross forget? | Delaware | Ohio | Nevada | Iowa
+s07-41 | 8 | hard | What is the name of the dog that Phoebe hides? | Clunkers | Buster | Muffin | Rocky
+s07-42 | 10 | hard | Which costume does Chandler wear to help Ross? | Santa Claus | A snowman | A turkey | An elf
+s07-43 | 11 | hard | Which city do the stolen cheesecakes come from? | Chicago | Boston | Dallas | Seattle
+s07-44 | 14 | hard | What does Ross buy when he turns thirty? | A red sports car | A motorbike | A leather jacket | A sailboat
+s07-45 | 14 | hard | What does Phoebe learn about her age? | She is one year older | She is one year younger | She is the same age as Ben | She has two birthdays
+s07-46 | 15 | hard | Which film star plays an actress on Joey's TV show? | Susan Sarandon | Meryl Streep | Glenn Close | Goldie Hawn
+s07-47 | 20 | hard | Ross finds a suit from a film for the wedding. Which film? | Batman | Titanic | Superman | Star Wars
+s07-48 | 22 | hard | Which actress plays Chandler's father? | Kathleen Turner | Sigourney Weaver | Bette Midler | Cher
+s07-49 | 23 | hard | What is Joey wearing when he marries the couple? | A soldier's uniform | A priest's robe | A tuxedo | A doctor's coat
+s07-50 | 23 | hard | Joey works with an actor who spits when he talks. Who plays him? | Gary Oldman | Sean Penn | Alec Baldwin | Kevin Bacon

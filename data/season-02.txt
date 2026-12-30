@@ -1,0 +1,52 @@
+# Season 2
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s02-01 | 1 | starter | Who does Ross bring back with him from China? | Julie | Janice | Mindy | Carol
+s02-02 | 6 | starter | What do Joey and Chandler leave on a bus by mistake? | Baby Ben | A guitar | A pizza | Their keys
+s02-03 | 10 | starter | What job does Joey's character have on a TV show? | Doctor | Policeman | Pilot | Cook
+s02-04 | 12 | starter | Ross finds an old friend working in films. Who is it? | Marcel the monkey | Paolo | Barry | Mr. Heckles
+s02-05 | 14 | starter | The friends watch something from when Monica and Rachel were young. What is it? | An old home video | A TV show | A cartoon | A school play
+s02-06 | 14 | starter | Who does Rachel kiss after they watch the old video? | Ross | Joey | Chandler | Richard
+s02-07 | 15 | starter | What do Joey and Chandler watch from their big new chairs? | A huge TV | The street | A fish tank | The stars
+s02-08 | 15 | starter | Which friend starts to date Richard? | Monica | Rachel | Phoebe | Carol
+s02-09 | 16 | starter | Who moves out of Chandler's apartment? | Joey | Ross | Rachel | Monica
+s02-10 | 17 | starter | Who is Chandler's strange new roommate? | Eddie | Paolo | Barry | Gunther
+s02-11 | 17 | starter | Phoebe makes a video for her song about a cat. What is the song called? | Smelly Cat | Lazy Cat | Happy Cat | Lonely Cat
+s02-12 | 23 | starter | What illness does Phoebe get? | Chicken pox | A cold | A broken leg | A toothache
+s02-13 | 1 | easy | Who cuts Monica's hair much too short? | Phoebe | Rachel | Julie | Joey
+s02-14 | 3 | easy | Which neighbor leaves all his things to Monica and Rachel? | Mr. Heckles | Mr. Treeger | Paolo | Eddie
+s02-15 | 6 | easy | Which fruit makes Ross sick? | Kiwi | Banana | Apple | Orange
+s02-16 | 8 | easy | What does Ross make to help him choose between Rachel and Julie? | A list | A cake | A drawing | A phone call
+s02-17 | 8 | easy | What is Mockolate? | Fake chocolate | Fake coffee | Fake meat | Fake cheese
+s02-18 | 10 | easy | Rachel dates a man called Russ. Who does he look like? | Ross | Joey | Chandler | Barry
+s02-19 | 11 | easy | Who cooks the food for Carol and Susan's wedding? | Monica | Phoebe | Joey | Julie
+s02-20 | 14 | easy | What does Joey give Chandler to say thank you? | A bracelet | A watch | A hat | A sweater
+s02-21 | 15 | easy | What is Richard's job? | Eye doctor | Dentist | Animal doctor | Heart doctor
+s02-22 | 16 | easy | What does Rachel come home with after a day out with Phoebe? | A tattoo | A puppy | A guitar | Blue hair
+s02-23 | 20 | easy | Phoebe watches a very sad film to the end. Which animal is it about? | A dog | A horse | A cat | A rabbit
+s02-24 | 21 | easy | Phoebe meets her brother. What is his name? | Frank | Eddie | Russ | Duncan
+s02-25 | 22 | easy | The friends have two parties on one night. Whose birthday is it? | Rachel's | Monica's | Joey's | Ross's
+s02-26 | 4 | medium | Which country does Phoebe's husband Duncan come from? | Canada | England | Australia | Ireland
+s02-27 | 4 | medium | What does Duncan do for work? | He dances on ice | He drives a bus | He sells cars | He paints houses
+s02-28 | 7 | medium | How does Ross find out that Rachel likes him? | He hears a phone message | He reads a letter | Joey tells him | He sees a photo
+s02-29 | 7 | medium | Which pet do Ross and Julie plan to get together? | A cat | A dog | A rabbit | A fish
+s02-30 | 9 | medium | Phoebe has a photo of her "father". Who is the man really? | A model from a photo frame | A film star | An old neighbor | A famous singer
+s02-31 | 10 | medium | What is the name of Joey's character on "Days of Our Lives"? | Dr. Drake Ramoray | Dr. Richard Burke | Dr. Paul Horton | Dr. Alan Green
+s02-32 | 13 | medium | Which action film star do Monica and Rachel fight over? | Jean-Claude Van Damme | Bruce Lee | Jackie Chan | Sylvester Stallone
+s02-33 | 15 | medium | Where do Ross and Rachel spend the night on their first big date? | In a museum | On a boat | In a park | At an airport
+s02-34 | 16 | medium | What is the picture in Rachel's tattoo? | A heart | A star | A flower | A bird
+s02-35 | 18 | medium | How does Joey's TV doctor die? | He falls down an elevator shaft | He drowns in a lake | His car crashes | He eats bad fish
+s02-36 | 21 | medium | Monica takes a job where she must wear a costume. Where is it? | At a diner | At a circus | At a toy store | At a theater
+s02-37 | 24 | medium | Chandler makes a friend on the internet. Who is it really? | Janice | Julie | Susie | Phoebe
+s02-38 | 24 | medium | What color is Rachel's dress at Barry and Mindy's wedding? | Pink | Green | Yellow | Blue
+s02-39 | 2 | hard | What do Monica and Julie do together that makes Rachel angry? | They go shopping | They go to the gym | They cook dinner | They see a film
+s02-40 | 3 | hard | What does Mr. Heckles hit his ceiling with? | A broom | A shoe | A walking stick | An umbrella
+s02-41 | 5 | hard | Monica loses her job because she takes a gift. What is the gift? | Steaks | Wine | Knives | Flowers
+s02-42 | 6 | hard | Which two pictures help Joey and Chandler choose the right baby? | Ducks and clowns | Cars and boats | Bears and stars | Cats and dogs
+s02-43 | 10 | hard | What is the problem with Fun Bobby after he stops drinking? | He is boring | He is too loud | He is always angry | He is always late
+s02-44 | 12 | hard | What does Marcel help to sell in a TV ad? | Beer | Bananas | Shoes | Toothpaste
+s02-45 | 12 | hard | Where does Phoebe get a job singing for children? | In a library | In a school | In a hospital | In a park
+s02-46 | 13 | hard | Which actress plays Susie, a girl from Chandler's old school? | Julia Roberts | Meg Ryan | Sandra Bullock | Demi Moore
+s02-47 | 14 | hard | How much money does Joey pay back to Chandler? | $812 | $50 | $300 | $2,000
+s02-48 | 18 | hard | What is really in Eddie's fish tank? | A cracker shaped like a fish | A plastic shark | A real goldfish | A small turtle
+s02-49 | 21 | hard | What do the two bullies take from Chandler? | His hat | His shoes | His coffee | His bag
+s02-50 | 22 | hard | What does Monica make for Rachel's birthday in place of a cake? | Flan | Cookies | Apple pie | Ice cream

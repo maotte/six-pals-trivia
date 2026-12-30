@@ -1,0 +1,52 @@
+# Season 3
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s03-01 | 2 | starter | Who wants everybody to get dressed quickly for a museum party? | Ross | Joey | Phoebe | Chandler
+s03-02 | 2 | starter | Who puts on all of Chandler's clothes at the same time? | Joey | Ross | Gunther | Phoebe
+s03-03 | 3 | starter | What does Monica make a lot of after she and Richard break up? | Jam | Soup | Bread | Pizza
+s03-04 | 4 | starter | Which toy does little Ben love, to Ross's surprise? | A Barbie doll | A toy train | A teddy bear | A robot
+s03-05 | 9 | starter | What do the friends play outside on Thanksgiving? | American football | Basketball | Tennis | Golf
+s03-06 | 10 | starter | What does Ross sell to help a little girl? | Cookies | Flowers | Books | Balloons
+s03-07 | 10 | starter | Which job does Rachel stop doing? | Waitress | Teacher | Nurse | Driver
+s03-08 | 18 | starter | Who does the rich man Pete fall in love with? | Monica | Rachel | Phoebe | Janice
+s03-09 | 20 | starter | Which toy does Monica get from her aunt? | A dollhouse | A train set | A rocking horse | A kite
+s03-10 | 21 | starter | Which two birds do Joey and Chandler get? | A chick and a duck | Two parrots | An owl and a goose | Two pigeons
+s03-11 | 25 | starter | Where do the friends go for a short trip at the end of the season? | To the beach | To the mountains | To a farm | To Paris
+s03-12 | 25 | starter | What does Bonnie do to her hair in the beach house? | She shaves it off | She makes it blue | She makes it curly | She hides it in a hat
+s03-13 | 3 | easy | How does Joey hurt his arm? | Jumping on his bed | Playing football | Falling off a bike | Lifting a box
+s03-14 | 5 | easy | What does Joey build that is much too big? | A TV cabinet | A bed | A boat | A bookcase
+s03-15 | 7 | easy | What does Monica's new bed look like? | A race car | A boat | A rocket | A castle
+s03-16 | 8 | easy | Which girlfriend does Chandler break up with after Joey sees her kiss another man? | Janice | Ginger | Joanna | Susie
+s03-17 | 11 | easy | Which big store gives Rachel a new job? | Bloomingdale's | Macy's | Tiffany's | IKEA
+s03-18 | 12 | easy | Why is Ross jealous of Mark? | Mark works with Rachel | Mark has a nice car | Mark has Ross's job | Mark is Ben's teacher
+s03-19 | 14 | easy | Phoebe's old singing partner sells one of Phoebe's songs. Which one? | Smelly Cat | Happy Dog | New York Rain | Coffee Time
+s03-20 | 15 | easy | What happens to Ross and Rachel in the middle of the season? | They break up | They get married | They move to London | They buy a house
+s03-21 | 17 | easy | What stops working on the way to the ski trip? | Phoebe's taxi | The train | Ross's car | The ski lift
+s03-22 | 18 | easy | What does Chandler want to stop with help from a tape? | Smoking | Biting his nails | Talking in his sleep | Eating candy
+s03-23 | 18 | easy | Phoebe's brother wants to marry Alice. How did he meet her? | She was his teacher | She was his neighbor | She was his boss | She was his doctor
+s03-24 | 18 | easy | What did Pete make that made him rich? | Computer programs | Fast cars | Films | Sports shoes
+s03-25 | 19 | easy | What small thing does Ross want back from Rachel? | A T-shirt | A book | A cup | A key
+s03-26 | 2 | medium | What is Ross ready to drink to show his love for Rachel? | A glass of fat | Old milk | Hot sauce | Sea water
+s03-27 | 5 | medium | Which film star does Ross meet in the coffee house? | Isabella Rossellini | Winona Ryder | Uma Thurman | Michelle Pfeiffer
+s03-28 | 6 | medium | In a story from the past, what was the coffee house before? | A bar | A bank | A bookshop | A bakery
+s03-29 | 8 | medium | The friends make a very long stick to reach a neighbor. What do they use? | Chopsticks | Pencils | Spoons | Umbrellas
+s03-30 | 9 | medium | What sits on top of the Geller Cup? | A troll doll | A gold star | A toy turkey | A football
+s03-31 | 10 | medium | A girl sells cookies to win a trip. Where does she want to go? | Space camp | Disneyland | The White House | Hawaii
+s03-32 | 13 | medium | Which book does Joey put in the freezer because it is scary? | The Shining | Dracula | Frankenstein | Jaws
+s03-33 | 13 | medium | Which book does Joey read because Rachel loves it? | Little Women | Heidi | Black Beauty | Jane Eyre
+s03-34 | 21 | medium | What does Rachel hurt before a big work party? | Her rib | Her foot | Her hand | Her nose
+s03-35 | 22 | medium | What does Phoebe do for days without stopping? | Wait on the phone | Play the guitar | Clean her home | Watch TV
+s03-36 | 23 | medium | Phoebe dates two men. One is a teacher. What is the other man's job? | Firefighter | Baker | Pilot | Farmer
+s03-37 | 24 | medium | In which sport does Pete want to be the best in the world? | Ultimate fighting | Tennis | Car racing | Swimming
+s03-38 | 25 | medium | Who does Phoebe meet at the beach? | Her birth mother | Her father | Her grandmother | Her first teacher
+s03-39 | 3 | hard | Malcolm follows Phoebe because he thinks she is another person. Who? | Ursula | Rachel | Janice | Carol
+s03-40 | 4 | hard | Which toy does Ross give Ben, so that he will forget the Barbie? | G.I. Joe | Superman | A dinosaur | Batman
+s03-41 | 9 | hard | Joey and Chandler both like Margha. Which country is she from? | The Netherlands | Sweden | Germany | Denmark
+s03-42 | 11 | hard | What is the name of Rachel's boss at her new store job? | Joanna | Leslie | Kate | Bonnie
+s03-43 | 12 | hard | Julio writes a poem about women like Monica. What does he compare them to? | An empty vase | A cold winter | A broken clock | A closed door
+s03-44 | 14 | hard | What did Joey once throw into a fire by mistake? | A wooden leg | A guitar | A wallet | A birthday present
+s03-45 | 16 | hard | Who tells Rachel what Ross did on the night of their break? | Gunther | Joey | Chandler | Mark
+s03-46 | 18 | hard | How big is the tip that Pete leaves Monica? | $20,000 | $100 | $1,000 | $1 million
+s03-47 | 19 | hard | Joey likes an actress who is in a play with him. What is her name? | Kate | Lauren | Erin | Joanna
+s03-48 | 21 | hard | What does Ross miss so that he can take Rachel to the hospital? | A chance to be on TV | A flight to China | Ben's birthday | A football game
+s03-49 | 22 | hard | Which actor plays Tommy, the man who shouts at people? | Ben Stiller | Adam Sandler | Jim Carrey | Owen Wilson
+s03-50 | 24 | hard | Robin Williams sits on the coffee house couch with another famous comedian. Who? | Billy Crystal | Steve Martin | Eddie Murphy | Jim Carrey

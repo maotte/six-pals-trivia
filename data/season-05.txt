@@ -1,0 +1,52 @@
+# Season 5
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s05-01 | 1 | starter | Who flies to Greece alone? | Rachel | Ross | Monica | Phoebe
+s05-02 | 3 | starter | Who gives birth to three babies? | Phoebe | Rachel | Emily | Carol
+s05-03 | 5 | starter | Who is the first friend to learn that Monica and Chandler are together? | Joey | Ross | Rachel | Phoebe
+s05-04 | 8 | starter | What gets stuck on Joey's head? | A turkey | A bucket | A pumpkin | A helmet
+s05-05 | 9 | starter | Someone at work eats Ross's lunch, and he gets very angry. What was it? | A sandwich | A pizza | A salad | A burger
+s05-06 | 11 | starter | What does Ross wear on a date that makes him much too hot? | Leather pants | A fur hat | A ski suit | Rubber boots
+s05-07 | 14 | starter | Ross gets a new apartment. Where is it? | Across the street | Above the coffee house | In New Jersey | Next to the zoo
+s05-08 | 16 | starter | What does Ross try to carry up the stairs with Rachel and Chandler? | A couch | A piano | A bed | A fridge
+s05-09 | 16 | starter | Phoebe dates a man called Gary. What is his job? | Police officer | Cook | Teacher | Bus driver
+s05-10 | 21 | starter | What pet does Rachel buy? | A cat | A dog | A rabbit | A bird
+s05-11 | 21 | starter | What do the friends throw to each other for hours? | A ball | A hat | An egg | A pillow
+s05-12 | 23 | starter | Which city do the friends visit at the end of the season? | Las Vegas | Miami | Los Angeles | Chicago
+s05-13 | 3 | easy | Joey also has bad pain at the hospital. What causes it? | Kidney stones | A broken arm | A bee sting | A bad tooth
+s05-14 | 4 | easy | Which insect does Phoebe let sting her? | A bee | A mosquito | An ant | A wasp
+s05-15 | 6 | easy | What does Phoebe get from her mother that she does not want to like? | A fur coat | A gold ring | A leather bag | A steak
+s05-16 | 6 | easy | Monica and Rachel think they see a monster. Who is it really? | Their neighbor Danny | Mr. Treeger | Joey | Gunther
+s05-17 | 8 | easy | Monica once dropped a knife. Which part of Chandler did it hurt? | His toe | His finger | His ear | His nose
+s05-18 | 10 | easy | What does Phoebe ring when she collects money for poor people? | A bell | A bike horn | A phone | A doorbell
+s05-19 | 11 | easy | What does Phoebe teach Joey to play? | Guitar | Piano | Chess | Tennis
+s05-20 | 13 | easy | Rachel gives Joey something for an acting job, and his friends laugh. What is it? | A bag | A hat | A pink scarf | High shoes
+s05-21 | 17 | easy | Which fashion company gives Rachel a new job? | Ralph Lauren | Gucci | Calvin Klein | Chanel
+s05-22 | 18 | easy | What does Rachel start to do, so she can be with her boss at breaks? | Smoke | Run | Drink tea | Play cards
+s05-23 | 22 | easy | What does Joey work as in Las Vegas? | A gladiator | A magician | A cook | A singer
+s05-24 | 24 | easy | What does Ross draw on Rachel's face? | A mustache | A heart | Cat ears | Glasses
+s05-25 | 24 | easy | Who comes out of the wedding chapel as husband and wife? | Ross and Rachel | Monica and Chandler | Phoebe and Joey | Phoebe and Gary
+s05-26 | 2 | medium | Chandler kisses Monica in front of the others. How does he hide the truth? | He kisses Rachel and Phoebe too | He says he is sick | He says it is a bet | He runs away
+s05-27 | 4 | medium | Emily will come to New York if Ross does one thing. What is it? | Stop seeing Rachel | Sell his car | Learn to cook | Leave his job
+s05-28 | 7 | medium | Phoebe's boyfriend Larry closes dirty restaurants. What is his job? | Health inspector | Police officer | Cook | Judge
+s05-29 | 9 | medium | What makes the middle of Ross's sandwich special? | Extra bread with gravy | Two kinds of cheese | A fried egg | Spicy sauce
+s05-30 | 10 | medium | What does Joey try to write while Ross helps him? | A film script | A love letter | A cookbook | A song
+s05-31 | 12 | medium | What does Chandler do at work that Monica finds strange? | He uses a fake laugh | He sleeps | He wears a wig | He sings
+s05-32 | 15 | medium | What does Joey's girlfriend Katie do that hurts him? | She hits him for fun | She steps on his feet | She pulls his hair | She bites him
+s05-33 | 16 | medium | What does Phoebe find in the coffee house and start to use? | A police badge | A gold watch | A camera | A map
+s05-34 | 18 | medium | What does Phoebe look after at Rachel's birthday party? | Cups and ice | Music and lights | Cake and candles | Hats and balloons
+s05-35 | 19 | medium | What is the job of the woman that Ross tries to flirt with? | She delivers pizza | She sells flowers | She drives a taxi | She is a nurse
+s05-36 | 20 | medium | Joey hears a loud bang. What does he really want to save? | His sandwich | His phone | His jacket | His hat
+s05-37 | 22 | medium | What does Joey drive to Las Vegas? | Phoebe's taxi | A bus | A Porsche | Ross's car
+s05-38 | 24 | medium | Joey meets a man in Las Vegas who has the same body part. Which one? | The same hands | The same nose | The same ears | The same feet
+s05-39 | 1 | hard | Which funny false name does Phoebe like to use? | Regina Phalange | Lady Lemon | Lola Lasagna | Betty Guitar
+s05-40 | 3 | hard | Phoebe's doctor keeps talking about a TV character. Which one? | Fonzie | Mr. Bean | Batman | Homer Simpson
+s05-41 | 3 | hard | What is the name of the baby boy that Phoebe has? | Frank Jr. Jr. | Joey | Leslie | Ben
+s05-42 | 5 | hard | Rachel is afraid the group will forget her, like they forgot Kip. Who was Kip? | Chandler's old roommate | Ross's cousin | Joey's brother | A waiter
+s05-43 | 8 | hard | Monica dances with a turkey on her head. What does the turkey wear? | A hat and sunglasses | A wig and lipstick | A scarf and gloves | A crown and a tie
+s05-44 | 13 | hard | Who does Phoebe meet because of her grandmother's funeral? | Her father | Her aunt | Her cousin | Her old teacher
+s05-45 | 14 | hard | Which gift does Ross send to a man, so that he can get his apartment? | Mini muffins | Flowers | Wine | A fruit pie
+s05-46 | 17 | hard | Rachel kisses a man by mistake. Where does it happen? | At a job interview | On a train | At a party | In an elevator
+s05-47 | 18 | hard | Joey and little Ben both want to be in the same TV ad. What is it for? | Soup | Toys | Cereal | Shoes
+s05-48 | 19 | hard | Joey's part is cut from a TV crime show. Which show? | Law & Order | Columbo | Miami Vice | NYPD Blue
+s05-49 | 20 | hard | Rachel deletes a phone message for Ross. Who left it? | Emily | Carol | Julie | His boss
+s05-50 | 21 | hard | How much does Rachel pay for her pet? | $1,000 | $50 | $200 | $5,000

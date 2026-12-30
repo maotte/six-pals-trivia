@@ -1,0 +1,52 @@
+# Season 1
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s01-01 | 1 | starter | What does Rachel wear when she first walks into the coffee house? | A wedding dress | A raincoat | Pajamas | A red coat
+s01-02 | 1 | starter | What is the name of the coffee house where the friends meet? | Central Perk | Coffee Corner | City Beans | The Daily Cup
+s01-03 | 1 | starter | What job does Rachel get at the coffee house? | Waitress | Singer | Cook | Manager
+s01-04 | 1 | starter | What is Monica's job? | Chef | Teacher | Nurse | Singer
+s01-05 | 1 | starter | Who is Monica's brother? | Ross | Joey | Chandler | Barry
+s01-06 | 1 | starter | What does Ross know a lot about because of his job? | Dinosaurs | Stars | Plants | Fish
+s01-07 | 1 | starter | What is Joey's job? | Actor | Waiter | Teacher | Doctor
+s01-08 | 1 | starter | Who does Rachel move in with? | Monica | Phoebe | Joey | Ross
+s01-09 | 1 | starter | Who is Joey's roommate? | Chandler | Ross | Paolo | Barry
+s01-10 | 2 | starter | Which instrument does Phoebe play? | Guitar | Piano | Drums | Violin
+s01-11 | 10 | starter | What kind of animal is Marcel? | A monkey | A dog | A parrot | A cat
+s01-12 | 23 | starter | What is the name of Ross's baby son? | Ben | Tom | Jack | Sam
+s01-13 | 1 | easy | Who was Rachel going to marry? | Barry | Paolo | Paul | Alan
+s01-14 | 1 | easy | What does Barry fix in his job? | Teeth | Cars | Shoes | Computers
+s01-15 | 2 | easy | Who does Carol live with after she leaves Ross? | Susan | Mindy | Janice | Angela
+s01-16 | 3 | easy | What does Phoebe find in a can of soda? | A thumb | A ring | A key | A spider
+s01-17 | 5 | easy | Ross helps Rachel do something for the first time. What is it? | Wash her clothes | Ride a bike | Drive a car | Bake bread
+s01-18 | 7 | easy | What happens in New York while Chandler is stuck at the bank? | The power goes out | It starts to snow | The river floods | The buses stop
+s01-19 | 7 | easy | Which country does Paolo come from? | Italy | Spain | France | Greece
+s01-20 | 9 | easy | Which big balloon gets loose on Thanksgiving? | Underdog | Snoopy | Garfield | Mickey Mouse
+s01-21 | 10 | easy | Who does Marcel live with? | Ross | Joey | Chandler | Phoebe
+s01-22 | 12 | easy | What food does Monica make twelve of? | Lasagnas | Pizzas | Apple pies | Turkeys
+s01-23 | 16 | easy | What is the name of Phoebe's twin sister? | Ursula | Angela | Mindy | Estelle
+s01-24 | 21 | easy | What does the "fake Monica" use without asking? | Monica's credit card | Monica's car | Monica's kitchen | Monica's phone
+s01-25 | 24 | easy | Which country does Ross fly to at the end of season 1? | China | Japan | Egypt | Brazil
+s01-26 | 4 | medium | What hits Ross in the face at a sports game? | A hockey puck | A baseball | A football | A tennis ball
+s01-27 | 5 | medium | What happens to Rachel's white clothes when she washes them? | They turn pink | They get very small | They turn blue | They get holes
+s01-28 | 8 | medium | What does Ross fall into at his grandmother's funeral? | An open grave | A pond | A flower bed | A swimming pool
+s01-29 | 9 | medium | What do the friends eat for Thanksgiving after their dinner burns? | Grilled cheese sandwiches | Pizza | Chinese food | Hamburgers
+s01-30 | 10 | medium | David is a scientist. Which city does he leave New York for? | Minsk | Moscow | Prague | Warsaw
+s01-31 | 11 | medium | What is the job of Chandler's mother? | Writer | Judge | Nurse | Dancer
+s01-32 | 17 | medium | Marcel swallows some game pieces. From which game? | Scrabble | Monopoly | Chess | Poker
+s01-33 | 18 | medium | Which game do the women learn so they can beat the men? | Poker | Chess | Darts | Bowling
+s01-34 | 19 | medium | Who is looking after Marcel when he gets lost? | Rachel | Monica | Phoebe | Joey
+s01-35 | 20 | medium | Who is Barry planning to marry after Rachel? | Mindy | Carol | Angela | Janice
+s01-36 | 21 | medium | Marcel needs a new home. Where does he go? | San Diego Zoo | The Bronx Zoo | A circus | A pet shop
+s01-37 | 21 | medium | Joey picks a new stage name, but it belonged to a famous leader. Which name? | Joseph Stalin | Winston Churchill | Abraham Lincoln | Julius Caesar
+s01-38 | 24 | medium | What does Ross give Rachel for her birthday? | An old-style pin | A gold watch | A silk scarf | A pair of earrings
+s01-39 | 1 | hard | Monica goes on a date in the first episode. What is the man's name? | Paul | Alan | Steve | Bob
+s01-40 | 2 | hard | What are the first names of Ross and Monica's parents? | Jack and Judy | John and Julia | Jim and Joan | Jeff and Jane
+s01-41 | 3 | hard | How much money does the soda company give Phoebe? | $7,000 | $1,000 | $500 | $20,000
+s01-42 | 4 | hard | Which man from politics do the women watch through a window? | George Stephanopoulos | Bill Clinton | Al Gore | John Kerry
+s01-43 | 6 | hard | Joey gets a film job as a body double. For which actor? | Al Pacino | Robert De Niro | Tom Cruise | Harrison Ford
+s01-44 | 7 | hard | Which model is stuck at the bank with Chandler? | Jill Goodacre | Cindy Crawford | Naomi Campbell | Claudia Schiffer
+s01-45 | 9 | hard | Where does Rachel want to go skiing? | Vail | Aspen | Lake Tahoe | Park City
+s01-46 | 13 | hard | Phoebe dates Roger. What is his job? | Psychiatrist | Dentist | Lawyer | Pilot
+s01-47 | 17 | hard | What is Rachel doing when she hurts her ankle? | Taking down Christmas lights | Dancing in the kitchen | Running for a bus | Washing the windows
+s01-48 | 21 | hard | What kind of class does Monica take with the "fake Monica"? | Tap dance | Painting | Cooking | Karate
+s01-49 | 23 | hard | Where does the name for Ross's son come from? | A name on a uniform | A name in a book | A street sign | A film star
+s01-50 | 24 | hard | Joey dates Melanie. What does her company sell? | Fruit baskets | Flowers | Birthday cakes | Candles

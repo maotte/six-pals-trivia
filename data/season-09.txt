@@ -1,0 +1,52 @@
+# Season 9
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s09-01 | 1 | starter | Rachel thinks a friend asked her to marry him. Which friend? | Joey | Chandler | Ross | Gunther
+s09-02 | 2 | starter | Rachel wakes baby Emma. What does Emma do for hours? | She cries | She laughs | She eats | She plays
+s09-03 | 3 | starter | Phoebe meets a new boyfriend. What is his name? | Mike | Mark | Pete | Gary
+s09-04 | 6 | starter | Ross and Rachel hire a man called Sandy. What is his job? | Nanny | Cook | Driver | Teacher
+s09-05 | 7 | starter | What makes baby Emma laugh for the first time? | A song from Ross | A joke from Joey | A funny hat | A cat
+s09-06 | 12 | starter | Which animals does Phoebe look after in a box? | Baby rats | Kittens | Birds | Rabbits
+s09-07 | 13 | starter | Which instrument does Mike play? | Piano | Guitar | Drums | Violin
+s09-08 | 17 | starter | Joey has a soft toy called Hugsy. What animal is it? | A penguin | A bear | A rabbit | A lion
+s09-09 | 18 | starter | What do the friends buy to try to win a lot of money? | Lottery tickets | Old paintings | A race horse | Gold coins
+s09-10 | 20 | starter | Who has a party for TV stars and tries to keep it from his friends? | Joey | Ross | Chandler | Mike
+s09-11 | 22 | starter | How do Monica and Chandler decide to become parents? | They will adopt a child | They will buy a dog | They will take Emma | They will wait ten years
+s09-12 | 23 | starter | Where do the friends go at the end of the season? | Barbados | Hawaii | Greece | London
+s09-13 | 2 | easy | To which city does Chandler have to go for work? | Tulsa | Dallas | Denver | Memphis
+s09-14 | 4 | easy | What does Monica think Chandler loves to watch on TV? | Sharks | Tennis | Cartoons | Cooking shows
+s09-15 | 8 | easy | Amy comes for Thanksgiving. Who is she? | Rachel's sister | Joey's sister | Mike's sister | Ross's cousin
+s09-16 | 8 | easy | What gets broken at Monica's Thanksgiving dinner? | Her best plates | The window | The oven | The table
+s09-17 | 10 | easy | On which holiday does Chandler have to work far from home? | Christmas | Easter | Halloween | Valentine's Day
+s09-18 | 13 | easy | Ross and Rachel stop living together. Who does Rachel move in with? | Joey | Phoebe | Monica | Her mother
+s09-19 | 13 | easy | What does Monica do in front of people at Mike's bar? | She sings | She cooks | She tells jokes | She juggles
+s09-20 | 15 | easy | Many years ago, someone stole Ross's comic book. Who was it? | Phoebe | Joey | Monica | Carol
+s09-21 | 20 | easy | Joey dates Charlie, but she has more in common with Ross. What is her job? | She studies dinosaurs | She is an actress | She is a chef | She sells clothes
+s09-22 | 21 | easy | Which old girlfriend does Chandler meet at the clinic? | Janice | Kathy | Joanna | Susie
+s09-23 | 23 | easy | What happens to Monica's hair in the warm, wet air? | It gets very big | It turns green | It falls out | It goes flat
+s09-24 | 24 | easy | Which game do Monica and Mike play and take very seriously? | Table tennis | Chess | Darts | Golf
+s09-25 | 24 | easy | Two men want Phoebe. Who does she choose? | Mike | David | Gary | Parker
+s09-26 | 2 | medium | Ross wants to hit Joey but misses. What does he hit? | A pole | A window | Gunther | The couch
+s09-27 | 3 | medium | How does Joey find a date for Phoebe? | He shouts a name in the coffee house | He puts an ad in the paper | He asks his sister | He looks on the internet
+s09-28 | 4 | medium | Ross makes up a story about an old boyfriend of Phoebe. What is the boyfriend's name? | Vikram | Victor | Sergei | Ivan
+s09-29 | 5 | medium | Who eats everyone's food at Phoebe's birthday dinner? | Joey | Chandler | Ross | Mike
+s09-30 | 8 | medium | Joey forgets to go to an event with the other TV actors. What is it? | A parade | A dinner | A tennis game | A wedding
+s09-31 | 9 | medium | Who does Rachel give her phone number to? | A man in a bar | A taxi driver | A doctor | A neighbor
+s09-32 | 11 | medium | Who does Rachel's job while she is at home with Emma? | Gavin | Tag | Mark | Joshua
+s09-33 | 14 | medium | Why do Joey and Phoebe find terrible dates for Ross and Rachel? | So they will get back together | Because of a bet | Because they are angry | To make a funny film
+s09-34 | 15 | medium | Chandler starts again at the bottom in a new kind of work. Which kind? | Advertising | Teaching | Banking | Cooking
+s09-35 | 16 | medium | Why does Phoebe leave Mike for a time? | He never wants to marry again | He moves to London | He does not like her songs | He forgets her birthday
+s09-36 | 17 | medium | What false news does Chandler put on the internet about Ross? | That he is dead | That he is rich | That he is a spy | That he is a film star
+s09-37 | 18 | medium | Who drops a bowl of lottery tickets from the balcony? | Phoebe | Monica | Joey | Ross
+s09-38 | 19 | medium | What do Ross and Chandler take too much of on their trip? | Free things from the hotel | Photos of trees | Hot baths | Skiing lessons
+s09-39 | 3 | hard | Which doctor does Ross still visit, although he is a grown man? | His childhood doctor | An animal doctor | His mother | Richard
+s09-40 | 6 | hard | Which instrument does Sandy play for baby Emma? | A recorder | A harp | A violin | A drum
+s09-41 | 6 | hard | Which actor plays Sandy? | Freddie Prinze Jr. | Paul Rudd | Ashton Kutcher | Matthew Lillard
+s09-42 | 7 | hard | Phoebe eats no meat. What does she try to eat, to please Mike's parents? | Veal | Chicken | Bacon | Lobster
+s09-43 | 10 | hard | Which woman stays at work with Chandler on the holiday? | Wendy | Molly | Charlie | Amy
+s09-44 | 11 | hard | Phoebe gets a tiny part on Joey's TV show. What does she play first? | A nurse | A queen | A cook | A singer
+s09-45 | 15 | hard | Which film star plays Leonard Hayes, an actor who meets Joey? | Jeff Goldblum | Al Pacino | Richard Gere | Kevin Spacey
+s09-46 | 18 | hard | Rachel says Emma said her first word. What was it? | Gleba | Mama | Ball | Duck
+s09-47 | 21 | hard | Phoebe gives a false Swedish name at work. Which name? | Ikea | Volvo | Abba | Inga
+s09-48 | 22 | hard | Which TV star plays Zack, a man that Chandler brings home for dinner? | John Stamos | Rob Lowe | Matt LeBlanc | Charlie Sheen
+s09-49 | 23 | hard | What does Chandler's use of Ross's computer cause? | His speech is lost | His plane ticket is lost | His photos go online | The hotel lights go out
+s09-50 | 24 | hard | Who wins the last point in the long game of table tennis? | Chandler | Monica | Mike | Phoebe

@@ -1,0 +1,52 @@
+# Season 6
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s06-01 | 1 | starter | Ross and Rachel wake up and learn they are married. In which city are they? | Las Vegas | London | Boston | Paris
+s06-02 | 2 | starter | Who moves in with Monica? | Chandler | Joey | Phoebe | Ross
+s06-03 | 4 | starter | Ross teaches a class with a funny voice. Which accent does he use? | British | French | Italian | Russian
+s06-04 | 7 | starter | What does Phoebe do in the park in a very funny way? | She runs | She sings | She swims | She rides a horse
+s06-05 | 7 | starter | Who is Joey's new roommate? | Janine | Janice | Jill | Elizabeth
+s06-06 | 8 | starter | What does Ross make much too white? | His teeth | His hair | His shirt | His kitchen
+s06-07 | 9 | starter | What does Rachel make for Thanksgiving, but get wrong? | A dessert | A salad | A soup | A turkey
+s06-08 | 12 | starter | Joey takes a job as a waiter. Where? | At the coffee house | At a pizza shop | At a hotel | On a boat
+s06-09 | 13 | starter | Rachel's sister Jill comes to visit. Who does Jill go on a date with? | Ross | Joey | Chandler | Gunther
+s06-10 | 18 | starter | Ross dates a young woman called Elizabeth. How does he know her? | She is his student | She is his boss | She is his neighbor | She is his doctor
+s06-11 | 18 | starter | Why do Rachel and Phoebe have to leave their home? | There is a fire | There is a flood | There are mice | It is too cold
+s06-12 | 25 | starter | Which two friends decide to get married at the end of the season? | Monica and Chandler | Ross and Rachel | Phoebe and Joey | Rachel and Joey
+s06-13 | 2 | easy | What does Ross not tell Rachel? | They are still married | He lost his job | He is moving away | He sold her cat
+s06-14 | 3 | easy | Monica and Chandler fight about a room. Whose room was it? | Rachel's | Joey's | Phoebe's | Ross's
+s06-15 | 5 | easy | Joey pretends to own an expensive car. Which car? | A Porsche | A Ferrari | A Jaguar | A Rolls-Royce
+s06-16 | 9 | easy | Which wrong food does Rachel put in her dessert? | Beef | Fish | Cheese | Onion soup
+s06-17 | 10 | easy | What do Monica and Ross do to get on TV at New Year? | An old dance | A magic trick | A song | A cooking show
+s06-18 | 11 | easy | Phoebe hates copies of old furniture. What does Rachel buy and lie about? | A table | A bed | A mirror | A lamp
+s06-19 | 14 | easy | What do the friends find out that Chandler never does? | Cry | Dance | Sleep | Cook
+s06-20 | 17 | easy | What does the Japanese word "unagi" really mean? | Eel | Rice | Tea | Crab
+s06-21 | 17 | easy | What does Chandler give Monica, but someone else made it? | A sock bunny | A cake | A wool hat | A song
+s06-22 | 19 | easy | What breaks in Joey's kitchen, so he asks his friends for money? | His fridge | His oven | His sink | His toaster
+s06-23 | 20 | easy | Joey gets a part in a TV show with C.H.E.E.S.E. What is C.H.E.E.S.E.? | A robot | A mouse | A dog | A pizza cook
+s06-24 | 23 | easy | What does Chandler shop for with Phoebe? | A ring | A car | A suit | A house
+s06-25 | 24 | easy | What does Joey buy by accident? | A boat | A horse | A painting | A motorbike
+s06-26 | 4 | medium | Joey is ill, but he cannot pay a doctor. What is wrong? | He has a hernia | He has a broken leg | He has a bad tooth | He has the flu
+s06-27 | 5 | medium | What does Chandler swallow while he looks after the triplets? | A small toy gun | A coin | A button | A toy car
+s06-28 | 6 | medium | Chandler makes up a game so that Joey can win money. What is it called? | Cups | Plates | Spoons | Hats
+s06-29 | 7 | medium | What is the job of Joey's new roommate? | Dancer | Teacher | Lawyer | Singer
+s06-30 | 8 | medium | Which light makes Ross's teeth look very strange? | Black light | Candlelight | Sunlight | Red light
+s06-31 | 11 | medium | From which store does Rachel buy things for Phoebe's apartment? | Pottery Barn | IKEA | Bloomingdale's | Macy's
+s06-32 | 15 | medium | In the "what if" story, where does Phoebe work? | In finance | In a school | In a zoo | In a hospital
+s06-33 | 15 | medium | In the "what if" story, what does Chandler want to be? | A writer | A singer | A cook | A doctor
+s06-34 | 17 | medium | What does Joey need to find so he can join a medical study? | A twin | A wife | A dog | A tall man
+s06-35 | 21 | medium | Which film star plays Elizabeth's father? | Bruce Willis | Mel Gibson | Harrison Ford | Tom Hanks
+s06-36 | 22 | medium | Where does Ross hide from Elizabeth's father? | Under a bed | In a tree | In a car | Behind a curtain
+s06-37 | 24 | medium | Chandler wants to propose at a restaurant. Who arrives and ruins the plan? | Richard | Janice | Ross | Pete
+s06-38 | 25 | medium | What fills the room when Monica and Chandler get engaged? | Candles | Balloons | Snow | Roses
+s06-39 | 7 | hard | Which model plays Joey's new roommate? | Elle Macpherson | Heidi Klum | Kate Moss | Cindy Crawford
+s06-40 | 9 | hard | Phoebe has a dream about a sea explorer. Who is he? | Jacques Cousteau | Christopher Columbus | James Cook | Captain Nemo
+s06-41 | 10 | hard | On which TV show do the friends dance? | New Year's Rockin' Eve | Saturday Night Live | Soul Train | The Tonight Show
+s06-42 | 13 | hard | Why does Rachel's sister Jill come to New York? | Her father stopped her money | She has a new job | She wants to study | She is getting married
+s06-43 | 13 | hard | Which actress plays Rachel's sister Jill? | Reese Witherspoon | Drew Barrymore | Cameron Diaz | Kate Hudson
+s06-44 | 14 | hard | Who uses Phoebe's name for film work? | Ursula | Janine | Jill | Alice
+s06-45 | 16 | hard | In the "what if" story, what health problem does Phoebe have? | A heart attack | A broken leg | A bad back | Lost memory
+s06-46 | 18 | hard | What started the fire in Phoebe and Rachel's home? | Rachel's hair straightener | A candle | The oven | A cigarette
+s06-47 | 20 | hard | What is the name of the detective that Joey plays in his robot show? | Mac | Rex | Sam | Duke
+s06-48 | 21 | hard | What is the name of the man who controls C.H.E.E.S.E.? | Wayne | Gavin | Stan | Kyle
+s06-49 | 22 | hard | Monica books a place for a wedding before she is engaged. Where? | At a museum | On a boat | At a zoo | On a beach
+s06-50 | 25 | hard | Which song do Monica and Chandler dance to after they get engaged? | Wonderful Tonight | My Way | Yesterday | Imagine

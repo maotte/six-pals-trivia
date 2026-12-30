@@ -1,0 +1,52 @@
+# Season 10
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s10-01 | 3 | starter | Ross wants a nice tan. What goes wrong? | He gets much too dark | He turns blue | Nothing changes | His hair falls out
+s10-02 | 4 | starter | Whose first birthday do the friends have a party for? | Emma's | Ben's | Jack's | Leslie's
+s10-03 | 8 | starter | Which dinner are the friends very late for? | Thanksgiving dinner | A wedding dinner | A birthday dinner | New Year's dinner
+s10-04 | 10 | starter | What are Monica and Chandler going to buy? | A house | A restaurant | A boat | A farm
+s10-05 | 12 | starter | Who does Phoebe marry? | Mike | David | Joey | Gary
+s10-06 | 12 | starter | What falls from the sky at Phoebe's wedding? | Snow | Rain | Leaves | Balloons
+s10-07 | 13 | starter | Which language does Joey try to speak? | French | Spanish | Dutch | German
+s10-08 | 14 | starter | Rachel gets a new job in another country. In which city? | Paris | London | Rome | Madrid
+s10-09 | 18 | starter | How many babies do Monica and Chandler get? | Two | One | Three | Four
+s10-10 | 18 | starter | Who does Rachel choose to be with at the end? | Ross | Joey | Mark | Gavin
+s10-11 | 18 | starter | What do the six friends leave behind in Monica's apartment? | Their keys | Their shoes | Their photos | Their coats
+s10-12 | 18 | starter | What do the friends do together after they leave the empty apartment? | Get a coffee | See a film | Go to the beach | Eat a pizza
+s10-13 | 1 | easy | What does Monica have in her hair after the trip? | Braids with shells | Blue paint | Big flowers | A gold crown
+s10-14 | 6 | easy | What does Joey wear in a TV ad for men in Japan? | Lipstick | A wig | A dress | High shoes
+s10-15 | 6 | easy | What does Phoebe make for Monica and Rachel that they find ugly? | A piece of art | A sweater | A cake | A chair
+s10-16 | 7 | easy | What is Rachel afraid of? | Swings | Dogs | Elevators | Boats
+s10-17 | 7 | easy | What is Ross afraid of? | Spiders | Birds | Mice | The dark
+s10-18 | 8 | easy | What kind of contest do Rachel and Phoebe take Emma to? | A beauty contest | A singing contest | A running race | A drawing contest
+s10-19 | 12 | easy | Who walks with Phoebe at her wedding, in place of her father? | Joey | Ross | Chandler | Gunther
+s10-20 | 13 | easy | Rachel visits her father in the hospital. What happened to him? | He had a heart attack | He broke his leg | He fell off a boat | He had a car crash
+s10-21 | 14 | easy | Phoebe can choose any new name. How does it start? | Princess | Queen | Doctor | Captain
+s10-22 | 15 | easy | Which old girlfriend of Chandler almost becomes his new neighbor? | Janice | Kathy | Joanna | Aurora
+s10-23 | 18 | easy | What present does Joey buy for Monica and Chandler's new house? | A chick and a duck | A big TV | A dog | A fish tank
+s10-24 | 18 | easy | What must be broken to save the two little birds? | The table football game | The big chair | The fridge | The piano
+s10-25 | 18 | easy | What are the names of Monica and Chandler's babies? | Jack and Erica | Ross and Rachel | Jack and Judy | Joey and Phoebe
+s10-26 | 2 | medium | Chandler tells a boy a big secret by mistake. What is it? | The boy is adopted | The boy is moving | The boy has a twin | The boy is ill
+s10-27 | 4 | medium | What shape did Rachel want for Emma's birthday cake? | A bunny | A star | A duck | A train
+s10-28 | 5 | medium | What does Rachel's sister Amy do to Emma? | She has her ears pierced | She cuts her hair | She paints her nails | She loses her shoes
+s10-29 | 5 | medium | Who writes a letter to help Monica and Chandler adopt? | Joey | Ross | Phoebe | Janice
+s10-30 | 8 | medium | What do the late friends push through Monica's door? | Their heads | A gift | Their feet | A pie
+s10-31 | 9 | medium | In which state do Monica and Chandler meet Erica? | Ohio | Texas | Oregon | Florida
+s10-32 | 9 | medium | Ross takes the wrong bag from a shop. What does he wear on his date? | A woman's sweater | A clown costume | A child's hat | Pajamas
+s10-33 | 11 | medium | On which quiz show does Joey play? | Pyramid | Jeopardy! | Wheel of Fortune | Family Feud
+s10-34 | 12 | medium | Who stands beside Mike at the wedding, so Ross and Chandler miss out? | Mike's dog | Mike's father | Gunther | Frank
+s10-35 | 14 | medium | Who helps Joey feel better about Monica and Chandler's move? | A little girl | A priest | A taxi driver | An old man
+s10-36 | 15 | medium | What was the job of Estelle, who dies? | Joey's agent | Rachel's boss | Phoebe's teacher | Ross's nanny
+s10-37 | 16 | medium | Rachel says goodbye to each friend at her party. Who does she leave out? | Ross | Joey | Phoebe | Monica
+s10-38 | 17 | medium | Ross and Phoebe race to find Rachel. What is their mistake? | They go to the wrong airport | They take the wrong car | They go on the wrong day | They forget the address
+s10-39 | 1 | hard | What is the name of the other woman that Mike was dating? | Precious | Charity | Wendy | Amanda
+s10-40 | 3 | hard | Which actress plays Amanda, who visits from England? | Jennifer Coolidge | Emma Thompson | Christina Applegate | Anna Faris
+s10-41 | 4 | hard | Ross and Rachel make a video for Emma. How old will she be when she sees it? | 18 | 10 | 16 | 21
+s10-42 | 6 | hard | What is the name of Phoebe's strange piece of art? | Gladys | Doris | Mildred | Glenda
+s10-43 | 6 | hard | Which actor plays Charlie's old boyfriend, who tests Ross? | Greg Kinnear | Jeff Goldblum | Ben Stiller | Paul Rudd
+s10-44 | 9 | hard | Erica thinks Chandler is a doctor. What does she think Monica is? | A church minister | A lawyer | A teacher | A nurse
+s10-45 | 11 | hard | Which actor plays the man who comes to dance at Phoebe's party? | Danny DeVito | Joe Pesci | Billy Crystal | Robin Williams
+s10-46 | 12 | hard | What is the name of Mike's dog? | Chappy | Buddy | Scruffy | Lucky
+s10-47 | 14 | hard | Which fashion company offers Rachel a job in another country? | Louis Vuitton | Gucci | Chanel | Dior
+s10-48 | 14 | hard | Which young actress plays the girl in Monica and Chandler's new house? | Dakota Fanning | Emma Watson | Lindsay Lohan | Miley Cyrus
+s10-49 | 17 | hard | Phoebe says a plane has a problem with a strange part. What does she call it? | The phalange | The banana | The doodad | The flapper
+s10-50 | 18 | hard | Who finally breaks the game table to free the birds? | Monica | Joey | Chandler | Ross

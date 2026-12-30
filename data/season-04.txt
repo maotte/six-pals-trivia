@@ -1,0 +1,52 @@
+# Season 4
+# id | episode | level | question | right answer | wrong | wrong | wrong
+s04-01 | 1 | starter | Which sea animal stings Monica at the beach? | A jellyfish | A crab | A shark | A starfish
+s04-02 | 2 | starter | Phoebe finds a cat. Who does she think the cat is? | Her mother | Her sister | Her teacher | Mr. Heckles
+s04-03 | 5 | starter | Chandler falls in love with Joey's girlfriend. What is her name? | Kathy | Janice | Emily | Bonnie
+s04-04 | 7 | starter | Which instrument does Ross start to play again? | Keyboard | Drums | Trumpet | Violin
+s04-05 | 8 | starter | Where does Chandler spend Thanksgiving, so that Joey will forgive him? | In a box | On the roof | In the bath | Under the bed
+s04-06 | 11 | starter | Phoebe agrees to have a baby for someone. For who? | Her brother | Monica | Ross | Rachel
+s04-07 | 12 | starter | What do Monica and Rachel lose in a quiz game? | Their apartment | Their jobs | Their car | Their TV
+s04-08 | 12 | starter | Joey and Chandler's little chick grows up. What does it become? | A rooster | A duck | A goose | A turkey
+s04-09 | 14 | starter | Ross falls in love with a woman from England. What is her name? | Emily | Mary | Kathy | Joanna
+s04-10 | 17 | starter | How many babies is Phoebe going to have? | Three | One | Two | Four
+s04-11 | 23 | starter | In which city is Ross's wedding? | London | Paris | Rome | New York
+s04-12 | 24 | starter | At his wedding, Ross says the wrong name. Which name does he say? | Rachel | Monica | Carol | Julie
+s04-13 | 2 | easy | What does a thief take from Joey and Chandler? | All their furniture | Their duck | Their clothes | Their car
+s04-14 | 3 | easy | Joey buys only one book from a big set. Which letter is it about? | V | A | J | Z
+s04-15 | 4 | easy | What does Joey teach Mr. Treeger to do? | Dance | Cook | Sing | Swim
+s04-16 | 4 | easy | What do Ross and Chandler want to leave, but they cannot say no? | The gym | A book club | A choir | A cooking class
+s04-17 | 9 | easy | What do Monica and Phoebe buy for their food business? | A van | A boat | A shop | A bike
+s04-18 | 15 | easy | Which rough sport does Ross play with Emily's friends? | Rugby | Boxing | Hockey | Judo
+s04-19 | 15 | easy | Which country does Chandler say he is moving to, to get away from Janice? | Yemen | Peru | Norway | India
+s04-20 | 16 | easy | Which food does Phoebe suddenly want when she is pregnant? | Meat | Ice cream | Fish | Chocolate
+s04-21 | 20 | easy | What do Monica, Phoebe and Rachel wear at home for fun? | Wedding dresses | Animal costumes | Ski clothes | Swimsuits
+s04-22 | 22 | easy | Who swallows the wedding ring? | The duck | The chick | Joey | Baby Ben
+s04-23 | 23 | easy | Which friend cannot fly to the wedding because she is pregnant? | Phoebe | Rachel | Monica | Janice
+s04-24 | 23 | easy | What does Joey buy in London and love to wear? | A big funny hat | A red coat | A kilt | Green boots
+s04-25 | 24 | easy | Which two friends get together in secret at the wedding? | Monica and Chandler | Rachel and Joey | Phoebe and Joey | Rachel and Chandler
+s04-26 | 3 | medium | What falls into Monica's food when she cooks for her mother's party? | A fake nail | A ring | An earring | A button
+s04-27 | 5 | medium | Phoebe likes her deep singing voice. What gave it to her? | A cold | Loud singing | Hot tea | A new guitar
+s04-28 | 6 | medium | What is wrong with the home of Ross's date Cheryl? | It is very dirty | It is very cold | It is very small | It has a ghost
+s04-29 | 6 | medium | Chandler finds an old children's book for Kathy. Which book? | The Velveteen Rabbit | Peter Rabbit | Winnie-the-Pooh | Alice in Wonderland
+s04-30 | 10 | medium | What is the name of the restaurant where Monica becomes head chef? | Alessandro's | Giovanni's | Bella Roma | Luigi's
+s04-31 | 10 | medium | Why does Monica give Joey a job at her restaurant? | So that she can fire him | He needs money | He cooks very well | He knows the owner
+s04-32 | 12 | medium | Which quiz question about a friend can Rachel and Monica not answer? | What is Chandler's job? | How old is Joey? | Where was Ross born? | What is Joey's middle name?
+s04-33 | 13 | medium | Rachel meets a customer and falls for him. What is his name? | Joshua | Mark | Danny | Tommy
+s04-34 | 14 | medium | Where do Ross and Emily go for their first weekend away? | Vermont | Florida | Boston | Chicago
+s04-35 | 19 | medium | Which tickets do Monica and Rachel give the men, to get their home back? | Basketball tickets | Theater tickets | Plane tickets | Concert tickets
+s04-36 | 20 | medium | Joey makes too much noise when he sleeps. Where does Chandler take him? | To a sleep clinic | To a dentist | To a music school | To a hotel
+s04-37 | 22 | medium | Who does Ross first choose as his best man? | Joey | Chandler | Frank | Gunther
+s04-38 | 23 | medium | What is the problem with the building for the wedding? | It is being torn down | It is too far away | It is under water | It is full of guests
+s04-39 | 1 | hard | What is the first name of Phoebe's birth mother? | Phoebe | Lily | Ursula | Alice
+s04-40 | 2 | hard | What is the name of the mother that Phoebe grew up with? | Lily | Rose | Daisy | Violet
+s04-41 | 8 | hard | What gets into Monica's eye on Thanksgiving? | Ice | Salt | Soap | Glass
+s04-42 | 9 | hard | What is the nickname of the men's fun friend who does not come? | Gandalf | Merlin | Frodo | Dracula
+s04-43 | 10 | hard | Ross dates a woman who lives far away. In which town? | Poughkeepsie | Albany | Buffalo | Princeton
+s04-44 | 12 | hard | How many kinds of towels does Monica have? | 11 | 5 | 8 | 20
+s04-45 | 12 | hard | Which wrong name is on Chandler's TV magazine? | Chanandler Bong | Chantal Bang | Charles Bong | Chandra Being
+s04-46 | 14 | hard | Joey uses a famous actor's shower. Which actor? | Charlton Heston | Clint Eastwood | Al Pacino | Sean Connery
+s04-47 | 15 | hard | What does the mystery switch in the apartment control? | The TV across the hall | The street lights | The doorbell | The lift
+s04-48 | 16 | hard | What does Rachel wear to make Joshua like her at a party? | A cheerleader uniform | A cowboy costume | A ski suit | A nurse costume
+s04-49 | 18 | hard | Joey and Chandler want a baby to have their name. Who does Phoebe choose? | Chandler | Joey | Both of them | Neither of them
+s04-50 | 23 | hard | Which famous British businessman sells Joey his hat? | Richard Branson | Alan Sugar | James Dyson | Philip Green
