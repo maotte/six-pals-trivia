@@ -1,6 +1,6 @@
 // Keeps a copy of the home page and all games on the device, so they open without internet.
 // VERSION is written by "npm run stamp". A new value makes devices fetch the new files.
-const VERSION = 'fde9f20e81';
+const VERSION = 'cfe76d7341';
 const CACHE = 'six-pals-' + VERSION;
 const FILES = [
   './',

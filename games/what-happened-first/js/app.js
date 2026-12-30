@@ -38,7 +38,7 @@ const save = () => store.set('game', game);
 const find = id => moments.find(m => m.id === id);
 const on = (selector, fn) => root.querySelectorAll(selector).forEach(el => el.addEventListener('click', () => fn(el)));
 const badge = (f, size) => `<span class="badge ${size}" style="--c:${f.color}">${size === 'huge' ? f.figure : f.icon}</span>`;
-const placed = (m, extra = '') => `<li class="placed ${extra}" data-id="${m.id}"><div class="print">${picture(m.picture)}<p><span>${m.text}</span><small>${when(m)}</small></p></div></li>`;
+const placed = (m, extra = '') => `<li class="placed ${extra}" data-id="${m.id}"><div class="print">${picture(m.picture)}<p><span>${m.text}</span> <small>${when(m)}</small></p></div></li>`;
 
 function show(html, screen) {
   root.className = screen;
@@ -179,7 +179,7 @@ function ask() {
   const m = find(game.card);
   const line = game.lines[who].map(find);
   const learn = game.settings.learn;
-  const name = i => line.length === 1 ? (i ? 'After this' : 'Before this') : i === 0 ? 'Before all of these' : i === line.length ? 'After all of these' : 'In between';
+  const name = i => line.length === 1 ? (i ? '↓ After this' : '↑ Before this') : i === 0 ? '↑ Before all of these' : i === line.length ? '↓ After all of these' : 'In between';
   const label = i => i === 0 ? `Before: ${line[0].text}` : i === line.length ? `After: ${line.at(-1).text}` : `Between: ${line[i - 1].text} And: ${line[i].text}`;
   const gap = i => `<li><button class="gap" data-gap="${i}" aria-pressed="false" aria-label="${label(i)}">${name(i)}</button></li>`;
   const text = helpText(m);
@@ -190,10 +190,8 @@ function ask() {
       <div class="print">${picture(m.picture)}<h2 tabindex="-1">${text}</h2></div>
       ${text !== m.text && !game.words?.length ? '<p class="tip">Tap an underlined word for help.</p>' : ''}
     </article>
-    <p class="ends"><span>↑ Earlier</span></p>
     <ol class="line">${gap(0)}${line.map((x, i) => placed(x) + gap(i + 1)).join('')}</ol>
-    <p class="ends"><span>↓ Later</span></p>
-    <footer class="bar"><div class="react">${actor(f.id, 'wait')}<p class="result" role="status">${bets ? 'Are you sure? Bet a moment!' : 'Where does it go?'}</p></div>
+    <footer class="bar"><div class="react">${actor(f.id, 'wait')}<p class="result" role="status">Where does it go?</p></div>
       <div class="checks"><button id="check" class="main" disabled>Choose a place</button>${bets ? '<button id="bet" class="main" hidden>I\'m sure!<small>Right: +2 · Wrong: −1</small></button>' : ''}</div></footer>`, 'play');
   bindQuit();
   on('.say', () => speak(m.text));
@@ -210,7 +208,10 @@ function ask() {
     });
     check.disabled = false;
     check.innerHTML = bets ? 'Check<small>Right: +1</small>' : 'Check';
-    if (bets) root.querySelector('#bet').hidden = false;
+    if (bets) {
+      root.querySelector('#bet').hidden = false;
+      root.querySelector('.result').textContent = 'Are you sure? Bet a moment!';
+    }
   });
   const settle = bet => {
     const scores = game.players.map(p => p.score);
