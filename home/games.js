@@ -3,6 +3,7 @@
 import { FRIENDS } from '../games/six-pals/js/friends.js';
 import { ART } from '../games/group-hug/js/art.js';
 import { WIDE } from '../games/what-happened-first/js/art.js';
+import { WIDE as ROAD } from '../games/race/js/art.js';
 
 const art = id => FRIENDS.find(f => f.id === id);
 
@@ -27,5 +28,12 @@ export const GAMES = [
     facts: 'For 1 to 4 players, or one team',
     href: 'games/what-happened-first/index.html',
     picture: `<span class="wide mint">${WIDE}</span>`,
+  },
+  {
+    name: 'Race Around New York',
+    text: 'Roll the dado. Who gets home first?',
+    facts: 'Board game for 1 to 4 players',
+    href: 'games/race/index.html',
+    picture: `<span class="wide peach">${ROAD}</span>`,
   },
 ];

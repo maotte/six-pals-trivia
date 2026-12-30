@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Race Around New York</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A fan-made board game about the series: roll the dado and race home. Works offline.">
+<meta name="theme-color" content="#4a2a7f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Amigos">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../icons/icon-180.png">
+<link rel="icon" href="../../icons/icon-192.png">
+<link rel="stylesheet" href="../../shared/cast.css">
+<link rel="stylesheet" href="../six-pals/css/style.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app"><p class="fail">Loading…</p></main>
+<dialog id="leave"><form method="dialog"><h2>Stop this game?</h2><p>You can continue it later from the first screen.</p>
+<button class="second" value="stop">Stop</button><button class="main" value="stay" autofocus>Keep playing</button></form></dialog>
+<dialog id="help" aria-labelledby="help-word"><form method="dialog"><h2 id="help-word"></h2><button type="button" class="listen" id="help-listen" hidden></button><p id="help-meaning"></p><p class="es"><span>In Spanish</span><b id="help-spanish" lang="es"></b></p><button class="main" autofocus>Got it</button></form></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

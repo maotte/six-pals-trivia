@@ -1,0 +1,26 @@
+# Race Around New York: surprise cards
+# what happens | the card
+# A number moves the player. again: roll again. skip: miss a turn.
+# all: everyone moves 1 ahead. swap: change places with the player just ahead.
+2 | A friendly taxi driver knows a quick way home.
+3 | Every traffic light is green. What a lucky day!
+1 | You smell fresh bread and walk a little faster.
+2 | A neighbor gives you a ride on the back of a bicycle.
+3 | You jump on the bus just before the doors close.
+1 | The wind pushes your umbrella, and you go with it.
+-1 | You stop to feed a very hungry squirrel.
+-2 | You left your keys on the table. Go back and get them.
+-1 | A street musician is so good that you walk back to listen.
+-2 | You read the map upside down.
+-3 | You fall asleep on the bus and wake up too far away.
+-1 | A pigeon steals your lunch. You run after it.
+again | You find a lucky coin on the sidewalk. Roll again!
+again | You drink a very strong coffee. Roll again!
+again | A street dancer shows you a new move. Roll again!
+skip | The line for hot dogs is very long, but you stay.
+skip | The elevator stops between two floors. Wait for help.
+skip | It starts to pour. You hide under a small roof.
+all | There is a big parade, and everybody walks along.
+all | The sun comes out, and everybody feels great.
+swap | You find a shortcut through the park.
+swap | You borrow a pair of very fast roller skates.

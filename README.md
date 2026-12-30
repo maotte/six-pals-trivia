@@ -7,6 +7,7 @@ A home page with fan-made family games about the TV series Friends, for one shar
 | Six Pals | Trivia for 1 to 4 players about the TV series Friends, with 75 questions per season |
 | Group Hug | Word puzzles to solve together: sort 16 words into four hidden groups. 40 puzzles, four per season |
 | What Happened First? | Put moments from the series in the right order, for 1 to 4 players or one team. 200 moments, 20 per season |
+| Race Around New York | A board game with a dado (a die) for 1 to 4 players: questions, acting, describing and surprises on the way home |
 
 These are original, fan-made games. They are not connected to the makers of the series, and they use no pictures, music or script text from it.
 
@@ -44,6 +45,15 @@ With **Learn English** on, tapping a word also shows a simple meaning and the Sp
 
 Two moments from the same episode can go in either order. **Learn English** works as in Six Pals, and the speaker reads the whole moment aloud.
 
+## How to play Race Around New York
+
+1. Choose the number of players, a friend for each, how far you have watched and how long the race is.
+2. Tap or swipe the dado. It says its number in English, and with **Learn English** on also in Spanish. Your figure walks that many squares.
+3. Do what the square says. A right answer, or a word that the others guess, brings you 2 squares ahead. A miss costs nothing, and the right answer stays secret. The subway takes you 3 squares ahead, and a surprise can be good or bad.
+4. The first one home wins at once. You do not need the exact number.
+
+Playing alone is a race home in as few turns as possible, without the acting and describing squares.
+
 ## Install on iPhone or iPad
 
 1. Open the web address in Safari.
@@ -73,6 +83,9 @@ Two moments from the same episode can go in either order. **Learn English** work
 | `games/what-happened-first/js/pictures.js` | The drawings on the photo cards. The last part of each line in `moments.txt` names one |
 | `games/what-happened-first/data/words.txt` | Word help for the moments, on top of the words of Six Pals |
 | `games/what-happened-first/js/game.js`, `app.js` | The rules and the screens. Turns, players and most styles come from Six Pals |
+| `games/race/data/cards.txt`, `surprises.txt` | The words to act out or describe, and the surprise cards. The questions and moments come from the other games |
+| `games/race/js/game.js`, `app.js` | The rules and the screens of the race |
+| `games/race/js/say.js` | The dado says its number in English and Spanish |
 | `tests/` | Automatic checks of the rules, the questions and the offline file list |
 
 There is no build step. What is in this repository is exactly what the browser runs.
