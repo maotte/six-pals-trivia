@@ -15,6 +15,8 @@ These are original, fan-made games. They are not connected to the makers of the 
 3. Choose the points needed to win and, if you like, a timer. Every game mixes easy and hard questions.
 4. Take turns. A wrong answer costs nothing, and the right answer stays secret. A missed question can come back in a later game. When someone reaches the target, the others finish the round. A tie goes to sudden death.
 
+With **Learn English** on, harder words are underlined. Tap one for a simple meaning and the Spanish word. The clock waits while you read. At the end you see the words you tapped, and you can practice them in a short matching round. It does not change who won.
+
 Playing alone is a race to the target with as few mistakes as possible.
 
 ## Install on iPhone or iPad
@@ -31,6 +33,8 @@ Playing alone is a race to the target with as few mistakes as possible.
 | `shared/offline.js` | Offline play and updates, for the home page and all games |
 | `sw.js` | Keeps a copy of everything on the device |
 | `games/six-pals/data/` | The questions, one per line, one file per season |
+| `games/six-pals/data/words.txt` | Word help: the word, a simple meaning and the Spanish |
+| `games/six-pals/js/words.js`, `match.js` | Finding the words in a question, and the matching round |
 | `games/six-pals/js/game.js` | The rules: turns, final round, sudden death, picking questions |
 | `games/six-pals/js/app.js` | The screens |
 | `games/six-pals/js/friends.js`, `figures.js` | The six players: name, color, icon and drawing |
